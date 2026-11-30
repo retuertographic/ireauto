@@ -1,0 +1,1833 @@
+{
+ "slug": "seguros",
+ "title": "Seguros Económicos de Coche, Moto y Furgonetas en Tenerife",
+ "description": "Oferta de seguros baratos para coches, motos y furgonetas en Tenerife. Compra tu coche con el mejor precio para tu seguro o renueva ahorrando",
+ "sections": [
+  {
+   "hideD": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(0, 0, 21)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "0px",
+      "10px"
+     ],
+     "padM": [
+      "0px",
+      "10px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Seguros-de-coche-moto-y-furgonetas-en-Tenerife-960_02.jpg",
+          "alt": "",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideD": true,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "bg": "rgb(0, 0, 21)",
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "25px 0px",
+         "h": {
+          "fontFamily": "Montserrat",
+          "fontSize": "38px",
+          "fontWeight": "700",
+          "color": "rgb(89, 226, 242)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22.8px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>PAGA MENOS</h2>"
+        },
+        {
+         "type": "button",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "mejora tu seguro",
+          "href": "/seguros/#mejora-tu-seguro",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(251, 94, 119)",
+          "border": "rgb(251, 94, 119)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "14px",
+          "letterSpacing": "4px",
+          "align": "left"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "#promo"
+   ]
+  },
+  {
+   "hideM": true,
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "modules": [
+    {
+     "type": "header",
+     "hideM": true,
+     "bg": "rgb(126, 190, 197)",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Seguros-de-coche-moto-y-furgonetas-en-Tenerife-1920_02.jpg\")",
+      "size": "cover",
+      "pos": "100% 0%"
+     },
+     "align": "left",
+     "color": "rgb(255, 255, 255)",
+     "h": {
+      "fontFamily": "Montserrat",
+      "fontSize": "70px",
+      "fontWeight": "700",
+      "color": "rgb(89, 226, 242)",
+      "textTransform": "none",
+      "letterSpacing": "2px",
+      "lineHeight": "42px",
+      "textAlign": "left"
+     },
+     "p": {
+      "fontFamily": "Open Sans",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "23.8px",
+      "textAlign": "left"
+     },
+     "title": "PAGA MENOS",
+     "subtitle": "mejora tu seguro",
+     "buttons": [
+      {
+       "text": "922 826 427",
+       "href": "tel:+34922826427",
+       "bg": "rgb(41, 171, 226)",
+       "color": "rgb(16, 23, 66)",
+       "border": "rgb(41, 171, 226)",
+       "borderWidth": "5px",
+       "radius": "3px",
+       "fontFamily": "Teko",
+       "fontSize": "18px",
+       "letterSpacing": "4px",
+       "align": "left"
+      },
+      {
+       "text": "QUIERO AHORRAR",
+       "href": "/seguros/#mejora-tu-seguro",
+       "bg": "rgb(0, 0, 21)",
+       "color": "rgb(41, 171, 226)",
+       "border": "rgb(41, 171, 226)",
+       "borderWidth": "2px",
+       "radius": "50px",
+       "fontFamily": "Teko",
+       "fontSize": "18px",
+       "letterSpacing": "4px",
+       "align": "left"
+      }
+     ],
+     "height": 747,
+     "overlay": "rgba(0, 0, 0, 0)",
+     "h1": {
+      "fontFamily": "Montserrat",
+      "fontSize": "70px",
+      "fontWeight": "700",
+      "color": "rgb(89, 226, 242)",
+      "textTransform": "none",
+      "letterSpacing": "2px",
+      "lineHeight": "42px",
+      "textAlign": "left"
+     },
+     "sub": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "60px",
+      "fontWeight": "700",
+      "color": "rgb(41, 171, 226)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "90px",
+      "textAlign": "left"
+     }
+    }
+   ],
+   "rows": []
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(1, 0, 14)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.25,
+       "modules": [
+        {
+         "type": "image",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wD": 360,
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Seguros-baratos-de-coche-y-moto-en-Tenerife-recomendacion-800.jpg",
+          "alt": "",
+          "w": 800,
+          "h": 800
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.25,
+       "bgImage": {
+        "css": "url(\"/sites/ireauto/uploads/Seguros-de-moto-en-Tenerife-800_E.jpg\")",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "171px 40px 40px",
+         "paddingM": "211px 40px",
+         "h": {
+          "fontFamily": "Montserrat",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(10, 252, 252)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "9.2px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "28px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "lineHeight": "42px",
+          "textAlign": "center",
+          "fontSizeM": "32px",
+          "lineHeightM": "48px"
+         },
+         "html": "<h2>Tu Seguro</h2><div><p>Moto</p></div>",
+         "title": "Tu Seguro"
+        }
+       ]
+      },
+      {
+       "frac": 0.25,
+       "bgImage": {
+        "css": "url(\"/sites/ireauto/uploads/Seguros-de-coche-Citroen-Tenerife-800_E.jpg\")",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "171px 40px 40px",
+         "paddingM": "211px 40px",
+         "h": {
+          "fontFamily": "Montserrat",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(10, 252, 252)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "9.2px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "28px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "lineHeight": "42px",
+          "textAlign": "center",
+          "fontSizeM": "32px",
+          "lineHeightM": "48px"
+         },
+         "html": "<h2>Tu Seguro</h2><div><p>Coche</p></div>",
+         "title": "Tu Seguro"
+        }
+       ]
+      },
+      {
+       "frac": 0.25,
+       "bgImage": {
+        "css": "url(\"/sites/ireauto/uploads/Seguros-baratos-de-furgonetas-y-camiones-en-Tenerife-800.jpg\")",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "171px 40px 40px",
+         "paddingM": "211px 40px",
+         "h": {
+          "fontFamily": "Montserrat",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(10, 252, 252)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "9.2px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "28px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.84)",
+          "textTransform": "uppercase",
+          "letterSpacing": "2px",
+          "lineHeight": "42px",
+          "textAlign": "center",
+          "fontSizeM": "32px",
+          "lineHeightM": "48px"
+         },
+         "html": "<h2>Tu Seguro</h2><div><p>Empresa</p></div>",
+         "title": "Tu Seguro"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "mejora-tu-seguro"
+   ]
+  },
+  {
+   "padD": [
+    "30px",
+    "0px"
+   ],
+   "padM": [
+    "30px",
+    "0px"
+   ],
+   "bg": "rgb(7, 7, 31)",
+   "bgImage": {
+    "css": "linear-gradient(rgb(7, 7, 31) 0%, rgb(2, 1, 7) 100%)",
+    "size": "cover",
+    "pos": "50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1267,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.648,
+       "modules": [
+        {
+         "type": "promo",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px 60px",
+         "paddingM": "40px 10px 0px",
+         "h": {
+          "fontFamily": "Waiting for the Sunrise",
+          "fontSize": "50px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "80px",
+          "textAlign": "left",
+          "fontSizeM": "45px",
+          "lineHeightM": "54px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>Descubre cómo pagar menos</h2><div><p>En IREAUTO 2000 queremos que ahorres con el seguro de tu coche, moto o vehículo industrial.<br>Tan solo tienes que pedirnos tu propuesta</p></div>",
+         "title": "Descubre cómo pagar menos"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": []
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.313,
+       "border": "4px dotted rgb(41, 171, 226)",
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "wD": 93,
+         "wM": 96,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/contacto1.png",
+          "alt": "",
+          "w": 256,
+          "h": 256
+         }
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "25px 40px 40px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(41, 171, 226)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "29.9px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<h2>CONTACTA CON IREAUTO 2000</h2><div><p>Llama o déjanos un mensaje en nuestro Whatsapp solicitando tu mejor seguro</p></div>",
+         "title": "CONTACTA CON IREAUTO 2000",
+         "button": {
+          "text": "llamar ahora",
+          "href": "tel:+34922826427",
+          "bg": "rgb(41, 171, 226)",
+          "color": "rgb(0, 0, 21)",
+          "border": "rgb(0, 0, 21)",
+          "borderWidth": "0px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "16px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.313,
+       "border": "4px dotted rgb(89, 226, 242)",
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "wD": 93,
+         "wM": 96,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/trofeo.png",
+          "alt": "",
+          "w": 512,
+          "h": 512
+         }
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "25px 40px 40px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(41, 171, 226)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "29.9px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<h2>NUESTRA MEJOR OFERTA</h2><div><p>Si necesitas un nuevo seguro o si quieres mejorar el que ya tienes te estudiaremos una oferta ahorro</p></div>",
+         "title": "NUESTRA MEJOR OFERTA",
+         "button": {
+          "text": "Oferta ahorro",
+          "href": "tel:+34922826427",
+          "bg": "rgb(89, 226, 242)",
+          "color": "rgb(0, 0, 21)",
+          "border": "rgb(0, 0, 21)",
+          "borderWidth": "0px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "16px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.313,
+       "border": "4px dotted rgb(251, 94, 119)",
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "wD": 93,
+         "wM": 96,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/verificado1.png",
+          "alt": "",
+          "w": 512,
+          "h": 512
+         }
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "25px 40px 40px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(41, 171, 226)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "29.9px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<h2>RÁPIDO, FÁCIL Y ONLINE</h2><div><p>Tendrás un asesor a tu disposición para ayudarte en la contratación del mejor seguro para tu vehículo</p></div>",
+         "title": "RÁPIDO, FÁCIL Y ONLINE",
+         "button": {
+          "text": "Quiero Ahorrar",
+          "href": "tel:+34922826427",
+          "bg": "rgb(251, 94, 119)",
+          "color": "rgb(0, 0, 21)",
+          "border": "rgb(0, 0, 21)",
+          "borderWidth": "0px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "16px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "ahorro-seguro"
+   ]
+  },
+  {
+   "hideD": true,
+   "padD": [
+    "54px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/empresa-de-seguros-de-coche-moto-y-furgonetas-en-Tenerife-1080.jpg\"), linear-gradient(rgba(2, 1, 7, 0.45) 0%, rgba(2, 1, 7, 0.91) 100%)",
+    "size": "cover, cover",
+    "pos": "50% 50%, 50% 50%"
+   },
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "center",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "44px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "61.6px",
+          "textAlign": "center",
+          "fontSizeM": "40px",
+          "lineHeightM": "56px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "center",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<h3>¿POR QUÉ SEGUROS IREAUTO 2000?</h3>\n<p>Contratar un seguro IREAUTO para tu vehículo o moto es la decisión más inteligente porque además de ahorrar con el precio más competitivo, cuentas con el apoyo de una empresa del GRUPO IREAUTO, cercana, de confianza y con más de 30 años de experiencia en el mundo del motor en Canarias</p>"
+        },
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "31.2px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Los seguros IREAUTO son más que un seguro, porque contarás con el respaldo del equipo del TALLER IREAUTO 2000</p>",
+         "title": "ESPECIALISTAS DEL MOTOR",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/piston1.png",
+          "alt": "",
+          "w": 512,
+          "h": 512
+         }
+        },
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Queremos que tengas la mejor experiencia en la contratación o renovación de tu seguro. Contacta ahora y empieza a ahorrar con la ayuda de tu asesor personal en IREAUTO 2000</p>",
+         "title": "asesor personal",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/consulta.png",
+          "alt": "",
+          "w": 512,
+          "h": 512
+         }
+        },
+        {
+         "type": "button",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "922 826 427",
+          "href": "tel:+34922826427",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "2px",
+          "radius": "50px",
+          "fontFamily": "Teko",
+          "fontSize": "17px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "mobile-services"
+   ]
+  },
+  {
+   "hideM": true,
+   "padD": [
+    "40px",
+    "86.4px"
+   ],
+   "padM": [
+    "0px",
+    "23.4px"
+   ],
+   "bg": "rgb(7, 7, 31)",
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/empresa-de-seguros-de-coche-moto-y-furgonetas-en-Tenerife-1920.jpg\")",
+    "size": "cover",
+    "pos": "100% 0%"
+   },
+   "rows": [
+    {
+     "hideM": true,
+     "width": 1440,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "44px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "61.6px",
+          "textAlign": "left",
+          "fontSizeM": "40px",
+          "lineHeightM": "56px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "left",
+          "textAlignM": "center",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<h3>¿POR QUÉ SEGUROS IREAUTO 2000?</h3>\n<p>Contratar un seguro IREAUTO para tu vehículo o moto es la decisión más inteligente porque además de ahorrar con el precio más competitivo, cuentas con el apoyo de una empresa del GRUPO IREAUTO, cercana, de confianza y con más de 30 años de experiencia en el mundo del motor en Canarias</p>"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "right",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "44px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "61.6px",
+          "textAlign": "right",
+          "fontSizeM": "40px",
+          "lineHeightM": "56px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "right",
+          "textAlignM": "center",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<h3>ESPECIALISTAS EN SEGUROS MOTOR</h3>\n<p>Sea cual sea tu vehículo: coche, moto, furgoneta o camión, los seguros IREAUTO son tu mejor opción. Compruébalo</p>"
+        },
+        {
+         "type": "button",
+         "hideM": true,
+         "align": "right",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "right"
+         },
+         "button": {
+          "text": "922 826 427",
+          "href": "tel:+34922826427",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "2px",
+          "radius": "50px",
+          "fontFamily": "Teko",
+          "fontSize": "17px",
+          "letterSpacing": "4px",
+          "align": "right"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideM": true,
+     "width": 1440,
+     "padD": [
+      "0px",
+      "135px"
+     ],
+     "padM": [
+      "0px",
+      "126.6px"
+     ],
+     "cols": [
+      {
+       "frac": 0.367,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Los seguros IREUATO son más que un seguro, porque contarás con el respaldo del equipo del TALLER IREAUTO 2000</p>",
+         "title": "ESPECIALISTAS DEL MOTOR",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/piston1.png",
+          "alt": "",
+          "w": 512,
+          "h": 512
+         }
+        },
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Queremos que tengas la mejor experiencia en la contratación o renovación de tu seguro. Contacta ahora y empieza a ahorrar con la ayuda de tu asesor personal en IREAUTO 2000</p>",
+         "title": "asesor personal",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/consulta.png",
+          "alt": "",
+          "w": 512,
+          "h": 512
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.578,
+       "hideM": true,
+       "modules": []
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "promo-kit-distribucion"
+   ]
+  },
+  {
+   "padD": [
+    "35px",
+    "30px"
+   ],
+   "padM": [
+    "0px",
+    "10px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-en-Tenerife-Ireauto-2000-iniciativa-solidaria-sanitarios.jpg",
+          "alt": "",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "especiales"
+   ]
+  },
+  {
+   "padD": [
+    "28.8px",
+    "40px"
+   ],
+   "padM": [
+    "15.6px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 173,
+         "wM": 119,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Logo-Ireauto-Citroen-Tenerife-500P24.png",
+          "alt": "",
+          "w": 500,
+          "h": 500
+         }
+        },
+        {
+         "type": "text",
+         "align": "center",
+         "color": "rgb(23, 23, 40)",
+         "maxWidth": "80%",
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "65px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "none",
+          "letterSpacing": "1px",
+          "lineHeight": "91px",
+          "textAlign": "center",
+          "fontSizeM": "25px",
+          "lineHeightM": "35px"
+         },
+         "html": "<p>¿Qué opinan nuestros clientes del servicio de SEGUROS <span style=\"color:#C10F1B !important;\">IREAUTO 2000?</span></p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "115.188px"
+     ],
+     "padM": [
+      "30px",
+      "3.89062px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“La mejor opción que he encontrado para el seguro de mi coche. Además tengo la tranquilidad que es una empresa de Tenerife”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": 240,
+          "h": 80
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“He mejorado el seguro de mi coche, tanto que ahora aprovecho y ahorro más cambiando el seguro de la moto y del coche de mi hija a Ireauto 2000”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": 240,
+          "h": 80
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“Muy buenos profesionales de toda la vida, compré el coche en Ireauto y puse el seguro con ellos además por su servicio de Taller”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": 240,
+          "h": 80
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "bgImage": {
+    "css": "linear-gradient(rgba(24, 30, 36, 0.9) 0%, rgba(213, 26, 39, 0.69) 100%), url(\"/sites/ireauto/uploads/car-dealer-34.jpg\")",
+    "size": "cover, cover",
+    "pos": "50% 50%, 50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.5,
+       "bgImage": {
+        "css": "url(\"/sites/ireauto/uploads/Promocion-Concesionario-Citroen-Tenerife-C3-960x540.jpg\")",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "padding": "172.797px 60px 86.3906px 144px",
+       "paddingM": "97.5px 11.6875px 0px",
+       "modules": [
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": []
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "25.6px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\"><i></i><a href=\"mailto:industrial@ireauto.com\" target=\"_blank\">industrial@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922622896\"><span>922 622 896</span></a><span>&nbsp;</span>&nbsp; &nbsp;<span>&nbsp;</span><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34672398473\">672 398 473</a><i></i></p>\n<p style=\"text-align: left;\">Calle 305,&nbsp; Nº. 1<br>Pol. Ind. Costa Sur<br>38009 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 226,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "frac": 0.5,
+       "bg": "rgb(193, 15, 27)",
+       "padding": "115.188px 115.188px 86.3906px 100.797px",
+       "paddingM": "58.5px 39px 62.3906px",
+       "modules": [
+        {
+         "type": "form",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "40px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "48px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "title": "Envía un Mensaje",
+         "text": "<label>Nombre</label>\n\t\t\t\t<input>",
+         "fields": [
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_name_0",
+           "placeholder": "Nombre",
+           "half": false,
+           "label": "Nombre",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_email_0",
+           "placeholder": "Email",
+           "half": true,
+           "label": "Email",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_phone_0",
+           "placeholder": "Teléfono",
+           "half": true,
+           "label": "Teléfono",
+           "options": []
+          },
+          {
+           "tag": "textarea",
+           "type": "textarea",
+           "name": "et_pb_contact_message_0",
+           "placeholder": "Mensaje",
+           "half": false,
+           "label": "Mensaje",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "hidden",
+           "name": "et_pb_contact_aviso_legal_0",
+           "placeholder": "Aviso Legal",
+           "half": false,
+           "label": "Aviso Legal",
+           "options": [
+            "La información solicitada tiene carácter voluntario. Los datos personales facilitados serán incorporados a los ficheros de Ireauto 2000 con el único fin de atender las consultas y servicios solicitados. En ningún caso serán cedidos a terceros, compartidos ni utilizados para prospección comercial de productos o servicios. En cualquier caso, puede ejercer los derechos de acceso, rectificación, oposición y/o cancelación por escrito, con su DNI/NIE, dirigido al correo electrónico info@ireauto.com"
+           ]
+          }
+         ],
+         "button": "Enviar Mensaje"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "contacto",
+    "_wpnonce-et-pb-contact-form-submitted-0"
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(248, 249, 250)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 6px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1187.743685895442!2d-16.286556458019305!3d28.44393812817303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc41ccc33a0d4195%3A0xd9293d9454b47ed7!2sIreauto%202000!5e0!3m2!1ses!2ses!4v1572615142951!5m2!1ses!2ses\" width=\"1920\" height=\"600\"></iframe>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "financing"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,774 @@
+{
+ "slug": "blog",
+ "title": "Blog Citroen Tenerife - IREAUTO 2000",
+ "description": "Información y noticias del mundo del motor en Tenerife. Información especializada del servicio oficial Citroën en Tenerife IREAUTO 2000",
+ "sections": [
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(239, 239, 239)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "72px",
+      "0px"
+     ],
+     "padM": [
+      "58.5px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(28, 27, 26)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "700",
+          "color": "rgb(145, 145, 145)",
+          "textTransform": "none",
+          "letterSpacing": "3px",
+          "lineHeight": "30px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(28, 27, 26)",
+          "textTransform": "none",
+          "letterSpacing": "1px",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2>BLOG</h2>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "4px",
+      "27px"
+     ],
+     "padM": [
+      "4px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.367,
+       "modules": [
+        {
+         "type": "promo",
+         "hideD": true,
+         "bg": "rgb(193, 15, 27)",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "60px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "72px",
+          "textAlign": "left",
+          "fontSizeM": "45px",
+          "lineHeightM": "54px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>ireauto</h2><div><h3>NEWS</h3>\n<p>Información y Noticias para amantes del mundo del motor en Canarias</p></div>",
+         "title": "ireauto"
+        },
+        {
+         "type": "promo",
+         "hideM": true,
+         "bg": "rgb(193, 15, 27)",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px",
+         "hD": 312,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "60px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "72px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>ireauto<br>NEWS</h2><div>Información y Noticias para amantes del mundo del motor en Canarias</div>",
+         "title": "ireautoNEWS"
+        },
+        {
+         "type": "posts",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "25.6px"
+         },
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "14px",
+          "fontWeight": "300",
+          "color": "rgb(28, 27, 26)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "25.2px",
+          "textAlign": "left"
+         },
+         "posts": [
+          {
+           "title": "Consejos Adblue Taller Diesel Tenerife",
+           "href": "/consejos-adblue-taller-diesel-tenerife/",
+           "image": null,
+           "excerpt": "¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la...",
+           "meta": ""
+          },
+          {
+           "title": "¿Cómo pasar un vehículo de Mixto a Turismo?",
+           "href": "/pasar-vehiculo-mixto-a-turismo-tenerife/",
+           "image": null,
+           "excerpt": "Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero...",
+           "meta": ""
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "frac": 0.578,
+       "modules": [
+        {
+         "type": "posts",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "40px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "48px",
+          "textAlign": "left",
+          "fontSizeM": "20px",
+          "lineHeightM": "24px"
+         },
+         "p": {
+          "fontFamily": "Merriweather",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(233, 69, 88)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "28.8px",
+          "textAlign": "left"
+         },
+         "posts": [
+          {
+           "title": "Descarbonizar el motor de tu coche en Tenerife",
+           "href": "/descarbonizar-motor-tenerife/",
+           "image": {
+            "src": "/sites/ireauto/uploads/Descarbonizar-motor-Tenerife-980x551.jpg",
+            "alt": "Descarbonizar el motor de tu coche en Tenerife",
+            "w": 1080,
+            "h": 607
+           },
+           "excerpt": "¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar... leer más",
+           "meta": "Consejos Taller"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "post-1858",
+    "post-684",
+    "post-415"
+   ]
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "50px",
+    "50px"
+   ],
+   "bg": "rgb(27, 29, 32)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "et_pb_blog_grid_wrapper",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "19.2px"
+         },
+         "p": {
+          "fontFamily": "Merriweather",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(233, 69, 88)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "25.2px",
+          "textAlign": "left"
+         },
+         "html": "<div>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t<div><div><article>\n\t\t\t\t<div><a href=\"/consejos-adblue-taller-diesel-tenerife/\"><img src=\"/sites/ireauto/uploads/consejos-taller-deposito-adblue-vehiculos-diesel-tenerife-400x250.jpg\" alt=\"Consejos Adblue Taller Diesel Tenerife\" width=\"400\" height=\"250\"></a></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"/consejos-adblue-taller-diesel-tenerife/\">Consejos Adblue Taller Diesel Tenerife</a>\n\t\t\t\t\t\t\t\t\t\t\t</h2>\n\t\t\t\t\t<p><a href=\"/consejos-taller/\">Consejos Taller</a></p><div><div><p>¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la eficiencia y reducir las emisiones contaminantes de los...</p>\n</div></div>\n\t\t\t</article></div><div><article>\n\t\t\t\t<div><a href=\"/pasar-vehiculo-mixto-a-turismo-tenerife/\"><img src=\"/sites/ireauto/uploads/Cambio-Citroen-Berlingo-de-vehiculo-mixto-a-turismo-en-Tenerife-400x250.jpg\" alt=\"¿Cómo pasar un vehículo de Mixto a Turismo?\" width=\"400\" height=\"250\"></a></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"/pasar-vehiculo-mixto-a-turismo-tenerife/\">¿Cómo pasar un vehículo de Mixto a Turismo?</a>\n\t\t\t\t\t\t\t\t\t\t\t</h2>\n\t\t\t\t\t<p><a href=\"/citroen-tenerife/\">Citroën Tenerife</a>, <a href=\"/consejos-taller/\">Consejos Taller</a></p><div><div><p>Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero después te puedes encontrar con imprevistos, excesivas...</p>\n</div></div>\n\t\t\t</article></div><div><article>\n\t\t\t\t<div><a href=\"/descarbonizar-motor-tenerife/\"><img src=\"/sites/ireauto/uploads/Descarbonizar-motor-Tenerife-400x250.jpg\" alt=\"Descarbonizar el motor de tu coche en Tenerife\" width=\"400\" height=\"250\"></a></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"/descarbonizar-motor-tenerife/\">Descarbonizar el motor de tu coche en Tenerife</a>\n\t\t\t\t\t\t\t\t\t\t\t</h2>\n\t\t\t\t\t<p><a href=\"/consejos-taller/\">Consejos Taller</a></p><div><div><p>¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar...</p>\n</div></div>\n\t\t\t</article></div></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t</div>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.648,
+       "modules": [
+        {
+         "type": "slider",
+         "bg": "rgb(126, 190, 197)",
+         "align": "start",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Oswald",
+          "fontSize": "46px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "55.2px",
+          "textAlign": "center",
+          "fontSizeM": "26px",
+          "lineHeightM": "31.2px"
+         },
+         "p": {
+          "fontFamily": "Merriweather",
+          "fontSize": "13px",
+          "fontWeight": "400",
+          "color": "rgb(233, 69, 88)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "center"
+         },
+         "height": 589,
+         "heightM": 558,
+         "slides": [
+          {
+           "bgImage": {
+            "css": "url(\"/sites/ireauto/uploads/consejos-taller-deposito-adblue-vehiculos-diesel-tenerife.jpg\")",
+            "size": "cover",
+            "pos": "50% 50%"
+           },
+           "bg": "rgb(126, 190, 197)",
+           "title": "Consejos Adblue Taller Diesel Tenerife",
+           "titleTypo": {
+            "fontFamily": "Oswald",
+            "fontSize": "46px",
+            "fontWeight": "500",
+            "color": "rgb(255, 255, 255)",
+            "lineHeight": "55.2px",
+            "textTransform": "uppercase",
+            "letterSpacing": "normal",
+            "textAlign": "center"
+           },
+           "html": "<p>por <span><a href=\"/author/ireauto/\" title=\"Mensajes de Ireauto\">Ireauto</a></span> | <span>14 agosto 2023</span> | <a href=\"/consejos-taller/\">Consejos Taller</a> | 0 Comentario</p><div>¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la eficiencia y reducir las emisiones contaminantes de los...</div>",
+           "image": null,
+           "button": {
+            "text": "Leer más",
+            "href": "/consejos-adblue-taller-diesel-tenerife/",
+            "bg": "rgba(0, 0, 0, 0.4)",
+            "color": "rgb(255, 255, 255)",
+            "border": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "radius": "100px",
+            "fontFamily": "Merriweather",
+            "fontSize": "16px",
+            "letterSpacing": "normal",
+            "align": "center"
+           },
+           "href": "/consejos-adblue-taller-diesel-tenerife/"
+          },
+          {
+           "bgImage": {
+            "css": "url(\"/sites/ireauto/uploads/Cambio-Citroen-Berlingo-de-vehiculo-mixto-a-turismo-en-Tenerife.jpg\")",
+            "size": "cover",
+            "pos": "50% 50%"
+           },
+           "bg": "rgb(126, 190, 197)",
+           "title": "¿Cómo pasar un vehículo de Mixto a Turismo?",
+           "titleTypo": {
+            "fontFamily": "Oswald",
+            "fontSize": "46px",
+            "fontWeight": "500",
+            "color": "rgb(255, 255, 255)",
+            "lineHeight": "55.2px",
+            "textTransform": "uppercase",
+            "letterSpacing": "normal",
+            "textAlign": "center"
+           },
+           "html": "<p>por <span><a href=\"/author/ireauto/\" title=\"Mensajes de Ireauto\">Ireauto</a></span> | <span>9 julio 2020</span> | <a href=\"/citroen-tenerife/\">Citroën Tenerife</a>, <a href=\"/consejos-taller/\">Consejos Taller</a> | 0 Comentario</p><div>Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero después te puedes encontrar con imprevistos, excesivas...</div>",
+           "image": null,
+           "button": {
+            "text": "Leer más",
+            "href": "/pasar-vehiculo-mixto-a-turismo-tenerife/",
+            "bg": "rgba(0, 0, 0, 0.4)",
+            "color": "rgb(255, 255, 255)",
+            "border": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "radius": "100px",
+            "fontFamily": "Merriweather",
+            "fontSize": "16px",
+            "letterSpacing": "normal",
+            "align": "center"
+           },
+           "href": "/pasar-vehiculo-mixto-a-turismo-tenerife/"
+          },
+          {
+           "bgImage": {
+            "css": "url(\"/sites/ireauto/uploads/Descarbonizar-motor-Tenerife.jpg\")",
+            "size": "cover",
+            "pos": "50% 50%"
+           },
+           "bg": "rgb(126, 190, 197)",
+           "title": "Descarbonizar el motor de tu coche en Tenerife",
+           "titleTypo": {
+            "fontFamily": "Oswald",
+            "fontSize": "46px",
+            "fontWeight": "500",
+            "color": "rgb(255, 255, 255)",
+            "lineHeight": "55.2px",
+            "textTransform": "uppercase",
+            "letterSpacing": "normal",
+            "textAlign": "center"
+           },
+           "html": "<p>por <span><a href=\"/author/ireauto/\" title=\"Mensajes de Ireauto\">Ireauto</a></span> | <span>11 marzo 2020</span> | <a href=\"/consejos-taller/\">Consejos Taller</a> | 0 Comentario</p><div>¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar...</div>",
+           "image": null,
+           "button": {
+            "text": "Leer más",
+            "href": "/descarbonizar-motor-tenerife/",
+            "bg": "rgba(0, 0, 0, 0.4)",
+            "color": "rgb(255, 255, 255)",
+            "border": "rgb(255, 255, 255)",
+            "borderWidth": "0px",
+            "radius": "100px",
+            "fontFamily": "Merriweather",
+            "fontSize": "16px",
+            "letterSpacing": "normal",
+            "align": "center"
+           },
+           "href": "/descarbonizar-motor-tenerife/"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "posts",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "19.2px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "color": "rgba(255, 255, 255, 0.6)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "25.2px",
+          "textAlign": "left"
+         },
+         "posts": [
+          {
+           "title": "Consejos Adblue Taller Diesel Tenerife",
+           "href": "/consejos-adblue-taller-diesel-tenerife/",
+           "image": null,
+           "excerpt": "¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar...",
+           "meta": ""
+          },
+          {
+           "title": "¿Cómo pasar un vehículo de Mixto a Turismo?",
+           "href": "/pasar-vehiculo-mixto-a-turismo-tenerife/",
+           "image": null,
+           "excerpt": "Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra....",
+           "meta": ""
+          },
+          {
+           "title": "Descarbonizar el motor de tu coche en Tenerife",
+           "href": "/descarbonizar-motor-tenerife/",
+           "image": null,
+           "excerpt": "¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un...",
+           "meta": ""
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "post-1858",
+    "post-684",
+    "post-415",
+    "post-1858",
+    "post-684",
+    "post-415"
+   ]
+  },
+  {
+   "padD": [
+    "100px",
+    "100px"
+   ],
+   "padM": [
+    "100px",
+    "100px"
+   ],
+   "bg": "rgb(239, 239, 239)",
+   "bgImage": {
+    "css": "linear-gradient(rgba(239, 239, 239, 0.9) 0%, rgb(239, 239, 239) 40%), url(\"/sites/ireauto/uploads/bar-26.jpg\")",
+    "size": "cover, cover",
+    "pos": "50% 50%, 50% 50%"
+   },
+   "rows": [
+    {
+     "width": 800,
+     "padD": [
+      "60px",
+      "60px"
+     ],
+     "padM": [
+      "20px",
+      "20px"
+     ],
+     "padX": [
+      "60px",
+      "60px"
+     ],
+     "cols": [
+      {
+       "frac": 0.998,
+       "modules": [
+        {
+         "type": "text",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "100px",
+          "fontWeight": "500",
+          "color": "rgb(145, 145, 145)",
+          "textTransform": "uppercase",
+          "letterSpacing": "6px",
+          "lineHeight": "100px",
+          "textAlign": "center",
+          "fontSizeM": "32px",
+          "lineHeightM": "32px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<h3>visitanos</h3>"
+        },
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "home ireauto",
+          "href": "/",
+          "bg": "rgb(193, 15, 27)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(193, 15, 27)",
+          "borderWidth": "10px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        },
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "home ireauto 2000",
+          "href": "/",
+          "bg": "rgb(193, 15, 27)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(193, 15, 27)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 800,
+     "padD": [
+      "54px",
+      "0px"
+     ],
+     "padM": [
+      "50.64px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.313,
+       "shadow": "rgba(0, 0, 0, 0.3) 0px 2px 18px 0px",
+       "modules": [
+        {
+         "type": "blurb",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "24px",
+          "fontWeight": "500",
+          "color": "rgb(75, 76, 75)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "33.6px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "title": "Taller Mecánico",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/Baterias-en-Tenerife-garantia-Grupo-Ireauto.jpg",
+          "alt": "Oferta Baterías taller en Tenerife",
+          "w": 800,
+          "h": 600
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.313,
+       "shadow": "rgba(0, 0, 0, 0.3) 0px 2px 18px 0px",
+       "modules": [
+        {
+         "type": "blurb",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "24px",
+          "fontWeight": "500",
+          "color": "rgb(75, 76, 75)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "33.6px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "title": "Ofertas Ocasión",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/Ocasion-FORD-Kaplus-TiVCT-51kW-Ultimate-de-segunda-mano-en-Tenerife_01.jpg",
+          "alt": "venta coches segunda mano en Tenerife",
+          "w": 800,
+          "h": 600
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.313,
+       "shadow": "rgba(0, 0, 0, 0.3) 0px 2px 18px 0px",
+       "modules": [
+        {
+         "type": "blurb",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "padding": "18px 18px 0px",
+         "paddingM": "16.88px 16.88px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "24px",
+          "fontWeight": "500",
+          "color": "rgb(75, 76, 75)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "33.6px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "600",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "title": "Compra Segura",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/Logo-WeCarPro-Orom_512x384.png",
+          "alt": "Promoción Citroen C4 eléctrico en Santa Cruz de Tenerife",
+          "w": 512,
+          "h": 384
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

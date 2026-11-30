@@ -1,0 +1,144 @@
+{
+ "slug": "politica-de-calidad-y-medio-ambiente",
+ "title": "POLÍTICA DE CALIDAD Y MEDIO AMBIENTE - Ireauto 2000",
+ "description": "Política de Calidad y Medio Ambiente que IREAUTO 2000, organización dedicada a la mecánica y al sector del automovil en Tenerife, aplica en sus procesos",
+ "sections": [
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "50px",
+    "50px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "86.3906px",
+      "43.1875px"
+     ],
+     "padM": [
+      "23.3906px",
+      "11.6875px"
+     ],
+     "padX": [
+      "86.3906px",
+      "72px"
+     ],
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Logo-IREAUTO-VC-Plano-RG-1920-PNG.png\"), linear-gradient(rgba(242, 242, 242, 0.8) 0%, rgba(242, 242, 242, 0.74) 100%)",
+      "size": "contain, contain",
+      "pos": "50% 50%, 50% 50%"
+     },
+     "cols": [
+      {
+       "frac": 0.983,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(51, 51, 51)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "24px",
+          "fontWeight": "600",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "center",
+          "fontSizeM": "20px",
+          "lineHeightM": "20px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "13px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2><img src=\"/sites/ireauto/uploads/cropped-Logo-Ireauto-Citroen-Tenerife-500P24-300x300.png\" width=\"124\" height=\"124\" alt=\"\"></h2>\n<h2></h2>\n<h2></h2>\n<h2></h2>\n<h2>POLÍTICA DE CALIDAD Y MEDIO AMBIENTE</h2>\n\n<p><span style=\"color: #ff0000;\"><strong>IREAUTO 2000 S.L.U</strong></span> es una organización dedicada a la mecánica con experiencia desde 1998. abarca prácticamente todas las necesidades de nuestros clientes en Canarias del sector del automóvil tanto en turismos como en vehículos industriales</p>\n<p>&nbsp;Adaptamos, mantenemos y mejoramos un Sistema de Gestión Integrado como marco de referencia para toda decisión estratégica que afecte a nuestra organización cumpliendo los requisitos legales y reglamentarios aplicables, así como cualquier otro requisito que la empresa adquiera con nuestros grupos de interés, bajo las normas ISO9001:2026 e ISO14001:2026, así como de la UNE 66102: 2025 Sistemas de Gestión de Centros de Tacógrafos.</p>\n<p>&nbsp;Encadenamos los procesos, con información técnica actualizada, equipos calibrados y diagnosis adecuados, capacitando a nuestro equipo en nuevas tecnologías, revisando garantías y tiempos de entrega para optimizar los procesos de taller y se convierta en una mejora continua en ofrecer reparaciones fiables y seguras, con ética profesional de asesoramiento personalizado y honesto.</p>\n<p>&nbsp;Comprometidos especialmente con la protección del medio ambiente, estableciendo una sistemática de trabajo que contribuya al desarrollo sostenible, para prevenir la posible contaminación del entorno y gestionar los recursos de forma eficiente, priorizar la economía circular y el mantenimiento preventivo que alarga la vida de los vehículos, reducir los consumos y minimizar emisiones atmosféricas adaptándonos a la normativa vigente. Analizando la influencia de las cuestiones relativas al cambio climático en la organización.</p>\n<p>&nbsp;Estos principios serán comunicados y seguidos por todo el personal que forma parte de la empresa siendo responsable de su conocimiento y aplicación.</p>\n<p>&nbsp;Esta política integrada sirve de base para el establecimiento de objetivos, metas y mejoras de la empresa, será revisada anualmente para asegurar su vigencia y eficacia y estará a disposición de nuestros clientes, proveedores y partes interesadas en nuestras instalaciones y web coorporativa.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>\n\n<p>La Dirección</p>\n<p>Ireauto 2000 SLU</p>\n<p>26/11/26</p>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(51, 51, 51)",
+         "padding": "60px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "13px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p style=\"text-align: center;\">P Política Integrada&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rev.07&nbsp; &nbsp; &nbsp; &nbsp; &nbsp;Página 1 de 1</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "VOLVER A LA WEB",
+          "href": "/",
+          "bg": "rgb(51, 51, 51)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Saira Extra Condensed",
+          "fontSize": "20px",
+          "letterSpacing": "2px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "legal",
+    "legal"
+   ]
+  }
+ ]
+}

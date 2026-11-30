@@ -1,0 +1,2311 @@
+{
+ "slug": "taller-cambio-kit-distribucion-tenerife",
+ "title": "Oferta cambio KIT distribución en Tenerife | Promo taller IREAUTO -20%",
+ "description": "El taller IREAUTO 2000 en Tenerife ofrece una promoción para cambiar el KIT de distribución de cualquier vehículo con un descuento del -20%",
+ "sections": [
+  {
+   "hideD": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(7, 7, 31)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "40px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "48px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>KIT<br>DISTRIBUCIÓN</h2>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideD": true,
+     "padD": [
+      "0px",
+      "10px"
+     ],
+     "padM": [
+      "0px",
+      "10px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wM": 312,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Oferta-cambio-kit-distribucion-taller-Ireauto-en-Tenerife-descuento-20.jpg",
+          "alt": "",
+          "w": 1200,
+          "h": 1200
+         }
+        },
+        {
+         "type": "button",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "Ver Promo Ireauto",
+          "href": "/taller-cambio-kit-distribucion-tenerife/#promocion-kit-distribucion-taller-tenerife",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(213, 26, 39)",
+          "border": "rgb(213, 26, 39)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "14px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideD": true,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-cambio-kit-distribucion-Ireauto-en-Tenerife-oferta.jpg",
+          "alt": "",
+          "w": 1200,
+          "h": 800
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "#promo",
+    "promocion-kit-distribucion-taller-tenerife"
+   ]
+  },
+  {
+   "hideM": true,
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "modules": [
+    {
+     "type": "header",
+     "hideM": true,
+     "bg": "rgb(126, 190, 197)",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Taller-cambio-kit-distribucion-Ireauto-en-Tenerife-promocion-descuento-20.jpg\")",
+      "size": "cover",
+      "pos": "50% 100%"
+     },
+     "align": "left",
+     "color": "rgb(255, 255, 255)",
+     "h": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "120px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "2px",
+      "lineHeight": "120px",
+      "textAlign": "left"
+     },
+     "p": {
+      "fontFamily": "Open Sans",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "23.8px",
+      "textAlign": "left"
+     },
+     "title": "KIT",
+     "subtitle": "DISTRIBUCIÓN -20%",
+     "buttons": [
+      {
+       "text": "VER PROMOCIÓN",
+       "href": "/taller-cambio-kit-distribucion-tenerife/#promo-kit-distribucion",
+       "bg": "rgb(193, 15, 27)",
+       "color": "rgb(255, 255, 255)",
+       "border": "rgb(193, 15, 27)",
+       "borderWidth": "5px",
+       "radius": "3px",
+       "fontFamily": "Teko",
+       "fontSize": "18px",
+       "letterSpacing": "4px",
+       "align": "left"
+      },
+      {
+       "text": "PEDIR CITA",
+       "href": "/taller-cambio-kit-distribucion-tenerife/#cita-taller-promo-kit",
+       "bg": "rgb(255, 255, 255)",
+       "color": "rgb(193, 15, 27)",
+       "border": "rgb(255, 255, 255)",
+       "borderWidth": "5px",
+       "radius": "3px",
+       "fontFamily": "Teko",
+       "fontSize": "18px",
+       "letterSpacing": "4px",
+       "align": "left"
+      }
+     ],
+     "height": 747,
+     "overlay": "rgba(102, 102, 102, 0.12)",
+     "h1": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "120px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "2px",
+      "lineHeight": "120px",
+      "textAlign": "left"
+     },
+     "sub": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "45px",
+      "fontWeight": "700",
+      "color": "rgb(51, 51, 51)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "67.5px",
+      "textAlign": "left"
+     }
+    }
+   ],
+   "rows": []
+  },
+  {
+   "hideD": true,
+   "padD": [
+    "54px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(7, 7, 31)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "25px",
+      "0px"
+     ],
+     "padM": [
+      "25px",
+      "0px"
+     ],
+     "bg": "rgb(7, 7, 31)",
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "50px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "70px",
+          "textAlign": "center",
+          "fontSizeM": "40px",
+          "lineHeightM": "56px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "left",
+          "textAlignM": "center",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<h3>seguridad y +</h3>\n<p>La seguridad es lo primero, pero la economía también importa. Por eso el Taller IREAUTO 2000 te ayuda con un descuento web del 20% en el cambio del KIT de distribución. Así no solo te ahorrarás en la factura sino también evitando los costosos imprevistos por falta de mantenimiento de tu vehículo</p>"
+        },
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>La promoción del TALLER IREAUTO 2000 incluye el -20% en los recambios de sustitución del KIT de distribución</p>",
+         "title": "-20% en recambios",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/car.png",
+          "alt": "",
+          "w": 128,
+          "h": 128
+         }
+        },
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "30px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>La promoción KIT distribución incluye el -20% de descuentao también la mano de obra</p>",
+         "title": "-20% en Mano de Obra",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/mecanico-en-Tenerife-taller-cambio-correa-kit-distribucion.png",
+          "alt": "Mecánico en Tenerife para el cambio de kit de distribución",
+          "w": 128,
+          "h": 128
+         }
+        },
+        {
+         "type": "image",
+         "hideD": true,
+         "bg": "rgb(23, 23, 40)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 144px",
+         "paddingM": "0px",
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-cambio-correa-de-distribucion-en-Tenerife-Promocion-Ireauto.jpg",
+          "alt": "Taller para cambio correa de distribución en Tenerife",
+          "w": 800,
+          "h": 601,
+          "frame": {
+           "border": "30px solid rgb(193, 15, 27)"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideD": true,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "padding": "0px 72px 28.8px 144px",
+       "paddingM": "15.6px 7.8px 15.6px 39px",
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "paddingM": "11.7px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "34px",
+          "lineHeightM": "47.6px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>SEA CUAL SEA TU VEHÍCULO</h2>"
+        },
+        {
+         "type": "promo",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 40px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.6px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "27px"
+         },
+         "html": "<div><p>Sea cual sea la marca y modelo de tu vehículo te atenderemos en nuestro taller multimarca</p>\n<p>En caso de duda ponte en contacto con TALLER IREAUTO</p>\n<p>La promoción KIT distribución -20% termina el 30 de abril de 2024</p>\n<p>¿Necesitas ahorrar en tu próximo cambio de KIT de distribución?</p>\n<p>¿Quieres conducir con total seguridad y evitar los indeseados y costosos imprevistos?</p>\n<p>Entonces quieres que IREAUTO 2000 sea tu taller de confianza</p></div>",
+         "button": {
+          "text": "PIDE TU CITA",
+          "href": "/taller-cambio-kit-distribucion-tenerife/#cita-taller-promo-kit",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "5px",
+          "align": "left"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 1,
+       "hideD": true,
+       "hideM": true,
+       "bgImage": {
+        "css": "linear-gradient(rgb(255, 255, 255) 15%, rgba(255, 255, 255, 0) 15%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": []
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "mobile-services",
+    "recambios-accesorios"
+   ]
+  },
+  {
+   "hideM": true,
+   "padD": [
+    "40px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(7, 7, 31)",
+   "rows": [
+    {
+     "hideM": true,
+     "width": 1440,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "44px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "61.6px",
+          "textAlign": "left",
+          "fontSizeM": "40px",
+          "lineHeightM": "56px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "left",
+          "textAlignM": "center",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<h3>seguridad y +</h3>\n<p>La seguridad es lo primero, pero la economía también importa. Por eso el Taller IREAUTO 2000 te ayuda con un descuento web del 20% en el cambio del KIT de distribución. Así no solo te ahorrarás en la factura sino también evitando los costosos imprevistos por falta de mantenimiento de tu vehículo</p>"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wD": 427,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Oferta-cambio-kit-distribucion-taller-Ireauto-en-Tenerife-descuento-20.jpg",
+          "alt": "",
+          "w": 1200,
+          "h": 1200
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "44px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "61.6px",
+          "textAlign": "left",
+          "fontSizeM": "40px",
+          "lineHeightM": "56px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "left",
+          "textAlignM": "center",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<h3>¿…y si no soy cliente…?</h3>\n<p>Esta es una ocasión perfecta para comprobar la calidad los servicios de taller que ofrecemos y hacerse cliente de IREAUTO 2000</p>\n<p>…también contamos contigo</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideM": true,
+     "width": 1440,
+     "padD": [
+      "0px",
+      "135px"
+     ],
+     "padM": [
+      "0px",
+      "126.6px"
+     ],
+     "bg": "rgb(7, 7, 31)",
+     "cols": [
+      {
+       "frac": 1,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "padding": "0px 0px 25px",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>La promoción del TALLER IREAUTO 2000 incluye el -20% en los recambios de sustitución del KIT de distribución</p>",
+         "title": "-20% en recambios",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/car.png",
+          "alt": "",
+          "w": 128,
+          "h": 128
+         }
+        },
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>La promoción KIT distribución incluye el -20% de descuentao también la mano de obra</p>",
+         "title": "-20% en Mano de Obra",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/mecanico-en-Tenerife-taller-cambio-correa-kit-distribucion.png",
+          "alt": "Mecánico en Tenerife para el cambio de kit de distribución",
+          "w": 128,
+          "h": 128
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideM": true,
+     "width": 1440,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.6,
+       "hideM": true,
+       "padding": "0px 72px 28.8px 144px",
+       "paddingM": "15.6px 7.8px 15.6px 39px",
+       "modules": [
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "paddingM": "11.7px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "34px",
+          "lineHeightM": "47.6px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>SEA CUAL SEA TU VEHÍCULO</h2>"
+        },
+        {
+         "type": "promo",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 40px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.6px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "27px"
+         },
+         "html": "<div><p>Sea cual sea la marca y modelo de tu vehículo te atenderemos en nuestro taller multimarca</p>\n<p>En caso de duda ponte en contacto con TALLER IREAUTO</p>\n<p>La promoción KIT distribución -20% termina el 30 de abril de 2024</p>\n<p>¿Necesitas ahorrar en tu próximo cambio de KIT de distribución?</p>\n<p>¿Quieres conducir con total seguridad y evitar los indeseados y costosos imprevistos?</p>\n<p>Entonces quieres que IREAUTO 2000 sea tu taller de confianza</p></div>",
+         "button": {
+          "text": "PIDE TU CITA",
+          "href": "/taller-cambio-kit-distribucion-tenerife/#cita-taller-promo-kit",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "5px",
+          "align": "left"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.4,
+       "hideM": true,
+       "bgImage": {
+        "css": "linear-gradient(rgb(255, 255, 255) 15%, rgba(255, 255, 255, 0) 15%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "image",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 144px",
+         "paddingM": "0px",
+         "wD": 576,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-cambio-correa-de-distribucion-en-Tenerife-Promocion-Ireauto.jpg",
+          "alt": "",
+          "w": 800,
+          "h": 601,
+          "frame": {
+           "border": "29px solid rgb(193, 15, 27)"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "promo-kit-distribucion",
+    "recambios-accesorios"
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "54px"
+   ],
+   "padM": [
+    "0px",
+    "50px"
+   ],
+   "bg": "rgb(7, 7, 31)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "45px",
+      "18px"
+     ],
+     "padM": [
+      "50.64px",
+      "50.64px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(196, 196, 196)",
+         "padding": "18px 0px",
+         "paddingM": "16.88px 0px",
+         "border": "3px solid rgb(83, 212, 218)",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(196, 196, 196)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center",
+          "fontSizeM": "17px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "PEDIR CITA Y APROVECHAR<br>\n<span style=\"font-size: 25px; color: #ff5473; font-weight: bold; line-height: 36px;\"> Campaña -20%</span>"
+        },
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(196, 196, 196)",
+         "padding": "18px 0px",
+         "paddingM": "16.88px 0px",
+         "border": "3px solid rgb(83, 212, 218)",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(196, 196, 196)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center",
+          "fontSizeM": "17px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "PEDIR CITA Y APROVECHAR &nbsp;<span style=\"font-size: 25px; color: #ff5473; font-weight: bold;\">Campaña -20%</span>"
+        },
+        {
+         "type": "code",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "cita-taller-promo-kit",
+    "campaña-aire-acondicionado"
+   ]
+  },
+  {
+   "padD": [
+    "35px",
+    "30px"
+   ],
+   "padM": [
+    "0px",
+    "10px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1152,
+     "padD": [
+      "35px",
+      "27px"
+     ],
+     "padM": [
+      "35px",
+      "30px"
+     ],
+     "bg": "rgba(255, 255, 255, 0.9)",
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 184,
+         "wM": 148,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Logo-Ireauto-Citroen-Tenerife-500P24.png",
+          "alt": "",
+          "w": 500,
+          "h": 500
+         }
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px 60px",
+         "paddingM": "40px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "700",
+          "color": "rgb(51, 59, 68)",
+          "textTransform": "uppercase",
+          "letterSpacing": "1px",
+          "lineHeight": "54px",
+          "textAlign": "left",
+          "fontSizeM": "22px",
+          "lineHeightM": "33px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgb(51, 59, 68)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "html": "<h2>NUEVOS SERVICIOS TALLER</h2><div><p><span>Estimados clientes y usuarios,</span></p>\n<p><b>IREAUTO 2000</b> ha introducido nuevos servicios para darte la mejor respuesta y facilitarte las cosas:</p>\n<p><i style=\"color: #ce122d;\"></i>&nbsp; Por eso seguimos poniendo a tu disposición el servicio <b>MECÁNICO A DOMICILIO</b> con el que recogemos y después entregamos tu vehículo reparado en la dirección que nos indiques, de tal manera que no será necesario que te desplaces. Fácil, Rápido y Seguro</p>\n<p><i style=\"color: #ce122d;\"></i>&nbsp; Aprovecha la nueva <b>PROMO 30% CAMBIO DE BATERÍA</b></p>\n<p><i style=\"color: #ce122d;\"></i>&nbsp; <b>NUEVO LABORATORIO DIÉSEL a tu disposición: AHORRA en la reparación de tu vehículo diésel</b></p>\n<p><!--<i class=\"fa fa-chevron-right fa-1x\" style=\"color: #CE122D;\"></i>&nbsp; <b> SERVICIO PUERTA A PUERTA IREAUTO.</b> Hemos preparado un nuevo servicio de recogida y entrega del vehículo en la dirección que nos indiques, de tal manera que no será necesario que te desplaces. El servicio estará garantizado en la zona metropolitana (Santa Cruz de Tenerife - La Laguna). Por favor, consultanos el resto de zonas</p>\n<p>--></p>\n<p>Contacta con IREAUTO 2000 y pídenos cita. Te ayudamos!</p></div>",
+         "title": "NUEVOS SERVICIOS TALLER",
+         "button": {
+          "text": "922 235 064",
+          "href": "tel:+34922235064",
+          "bg": "rgb(193, 15, 27)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(193, 15, 27)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "5px",
+          "align": "left"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideD": true,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-en-Tenerife-Ireauto-2000-iniciativa-solidaria-sanitarios.jpg",
+          "alt": "",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "especiales"
+   ]
+  },
+  {
+   "padD": [
+    "70px",
+    "100px"
+   ],
+   "padM": [
+    "70px",
+    "60px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "bgImage": {
+    "css": "linear-gradient(rgba(255, 255, 255, 0.6) 0%, rgb(255, 255, 255) 92%)",
+    "size": "cover",
+    "pos": "50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1152,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "85px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "110.5px",
+          "textAlign": "center",
+          "fontSizeM": "50px",
+          "lineHeightM": "65px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "36px",
+          "textAlign": "center"
+         },
+         "html": "<h2>NUEVA APP <span style=\"color:#C10F1B !important;\">Ireauto</span></h2>"
+        },
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "85px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "110.5px",
+          "textAlign": "center",
+          "fontSizeM": "50px",
+          "lineHeightM": "65px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "36px",
+          "textAlign": "center"
+         },
+         "html": "<h2>NUEVA APP <span style=\"color:#C10F1B !important;\">Ireauto 2000</span></h2>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "et_pb_video",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "border": "25px solid rgb(255, 255, 255)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><div><iframe title=\"Ireauto Spot APP\" src=\"https://www.youtube.com/embed/J48W7TLMzHU?feature=oembed\"></iframe></div></div>"
+        },
+        {
+         "type": "blurb",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Solicita una cita en el Taller IREAUTO, verifica el estado de la reparación, aprueba tus presupuestos, paga cómodamente desde la APP, chatea y alquila un vehículo de sustitución</p>",
+         "title": "App Ireauto",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "app-taller"
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(193, 15, 27)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.367,
+       "padding": "86.4px 0px 0px 57.6px",
+       "paddingM": "35.1px 31.2px 11.7px 39px",
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "paddingM": "11.7px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "40px",
+          "lineHeightM": "56px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>CITA PREVIA TALLER</h2>"
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 40px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "27.2px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Para su comodidad puede solicitar su cita previa cualquier día y en cualquier momento a través de nuestro Formulario de Citas Previas para Taller</p>\n<p>IREAUTO 2000 le recuerda que el horario de taller es de Lunes a Viernes de 07:00 a 17:00 h. En comentarios puede indicarnos los días y horarios de su preferencia. La cita le será confirmada en la mayor brevedad</p>\n<p>Estaremos encantados de atenderle. Somos su Taller de confianza</p></div>"
+        }
+       ]
+      },
+      {
+       "frac": 0.578,
+       "bg": "rgb(255, 255, 255)",
+       "bgImage": {
+        "css": "linear-gradient(rgb(255, 255, 255) 15%, rgba(255, 255, 255, 0) 15%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "padding": "0px 0px 28.8px",
+       "paddingM": "39px 11.7px 31.2px",
+       "modules": [
+        {
+         "type": "form",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 72px",
+         "paddingM": "0px 23.4px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "28px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "fields": [
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_name_1",
+           "placeholder": "Nombre",
+           "half": true,
+           "label": "Nombre",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_surname_1",
+           "placeholder": "Apellidos",
+           "half": true,
+           "label": "Apellidos",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_phone_1",
+           "placeholder": "Teléfono",
+           "half": true,
+           "label": "Teléfono",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_email_1",
+           "placeholder": "Email",
+           "half": true,
+           "label": "Email",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_matricula_1",
+           "placeholder": "Matrícula",
+           "half": true,
+           "label": "Matrícula",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_modelo_1",
+           "placeholder": "Modelo",
+           "half": true,
+           "label": "Modelo",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_kms_1",
+           "placeholder": "Kms",
+           "half": true,
+           "label": "Kms",
+           "options": []
+          },
+          {
+           "tag": "select",
+           "type": "select-one",
+           "name": "et_pb_contact_motivo_1",
+           "placeholder": "Motivo",
+           "half": true,
+           "label": "Motivo",
+           "options": [
+            "Motivo",
+            "Reparación",
+            "Revisión",
+            "Chapa y Pintura",
+            "Pre ITV",
+            "Otros"
+           ]
+          },
+          {
+           "tag": "textarea",
+           "type": "textarea",
+           "name": "et_pb_contact_message_1",
+           "placeholder": "Comentarios",
+           "half": false,
+           "label": "Comentarios",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "hidden",
+           "name": "et_pb_contact_field_10_1",
+           "placeholder": "Nuevo campo",
+           "half": false,
+           "label": "Nuevo campo",
+           "options": [
+            "He leído y acepto la Política de Privacidad"
+           ]
+          }
+         ],
+         "button": "PEDIR CITA"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgba(0, 0, 0, 0.84)",
+         "padding": "0px 72px 28.8px",
+         "paddingM": "31.2px 19.5px 7.8px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "color": "rgba(0, 0, 0, 0.84)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "18px",
+          "textAlign": "left"
+         },
+         "html": "<p>La finalidad y uso previsto, tanto de los datos en sí mismos como de su tratamiento, es prestarle el servicio que nos solicita. Algunas casillas de este formulario son obligatorias. Tenga en cuenta que algunas finalidades pueden ser necesarias para poder prestarle el servicio, en el caso de NO marcar dichas casillas, no se podrá prestar el servicio. Si no lo ha hecho ya, puede consultar ahora nuestra <a style=\"color: #C10F1B\" href=\"/politica-de-privacidad/\">Política de Privacidad</a></p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1440,
+     "padD": [
+      "100.8px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.367,
+       "bgImage": {
+        "css": "linear-gradient(rgb(255, 255, 255) 15%, rgba(255, 255, 255, 0) 15%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "image",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wD": 528,
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "href": "https://citroenocasion.com/",
+         "image": {
+          "src": "/sites/ireauto/uploads/Cita-previa-taller-mecanico-ireauto-telefono-o-whatsapp.jpg",
+          "alt": "Pedir cita taller mecánico multimarca Tenerife",
+          "w": 800,
+          "h": 600,
+          "frame": {
+           "border": "30px solid rgb(255, 255, 255)"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.578,
+       "padding": "14.4px 57.6px 0px",
+       "paddingM": "0px 39px",
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "paddingM": "11.7px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "36px",
+          "lineHeightM": "50.4px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>CITA PREVIA POR TELÉFONO</h2>"
+        },
+        {
+         "type": "promo",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 0px 0px",
+         "paddingM": "0px 40px 54.6px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "27.2px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Si lo prefiere contacte para cita previa del Taller por teléfono o Whatsapp</p>\n<p>IREAUTO 2000 le recuerda que el horario de taller es de Lunes a Viernes de 07:00 a 17:00 h.</p>\n<p style=\"text-align: left;\"><i style=\"color: #fff;\"></i>&nbsp; 922 235 064&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>\n<p><i style=\"color: #00e676;\"></i>&nbsp; 616 623 477</p></div>",
+         "button": {
+          "text": "pide tu cita",
+          "href": "tel:+34922235064",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "5px",
+          "align": "left"
+         }
+        },
+        {
+         "type": "promo",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 0px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "27.2px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Si lo prefiere contacte para cita previa del Taller por teléfono o Whatsapp</p>\n<p>IREAUTO 2000 le recuerda que el horario de taller es de Lunes a Viernes de 07:00 a 17:00 h.</p>\n<p style=\"text-align: left;\"><i style=\"color: #fff;\"></i>&nbsp; 922 235 064&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i style=\"color: #00e676;\"></i>&nbsp; 616 623 477</p></div>",
+         "button": {
+          "text": "pide tu cita",
+          "href": "tel:+34922235064",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "5px",
+          "align": "left"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "cita-taller",
+    "_wpnonce-et-pb-contact-form-submitted-1"
+   ]
+  },
+  {
+   "padD": [
+    "28.8px",
+    "40px"
+   ],
+   "padM": [
+    "15.6px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "center",
+         "color": "rgb(23, 23, 40)",
+         "maxWidth": "80%",
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "65px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "none",
+          "letterSpacing": "1px",
+          "lineHeight": "91px",
+          "textAlign": "center",
+          "fontSizeM": "25px",
+          "lineHeightM": "35px"
+         },
+         "html": "<p>¿Qué opinan nuestros clientes del servicio de <span style=\"color:#C10F1B !important;\">IREAUTO 2000?</span></p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "115.188px"
+     ],
+     "padM": [
+      "30px",
+      "3.89062px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“Atención muy profesional y personalizada. Me han dado toda la información y todas las facilidades. Para mí es la mejor opción”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“Para mi es el mejor taller de mecánica que hay en Santa Cruz de Tenerife, tanto en servicio como en calidad”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“Confío en Ireauto porque llevan toda la vida dando servicio a mi familia y ahora a mi empresa. Su servicio de taller es de 10”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "bgImage": {
+    "css": "linear-gradient(rgba(24, 30, 36, 0.9) 0%, rgba(213, 26, 39, 0.69) 100%), url(\"/sites/ireauto/uploads/car-dealer-34.jpg\")",
+    "size": "cover, cover",
+    "pos": "50% 50%, 50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.5,
+       "bgImage": {
+        "css": "url(\"/sites/ireauto/uploads/Promocion-Concesionario-Citroen-Tenerife-C3-960x540.jpg\")",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "padding": "172.797px 60px 86.3906px 144px",
+       "paddingM": "97.5px 11.6875px 0px",
+       "modules": [
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": []
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "25.6px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\"><i></i><a href=\"mailto:industrial@ireauto.com\" target=\"_blank\">industrial@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922622896\"><span>922 622 896</span></a><span>&nbsp;</span>&nbsp; &nbsp;<span>&nbsp;</span><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34672398473\">672 398 473</a><i></i></p>\n<p style=\"text-align: left;\">Calle 305,&nbsp; Nº. 1<br>Pol. Ind. Costa Sur<br>38009 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 226,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "frac": 0.5,
+       "bg": "rgb(193, 15, 27)",
+       "padding": "115.188px 115.188px 86.3906px 100.797px",
+       "paddingM": "58.5px 39px 62.3906px",
+       "modules": [
+        {
+         "type": "form",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "40px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "48px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "title": "Envía un Mensaje",
+         "text": "<label>Nombre</label>\n\t\t\t\t<input>",
+         "fields": [
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_name_2",
+           "placeholder": "Nombre",
+           "half": false,
+           "label": "Nombre",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_email_2",
+           "placeholder": "Email",
+           "half": true,
+           "label": "Email",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_phone_2",
+           "placeholder": "Teléfono",
+           "half": true,
+           "label": "Teléfono",
+           "options": []
+          },
+          {
+           "tag": "textarea",
+           "type": "textarea",
+           "name": "et_pb_contact_message_2",
+           "placeholder": "Mensaje",
+           "half": false,
+           "label": "Mensaje",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "hidden",
+           "name": "et_pb_contact_aviso_legal_2",
+           "placeholder": "Aviso Legal",
+           "half": false,
+           "label": "Aviso Legal",
+           "options": [
+            "La información solicitada tiene carácter voluntario. Los datos personales facilitados serán incorporados a los ficheros de Ireauto 2000 con el único fin de atender las consultas y servicios solicitados. En ningún caso serán cedidos a terceros, compartidos ni utilizados para prospección comercial de productos o servicios. En cualquier caso, puede ejercer los derechos de acceso, rectificación, oposición y/o cancelación por escrito, con su DNI/NIE, dirigido al correo electrónico info@ireauto.com"
+           ]
+          }
+         ],
+         "button": "Enviar Mensaje"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "contacto",
+    "_wpnonce-et-pb-contact-form-submitted-2"
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(248, 249, 250)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 6px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1187.743685895442!2d-16.286556458019305!3d28.44393812817303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc41ccc33a0d4195%3A0xd9293d9454b47ed7!2sIreauto%202000!5e0!3m2!1ses!2ses!4v1572615142951!5m2!1ses!2ses\" width=\"1920\" height=\"600\"></iframe>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "financing"
+   ]
+  }
+ ]
+}

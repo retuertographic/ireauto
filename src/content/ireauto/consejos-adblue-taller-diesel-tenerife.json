@@ -1,0 +1,830 @@
+{
+ "slug": "consejos-adblue-taller-diesel-tenerife",
+ "title": "Consejos Adblue Taller Diesel Tenerife - Ireauto 2000",
+ "description": "Taller Ireauto te explica que es el AdBlue y te ofrece consejos para optimizar el rendimiento del motor y evitar los problemas más habituales",
+ "sections": [
+  {
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(28, 27, 26)",
+   "modules": [
+    {
+     "type": "header",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/que-es-el-adblue-y-consejos-para-evitar-y-solucionar-problemas-en-coches-diesel.jpg\"), linear-gradient(rgba(3, 8, 24, 0.41) 0%, rgba(3, 8, 24, 0.85) 100%)",
+      "size": "cover, cover",
+      "pos": "50% 50%, 50% 50%"
+     },
+     "align": "left",
+     "color": "rgb(255, 255, 255)",
+     "h": {
+      "fontFamily": "Open Sans",
+      "fontSize": "26px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "26px",
+      "textAlign": "left",
+      "fontSizeM": "16px",
+      "lineHeightM": "16px"
+     },
+     "p": {
+      "fontFamily": "Open Sans",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "23.8px",
+      "textAlign": "left"
+     },
+     "title": "¿QUÉ ES AL ADBLUE?CONSEJOS",
+     "subtitle": "Si tienes un coche diésel a partir de 2014 este post te interesa",
+     "height": 747,
+     "heightM": 675,
+     "overlay": "rgba(12, 113, 195, 0.07)",
+     "h1": {
+      "fontFamily": "Open Sans",
+      "fontSize": "26px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "26px",
+      "textAlign": "left",
+      "fontSizeM": "16px",
+      "lineHeightM": "16px"
+     },
+     "sub": {
+      "fontFamily": "Montserrat",
+      "fontSize": "18px",
+      "fontWeight": "700",
+      "color": "rgb(218, 192, 233)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "23.8px",
+      "textAlign": "left"
+     }
+    }
+   ],
+   "rows": []
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "50px",
+    "50px"
+   ],
+   "bg": "rgb(2, 10, 45)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "16px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>¿Qué es el AdBlue?</h2>\n<p>El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la eficiencia y reducir las emisiones contaminantes de los vehículos diésel. Se trata de una solución líquida compuesta por urea de alta pureza y agua desmineralizada que se inyecta en el sistema de escape de los vehículos equipados con la tecnología SCR (Reducción Catalítica Selectiva). El AdBlue reacciona con los gases de escape y convierte los óxidos de nitrógeno nocivos en nitrógeno y agua, dos elementos inofensivos para el medio ambiente. Además de su efectividad y beneficios medioambientales, el uso de AdBlue es muy fácil, solo tienes que asegurarte de rellenar el depósito de AdBlue cuando sea necesario. ¿Pero realmente es así de sencillo?…sigue leyendo</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "que-es-adblue"
+   ]
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "50px",
+    "50px"
+   ],
+   "bg": "rgba(7, 32, 99, 0.2)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "16px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>Normativa europea AdBlue</h2>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "0px",
+      "27px"
+     ],
+     "padM": [
+      "0px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.472,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "A partir del año 2014 entra en vigor las normativas europeas de emisiones y anticontaminación que buscaban provocar la introducción de nuevos sistemas y avanzadas tecnologías con el objetivo de que las emisiones de vehículos diésel fueran más limpias.<br>\nNace así la <b>normativa Euro 6</b>, un sistema estandarizado y obligatorio en todos los vehículos diésel. En los últimos años, se han ido sucediendo las distintas versiones de las Normas Euro 6.1, 6.2, 6.3 y 6.4 h ampliándose sucesivamente las limitaciones a los fabricantes. Estos han buscado diferentes soluciones y alternativas, como es el uso de AdBlue que incorporan muchos coches diésel, como puede ser el tuyo."
+        }
+       ]
+      },
+      {
+       "frac": 0.472,
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 510,
+         "wM": 312,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/normativa-adblue-y-consejos-para-evitar-y-solucionar-problemas-en-coches-diesel.jpg",
+          "alt": "Taller especialista en descarbonizacion de motores diesel y gasolina en Tenerife",
+          "w": 800,
+          "h": 600
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "16px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>¿Cómo aplica mi vehículo diésel la Euro 6?</h2>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "0px",
+      "20px"
+     ],
+     "padM": [
+      "0px",
+      "20px"
+     ],
+     "cols": [
+      {
+       "frac": 0.472,
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 510,
+         "wM": 312,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/consejos-taller-deposito-adblue-vehiculos-diesel-tenerife.jpg",
+          "alt": "Consejos taller para mantenimiento adblue vehiculos diésel en Tenerife",
+          "w": 800,
+          "h": 600
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.472,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "Depende del año de fabricación de tu vehículo, y aplicaría la Euro 6 así:\n<p><b>Norma 6.1 (2014 a 2017) </b>. Llenado de AdBlue en el maletero, coincide con el mantenimiento a los 20.000 Km</p>\n<p><b>Norma 6.2 (2017 a 2019)</b>. Mayor consumo de AdBlue, boca de llenado en la trampilla de carburante.</p>\n<p><b>Norma 6.3 (2020 a 2022)</b>. Mayor severidad en límites de emisiones, consumo de AdBlue depende del tipo de uso</p>\n<p><b>Norma 6.4 (desde 2023 hasta hoy)</b>. Mejoras en componentes y sistemas, adopción de componentes más precisos</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "16px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>Consejos si tienes un vehículo diésel con AdBlue</h2>\n<p>Si conduces un vehículo diésel fabricado a partir de 2014 estos consejos te interesan para prevenir problemas frecuentes relacionados con el sistema AdBlue:</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "bg": "rgb(2, 10, 45)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "hD": 257,
+         "hM": 257,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p>El vehículo debe tener siempre AdBlue suficiente y siempre se debe repostar con más de 10 litros.<br>El sistema avisa de la falta de AdBlue y de la imposibilidad de arrancar<br>el motor cuando queden 700 km para su vaciado total.</p>",
+         "icon": {
+          "ch": "",
+          "color": "rgb(193, 134, 232)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "bg": "rgb(2, 10, 45)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "hD": 209,
+         "hM": 209,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p>Permanecer atento y en caso de nivel bajo de AdBlue, si tu vehículo es de los que se rellenan desde el maletero (Norma Euro 6.1/2014 a 2017), debes acudir a un taller para que sea rellenado por personal especializado</p>",
+         "icon": {
+          "ch": "",
+          "color": "rgb(193, 134, 232)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "bg": "rgb(2, 10, 45)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "hD": 233,
+         "hM": 233,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p>Después de repostar AdBlue espera por lo menos 3 minutos antes de encender el vehículo. En caso contrario es probable que el sistema necesite que se recorran incluso más de 40 km para reconocer el repostado y apagar el testigo AdBlue</p>",
+         "icon": {
+          "ch": "",
+          "color": "rgb(193, 134, 232)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "bg": "rgb(2, 10, 45)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "hD": 209,
+         "hM": 233,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p>En caso de que tu vehículo haya permanecido un largo tiempo inmovilizado, por ejemplo por vacaciones, si proviene de una compraventa, etc, es aconsejable vaciar y enjuagar el depósito de urea y reponerlo con AdBlue nuevo</p>",
+         "icon": {
+          "ch": "",
+          "color": "rgb(193, 134, 232)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "bg": "rgb(2, 10, 45)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "hD": 233,
+         "hM": 233,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p>La urea que contiene el AdBlue se cristaliza con relativa facilidad, lo que suele provocar problemas. Una solución puntual puede ser el uso de aditivos anticristalizantes. Sin embargo, un abuso también puede perjudar el catalizador SCR.</p>",
+         "icon": {
+          "ch": "",
+          "color": "rgb(193, 134, 232)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "bg": "rgb(2, 10, 45)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "hD": 209,
+         "hM": 233,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p>En recorridos cortos la función de escape puede no alcanzar la temperatura suficiente para que el inyector empiece a pulverizar el AdBlue. El mismo problema aparece si el uso del vehículo es continuado pero a bajas revoluciones</p>",
+         "icon": {
+          "ch": "",
+          "color": "rgb(193, 134, 232)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "50px",
+    "50px"
+   ],
+   "bg": "rgb(2, 10, 45)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "16px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>¿Problemas con el depósito de AdBlue?</h2>\n<p>Los vehículos diésel con sistema AdBlue cuentan con un depósito complementario para el aditivo. Éste se puede rellenar en algunas gasolineras, y te da una autonomía de entre 20.000 y 30.000 kilómetros aproximadamente, lo que suele coincidir con los mantenimientos y el cambio de aceite del vehículo.<br>\nEs importante seguir las recomendaciones, porque la  fiabilidad de tu vehículo depende, en gran medida, del rigor en su mantenimiento y uso.<br>\nEn tu vehículo diésel puedes encontrarte con problemas en el depósito de AdBlue, problemas de filtración de la urea dañando los componentes electrónicos del propio depósito, problemas de obstrucción por cristalización del componente urea del AdBlue.</p>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left",
+          "fontSizeM": "16px",
+          "lineHeightM": "16px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>¿Taller especializado en motores diésel en Tenerife?</h2>\n<p>¿Tienes problemas frecuentes con el sistema AdBlue de tu vehículo diésel? En <a href=\"/taller-multimarca-tenerife/\" target=\"_blank\">taller multimarca IREAUTO</a>, te ofrecemos la solución ideal. Contamos con un equipo de expertos en motores diésel en Tenerife, con más de 30 años de experiencia, ahora trabajando desde las nuevas instalaciones específicas para motores diésel <a href=\"/reparacion-inyectores-diesel-tenerife/\" target=\"_blank\">LAB DIÉSEL</a>.</p>\n<p>Ya sea que tu vehículo sea diésel o gasolina, en nuestro taller multimarca IREAUTO encontrarás el servicio perfecto para mantener el motor de tu coche en perfecto estado, evitando visitas inesperadas al taller. Además, podrás disfrutar de todo el potencial de tu motor, como si siempre fuera nuevo, ahorrando dinero en reparaciones costosas. ¡Visítanos y pide cita previa en IREAUTO 2000!</p>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "right"
+         },
+         "html": "<p style=\"text-align: right;\">Copyright © 2023 IREAUTO.es · Todos los Derechos Reservados</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "60px",
+      "27px"
+     ],
+     "padM": [
+      "60px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.209,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 0.209,
+       "modules": [
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "TALLER MULTIMARCA",
+          "href": "/taller-multimarca-tenerife/",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(234, 8, 23)",
+          "border": "rgb(234, 8, 23)",
+          "borderWidth": "2px",
+          "radius": "3px",
+          "fontFamily": "Open Sans",
+          "fontSize": "20px",
+          "letterSpacing": "normal",
+          "align": "center"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.209,
+       "modules": [
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "NUEVO LAB DIÉSEL",
+          "href": "/reparacion-inyectores-diesel-tenerife/",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(234, 8, 23)",
+          "border": "rgb(234, 8, 23)",
+          "borderWidth": "2px",
+          "radius": "3px",
+          "fontFamily": "Open Sans",
+          "fontSize": "20px",
+          "letterSpacing": "normal",
+          "align": "center"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.209,
+       "hideM": true,
+       "modules": []
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "#promo",
+    "#promo"
+   ]
+  }
+ ],
+ "post": {
+  "title": "Consejos Adblue Taller Diesel Tenerife",
+  "meta": "por Ireauto | Ago 14, 2023 | Consejos Taller",
+  "featured": {
+   "src": "/sites/ireauto/uploads/consejos-taller-deposito-adblue-vehiculos-diesel-tenerife.jpg",
+   "alt": "Consejos uso AdBlue por Taller especialista diésel en Tenerife",
+   "w": 800,
+   "h": 600
+  }
+ }
+}

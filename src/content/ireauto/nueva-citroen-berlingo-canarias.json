@@ -1,0 +1,503 @@
+{
+ "slug": "nueva-citroen-berlingo-canarias",
+ "title": "La Nueva Citroen Berlingo en Canarias - Novedades y Consejos",
+ "description": "La Nueva Citroën Berlingo se adapta perfectamente a las necesidades de los usuarios que van a utilizar este monovolumen en Canarias. Descúbrelo en IREAUTO",
+ "sections": [
+  {
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(28, 27, 26)",
+   "modules": [
+    {
+     "type": "header",
+     "bg": "rgba(255, 255, 255, 0)",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Citroen-Berlingo-Ireauto-Tenerife-gama.jpg\")",
+      "size": "cover",
+      "pos": "50% 50%"
+     },
+     "align": "left",
+     "color": "rgb(255, 255, 255)",
+     "padding": "72px 0px",
+     "paddingM": "19.5px 0px",
+     "h": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "70px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "7px",
+      "lineHeight": "105px",
+      "textAlign": "left",
+      "fontSizeM": "35px",
+      "lineHeightM": "52.5px"
+     },
+     "p": {
+      "fontFamily": "Open Sans",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "23.8px",
+      "textAlign": "left"
+     },
+     "title": "NUEVA BERLINGO",
+     "height": 747,
+     "heightM": 657,
+     "overlay": "rgba(0, 0, 0, 0.1)",
+     "h1": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "70px",
+      "fontWeight": "700",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "7px",
+      "lineHeight": "105px",
+      "textAlign": "left",
+      "fontSizeM": "35px",
+      "lineHeightM": "52.5px"
+     }
+    }
+   ],
+   "rows": []
+  },
+  {
+   "padD": [
+    "20px",
+    "80px"
+   ],
+   "padM": [
+    "20px",
+    "80px"
+   ],
+   "bg": "rgb(138, 167, 162)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px 0px 0px",
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "18px",
+          "fontWeight": "300",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.4px",
+          "textAlign": "left"
+         },
+         "html": "<p>Desde su primera aparición en el mercado, allá por 1996, la Citroën Berlingo ha experimentado varias modificaciones para adaptase a los tiempos y se ha convertido en todo un mito de la marca y en su gama. Ahora llega la nueva Citroën Berlingo 2019, un vehículo totalmente nuevo y todavía más versátil por sus opciones de configuración, equipamiento y modularidad.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "adelante"
+   ]
+  },
+  {
+   "padD": [
+    "20px",
+    "40px"
+   ],
+   "padM": [
+    "20px",
+    "40px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(28, 27, 26)",
+         "padding": "40px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "35px",
+          "fontWeight": "500",
+          "color": "rgb(247, 87, 46)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "52.5px",
+          "textAlign": "left",
+          "fontSizeM": "25px",
+          "lineHeightM": "37.5px"
+         },
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "18px",
+          "fontWeight": "300",
+          "color": "rgb(28, 27, 26)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.4px",
+          "textAlign": "left"
+         },
+         "html": "<h2>Nueva Berlingo, la alternativa a los SUV</h2>\n<p>En un momento en el que en el mercado aparecen cada vez más y más modelos SUV, Citroën recupera este monovolumen como un modelo ideal para familias.</p>\n<p>La Nueva Citroën Berlingo cuenta con mucho más espacio interior y en el maletero que cualquier SUV del mercado, lo que lo convierten en un coche familiar excepcional. Tiene capacidad para transportar más que cómodamente entre 5 y 7 pasajeros, dependiendo de la talla que elijamos, con 3 asientos individuales abatibles para tener mayor flexibilidad y acomodar más pasajeros o transportar mayor volumen de carga</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.472,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(28, 27, 26)",
+         "padding": "2px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "35px",
+          "fontWeight": "500",
+          "color": "rgb(247, 87, 46)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "52.5px",
+          "textAlign": "left",
+          "fontSizeM": "25px",
+          "lineHeightM": "37.5px"
+         },
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "18px",
+          "fontWeight": "300",
+          "color": "rgb(28, 27, 26)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.4px",
+          "textAlign": "left"
+         },
+         "html": "<h2>Motorización y Novedades en Berlingo</h2>\n<p>Las nuevos motores que monta el Berlingo ofrecen prestaciones de primer nivel, pero eso sí, respetando el medio ambiente lo cual satisfacerá a una mayoría de usuarios preocupados por el Medio Ambiente y por adquirir un vehículo con garantías de futuro. En gasolina, la gama PureTech: 1.2 PureTech S&amp;S 110 6 velocidades (81 KW) o 130 (96 KW) 8 velocidades automática (EAT8) (la veremos muy pronto). En cuanto a la motorización diésel, la gama BlueHDi 1.5 BlueHDi 75 (56 kW) o 100 (75 KW) o 130 (96 KW) S&amp;S 6 velocidades.</p>\n<p>Una de las mejoras más notables del nuevo Berlingo es su extraordinario comportamiento dinámico gracias a la nueva plataforma que lo convierte en un vehículo muy agradable de conducir.</p>"
+        }
+       ]
+      },
+      {
+       "frac": 0.472,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(28, 27, 26)",
+         "padding": "2px 0px 0px",
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "18px",
+          "fontWeight": "300",
+          "color": "rgb(28, 27, 26)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.4px",
+          "textAlign": "left"
+         },
+         "html": "<p><span>Entre sus novedades tecnológicas destaca el ConnectNav y 19 ayudas a la conducción: cámara de visión trasera, Head-Up Display, regulador de velocidad adaptativo, etc. Además del equipamiento de serie, también, ofertan otros dos acabados: Metropolitan Grey y Wild Green.</span></p>\n<p>En su apariencia es más moderno y robusto que nunca, con un capot más alto, techo panorámico Modutop®, barras de techo y Airbumps® para proteger la carrocería. Las opciones de personalización también están presentes para el exterior con su amplia gama de colores disponibles: Gris Artense, Gris Platino, Deep Blue, Arena, Aqua Green, Rojo Ardent, Blanco Banquise y Negro Onyx.</p>\n<p>Este clásico renovado está disponible en dos “tallas” M y XL.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "image",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wD": 1080,
+         "wM": 312,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/nueva-citroen-berlingo-tallas-ireauto-tenerife-home-3.jpg",
+          "alt": "La nueva citroen Berlingo en tallas M y XL llega a Tenerife",
+          "w": 1920,
+          "h": 1012
+         }
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(28, 27, 26)",
+         "padding": "2px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "35px",
+          "fontWeight": "500",
+          "color": "rgb(247, 87, 46)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "52.5px",
+          "textAlign": "left",
+          "fontSizeM": "25px",
+          "lineHeightM": "37.5px"
+         },
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "18px",
+          "fontWeight": "300",
+          "color": "rgb(28, 27, 26)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.4px",
+          "textAlign": "left"
+         },
+         "html": "<h2>Citroën Berlingo XL</h2>\n<p>Es la primera vez que Citroën lanza este modelo en dos tamaños diferentes. La Citroën Berlingo XL es 35 centímetros más larga que su hermana pequeña, la Berlingo M. Esos centímetros extras sirven para obtener un mayor espacio en el maletero o para mayor confort de los pasajeros. Al igual que la versión M, la Berlingo XL puede acoger a 7 pasajeros. En este modelo la tercera fila de asientos es deslizante y se puede ajustar según las necesidades. Con 5 plazas y la tercera fila abatida, el maletero tendría 850 litros de volumen y hasta 1050 litros quitando la tercera fila de asientos.</p>\n<p>Esta opción que ofrece la marca Citroën, en esta tercera generación del Berlingo, es ideal para quién quiere un espacio extra, sin por ello tener que optar por una furgoneta grande.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "padD": [
+    "20px",
+    "80px"
+   ],
+   "padM": [
+    "20px",
+    "80px"
+   ],
+   "bg": "rgb(138, 167, 162)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "35px",
+          "fontWeight": "500",
+          "color": "rgb(225, 242, 237)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "52.5px",
+          "textAlign": "left",
+          "fontSizeM": "25px",
+          "lineHeightM": "37.5px"
+         },
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "18px",
+          "fontWeight": "300",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.4px",
+          "textAlign": "left"
+         },
+         "html": "<h2>Precio del Citroën Berlingo en Canarias</h2>\n<p>El precio del Nuevo Citroën Berlingo en Canarias parte de unos ajustadísimos 14.000 euros, aproximadamente, dependiendo de motorización y equipamiento. El abanico de precios en el que se mueve, su enorme versatilidad y sus prestaciones lo convierte en una grandísima opción.</p>\n<p>Este monovolumen es sin duda un vehículo espacioso que puede acomodar 7 pasajeros con comodidad. Un vehículo familiar con un diseño atractivo.</p>\n<p>El Citroën Berlingo es un coche ideal para las islas Canarias. Su buen aprovechamiento del espacio interior, lo convierten en un vehículo con una gran capacidad para satisfacer todas las necesidades de una familia. Sin duda un gran aliado para organizar excursiones al monte junto a la familia, salidas a la playa, realizar actividades deportivas llevando todo el equipo, o realizar viajes entre las islas sin restricciones en el equipaje.</p>\n<p>Nuestra recomendación es que lo veas cuanto antes en el Servicio Oficial Citroën en Santa Cruz de Tenerife <a href=\"/\">IREAUTO 2000</a>.</p>\n<p>¡Ven a probarlo!</p>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px 0px 0px",
+         "p": {
+          "fontFamily": "Roboto",
+          "fontSize": "18px",
+          "fontWeight": "300",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.4px",
+          "textAlign": "right"
+         },
+         "html": "<p style=\"text-align: right\">Copyright © 2019 IREAUTO.es · Todos los Derechos Reservados</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "60px",
+      "27px"
+     ],
+     "padM": [
+      "60px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.209,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 0.209,
+       "modules": [
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "IREAUTO NEWS",
+          "href": "/blog/",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(92, 27, 11)",
+          "border": "rgb(92, 27, 11)",
+          "borderWidth": "0px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "15px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.209,
+       "modules": [
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "PROMO BERLINGO",
+          "href": "/promociones-citroen-tenerife/",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(92, 27, 11)",
+          "border": "rgb(92, 27, 11)",
+          "borderWidth": "0px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "15px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.209,
+       "hideM": true,
+       "modules": []
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "#promo",
+    "#promo"
+   ]
+  }
+ ],
+ "post": {
+  "title": "La Nueva Citroen Berlingo en Canarias",
+  "meta": "por Ireauto | Ene 10, 2020 | Citroën Tenerife",
+  "featured": {
+   "src": "/sites/ireauto/uploads/Citroen-Berlingo-Ireauto-Tenerife-oferta-mb-720x675.jpg",
+   "alt": "",
+   "w": 720,
+   "h": 675
+  }
+ }
+}

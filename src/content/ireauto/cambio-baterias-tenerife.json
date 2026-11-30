@@ -1,0 +1,1671 @@
+{
+ "slug": "cambio-baterias-tenerife",
+ "title": "Cambio de Baterías en Tenerife - Promoción Taller IREAUTO",
+ "description": "En Taller IREAUTO un mecánico especialista te asesorará acerca de la batería con mejores prestaciones para tu vehículo, alargando su vida y ahorrando problemas y dinero",
+ "sections": [
+  {
+   "hideD": true,
+   "padD": [
+    "36px",
+    "0px"
+   ],
+   "padM": [
+    "33.76px",
+    "0px"
+   ],
+   "bg": "rgba(5, 5, 7, 0.5)",
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/Cambio-de-baterias-taller-Ireauto-Tenerife-1200.jpg\")",
+    "size": "cover",
+    "pos": "50% 50%"
+   },
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "60px",
+          "fontWeight": "500",
+          "color": "rgb(219, 199, 21)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "72px",
+          "textAlign": "left",
+          "fontSizeM": "45px",
+          "lineHeightM": "54px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>PROMO<br>-30%</h2>"
+        },
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(216, 135, 28)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(216, 135, 28)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p><img width=\"140\" height=\"140\" src=\"/sites/ireauto/uploads/bateria-de-coche-Tenerife-icon.png\"><br>CAMBIO DE BATERIA GRATIS!!<br>+ Distintivo Ambiental!!</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hideD": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(1, 1, 1)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "50px",
+      "12px"
+     ],
+     "padM": [
+      "50px",
+      "12px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "button",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "Ver Promo Ireauto",
+          "href": "/cambio-baterias-tenerife/#promocion-bateria",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(213, 26, 39)",
+          "border": "rgb(213, 26, 39)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "14px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "#promo"
+   ]
+  },
+  {
+   "hideM": true,
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "modules": [
+    {
+     "type": "header",
+     "hideM": true,
+     "bg": "rgb(126, 190, 197)",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Cambio-de-baterias-taller-Ireauto-Tenerife-1920.jpg\")",
+      "size": "cover",
+      "pos": "50% 50%"
+     },
+     "align": "left",
+     "color": "rgb(255, 255, 255)",
+     "h": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "90px",
+      "fontWeight": "500",
+      "color": "rgb(216, 135, 28)",
+      "textTransform": "none",
+      "letterSpacing": "2px",
+      "lineHeight": "90px",
+      "textAlign": "left"
+     },
+     "p": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "32px",
+      "fontWeight": "500",
+      "color": "rgb(226, 87, 18)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "64px",
+      "textAlign": "left"
+     },
+     "html": "<p><span>MANO DE OBRA <span>NO INCLUIDA</span> EN EL PRECIO DEL CAMBIO DE BATERIA.</span></p>",
+     "title": "PROMO 30%",
+     "subtitle": "Cambio de Batería",
+     "buttons": [
+      {
+       "text": "VER PROMOCIÓN",
+       "href": "/cambio-baterias-tenerife/#promo-aceite-filtro",
+       "bg": "rgb(193, 15, 27)",
+       "color": "rgb(255, 255, 255)",
+       "border": "rgb(193, 15, 27)",
+       "borderWidth": "5px",
+       "radius": "3px",
+       "fontFamily": "Teko",
+       "fontSize": "18px",
+       "letterSpacing": "4px",
+       "align": "left"
+      },
+      {
+       "text": "PEDIR CITA",
+       "href": "/cambio-baterias-tenerife/#pedir-cita",
+       "bg": "rgb(255, 255, 255)",
+       "color": "rgb(193, 15, 27)",
+       "border": "rgb(255, 255, 255)",
+       "borderWidth": "5px",
+       "radius": "3px",
+       "fontFamily": "Teko",
+       "fontSize": "18px",
+       "letterSpacing": "4px",
+       "align": "left"
+      }
+     ],
+     "height": 747,
+     "logo": {
+      "src": "/sites/ireauto/uploads/bateria-de-coche-Tenerife-icon.png",
+      "alt": "",
+      "w": 256,
+      "h": 256
+     },
+     "overlay": "rgba(102, 102, 102, 0.12)",
+     "h1": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "90px",
+      "fontWeight": "500",
+      "color": "rgb(216, 135, 28)",
+      "textTransform": "none",
+      "letterSpacing": "2px",
+      "lineHeight": "90px",
+      "textAlign": "left"
+     },
+     "sub": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "48px",
+      "fontWeight": "700",
+      "color": "rgb(132, 132, 132)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "72px",
+      "textAlign": "left"
+     }
+    }
+   ],
+   "rows": []
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "81px",
+      "81px"
+     ],
+     "padM": [
+      "75.96px",
+      "0px"
+     ],
+     "bg": "rgba(0, 0, 0, 0.53)",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Cambio-de-baterias-en-Tenerife-1920h.jpg\")",
+      "size": "cover",
+      "pos": "50% 50%"
+     },
+     "cols": [
+      {
+       "frac": 0.6,
+       "padding": "0px 72px 28.8px 144px",
+       "paddingM": "15.6px 7.8px 15.6px 39px",
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 648,
+         "wM": 343,
+         "filter": "hue-rotate(6deg) saturate(0.99) brightness(0.85)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/30-descuento-Ireatuo.png",
+          "alt": "Descuento cambio de bateria tenerife Promocion",
+          "w": 500,
+          "h": 500
+         }
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "paddingM": "11.7px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "34px",
+          "lineHeightM": "47.6px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>SEA CUAL SEA TU VEHÍCULO</h2>"
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 40px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.6px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "27px"
+         },
+         "html": "<div><p>TALLER IREAUTO 2000 garantiza el poder, rendimiento y durabilidad de su exclusiva nueva generación de baterías</p>\n<p>Sea cual sea la marca y modelo de tu vehículo atenderemos el cambio de batería en nuestro taller multimarca</p>\n<p>La Promoción Cambio de Batería Taller IREAUTO finaliza el&nbsp; 31 de Diciembre de 2025</p></div>",
+         "button": {
+          "text": "PIDE TU CITA",
+          "href": "/cambio-baterias-tenerife/#pedir-cita",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "5px",
+          "align": "left"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.4,
+       "bgImage": {
+        "css": "linear-gradient(rgb(255, 255, 255) 15%, rgba(255, 255, 255, 0) 15%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "image",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 28.8px",
+         "paddingM": "0px",
+         "wD": 576,
+         "wM": 390,
+         "filter": "brightness(0.65)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Baterias-en-Tenerife-garantia-Grupo-Ireauto.jpg",
+          "alt": "Oferta Baterías taller en Tenerife",
+          "w": 800,
+          "h": 600,
+          "frame": {
+           "border": "29px solid rgb(193, 15, 27)"
+          }
+         }
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(188, 188, 188)",
+         "padding": "0px 43.2px 0px 0px",
+         "paddingM": "33.76px 19.5px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(216, 135, 28)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left",
+          "fontSizeM": "17px",
+          "lineHeightM": "22.1px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgb(188, 188, 188)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "22.4px"
+         },
+         "html": "<h3>ACIERTO GARANTIZADO, AHORRO SEGURO</h3>\n<p>En TALLER IREAUTO un mecánico especialista te asesorará acerca de la batería con mejores prestaciones para tu vehículo, alargando su vida y ayudándote a ahorrar problemas y dinero</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "promocion-bateria",
+    "recambios-accesorios"
+   ]
+  },
+  {
+   "padD": [
+    "5px",
+    "54px"
+   ],
+   "padM": [
+    "5px",
+    "50px"
+   ],
+   "bg": "rgba(12, 12, 12, 0.74)",
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/Cambio-de-baterias-en-Tenerife-1920h.jpg\")",
+    "size": "cover",
+    "pos": "50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "90px",
+      "18px"
+     ],
+     "padM": [
+      "42.2px",
+      "50.64px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "blurb",
+         "align": "left",
+         "color": "rgb(216, 135, 28)",
+         "paddingM": "25px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "39px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgb(216, 135, 28)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Aprovecha la Promo Cambio de Batería exclusiva para usuarios web<br><span style=\"font-size: 26px; line-height: 44px; color: #dfe36d;\">¡Pide tu cita ahora mismo!</span></p>",
+         "title": "SOLICITA LA PROMO EXCLUSIVA",
+         "imgPos": "top",
+         "image": {
+          "src": "/sites/ireauto/uploads/30-descuento-Ireatuo.png",
+          "alt": "Cupón promocion cambio de aceite y filtro en taller Ireauto tenerife",
+          "w": 500,
+          "h": 500
+         }
+        },
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(196, 196, 196)",
+         "padding": "18px 0px",
+         "paddingM": "16.88px 0px",
+         "border": "3px solid rgb(206, 18, 45)",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(196, 196, 196)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center",
+          "fontSizeM": "17px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<p>PEDIR CITA Y APROVECHAR<br><span style=\"font-size: 25px; color: #dfe36d; font-weight: bold; line-height: 36px;\">Mi Promo</span></p>"
+        },
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(196, 196, 196)",
+         "padding": "18px 0px",
+         "paddingM": "16.88px 0px",
+         "border": "3px solid rgb(206, 18, 45)",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "18px",
+          "fontWeight": "500",
+          "color": "rgb(196, 196, 196)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center",
+          "fontSizeM": "17px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<p>PEDIR CITA Y APROVECHAR &nbsp;<span style=\"font-size: 25px; color: #dfe36d; font-weight: bold;\">Mi Promo</span></p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "mostrar-formulario",
+    "pedir-cita"
+   ]
+  },
+  {
+   "padD": [
+    "5px",
+    "54px"
+   ],
+   "padM": [
+    "5px",
+    "50px"
+   ],
+   "bg": "rgb(12, 12, 12)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.156,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 0.578,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(188, 188, 188)",
+         "padding": "0px 72px",
+         "paddingM": "0px 15.6px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "25px",
+          "fontWeight": "500",
+          "color": "rgb(226, 226, 226)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "40px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgb(188, 188, 188)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "html": "<h4>¡Enhorabuena, ya tienes asignado tu código promocional!</h4>\n<p>Ahora solo tienes que completar el formulario y enviarnos tu solicitud de cambio de batería</p>"
+        },
+        {
+         "type": "form",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 72px",
+         "paddingM": "0px 7.8px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "fields": [
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_name_0",
+           "placeholder": "Nombre",
+           "half": true,
+           "label": "Nombre",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_surname_0",
+           "placeholder": "Apellidos",
+           "half": true,
+           "label": "Apellidos",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_phone_0",
+           "placeholder": "Teléfono",
+           "half": true,
+           "label": "Teléfono",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_email_0",
+           "placeholder": "Email",
+           "half": true,
+           "label": "Email",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_matricula_0",
+           "placeholder": "Matrícula",
+           "half": true,
+           "label": "Matrícula",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_marca_0",
+           "placeholder": "Marca",
+           "half": true,
+           "label": "Marca",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_modelo_0",
+           "placeholder": "Modelo",
+           "half": true,
+           "label": "Modelo",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_kms_0",
+           "placeholder": "Kms",
+           "half": true,
+           "label": "Kms",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_codigo_0",
+           "placeholder": "Código Promo: BATERIA25",
+           "half": false,
+           "label": "Código Promo: BATERIA25",
+           "options": []
+          },
+          {
+           "tag": "textarea",
+           "type": "textarea",
+           "name": "et_pb_contact_message_0",
+           "placeholder": "Comentarios",
+           "half": false,
+           "label": "Comentarios",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "hidden",
+           "name": "et_pb_contact_field_10_0",
+           "placeholder": "Aviso Legal",
+           "half": false,
+           "label": "Aviso Legal",
+           "options": [
+            "He leído y acepto la Política de Privacidad"
+           ]
+          }
+         ],
+         "button": "PEDIR CITA"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgba(193, 193, 193, 0.84)",
+         "padding": "0px 72px 28.8px",
+         "paddingM": "31.2px 19.5px 7.8px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "color": "rgba(193, 193, 193, 0.84)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "18px",
+          "textAlign": "left"
+         },
+         "html": "<p>La finalidad y uso previsto, tanto de los datos en sí mismos como de su tratamiento, es prestarle el servicio que nos solicita. Algunas casillas de este formulario son obligatorias. Tenga en cuenta que algunas finalidades pueden ser necesarias para poder prestarle el servicio, en el caso de NO marcar dichas casillas, no se podrá prestar el servicio. Si no lo ha hecho ya, puede consultar ahora nuestra <a style=\"color: #c10f1b;\" href=\"/politica-de-privacidad/\">Política de Privacidad</a></p>"
+        },
+        {
+         "type": "blurb",
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "paddingM": "10px 0px 22px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "39px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30px",
+          "textAlign": "center"
+         },
+         "html": "<p>La promoción Cambio de Batería es exclusiva para usuarios web. Si prefieres solicitar cita por teléfono no olvides indicarnos el <b>Código Promocional</b> : &nbsp;<span style=\"font-size: 20px; color: #dfe36d; font-weight: bold;\">BATERIA25</span><span style=\"font-size: 20px; color: #dfe36d; font-weight: bold;\"></span></p>\n<p style=\"text-align: center;\"><i style=\"color: #fff;\"></i>&nbsp; 922 235 064&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i style=\"color: #00e676;\"></i>&nbsp; 616 623 477</p>",
+         "title": "¿Prefieres solicitar la Promo por teléfono?",
+         "icon": {
+          "ch": "",
+          "color": "rgb(82, 140, 232)",
+          "size": "96px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "llamar y pedir promo",
+          "href": "tel:+34922235064",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(213, 26, 39)",
+          "border": "rgb(213, 26, 39)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "14px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.156,
+       "hideM": true,
+       "modules": []
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "formulario-baterias",
+    "_wpnonce-et-pb-contact-form-submitted-0",
+    "#promo"
+   ]
+  },
+  {
+   "padD": [
+    "180px",
+    "180px"
+   ],
+   "padM": [
+    "168.8px",
+    "168.8px"
+   ],
+   "bg": "rgba(1, 1, 1, 0.5)",
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/Cambio-baterias-en-Tenerife-garantia-Grupo-Ireauto-1920.jpg\")",
+    "size": "cover",
+    "pos": "50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1152,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "promo",
+         "bg": "rgb(1, 1, 1)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px 30px 50px",
+         "hD": 507,
+         "hM": 467,
+         "border": "2px solid rgb(129, 7, 15)",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.6px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "27px"
+         },
+         "html": "<div><p>Con más de tres décadas en el mundo del motor, GRUPO IREAUTO presenta su nueva oferta de baterías de alto poder y duración</p>\n<p>TALLER IREAUTO 2000 garantiza el poder, rendimiento y durabilidad de su exclusiva nueva generación de baterías</p>\n<p><span>(*) La Promoción Cambio de Batería Taller IREAUTO finaliza el&nbsp; 31/12/2025</span></p></div>",
+         "button": {
+          "text": "PIDE TU CITA",
+          "href": "/cambio-baterias-tenerife/#pedir-cita",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "5px",
+          "align": "left"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "hideD": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "10px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Cambio-baterias-en-Tenerife-garantia-Grupo-Ireauto-1920.jpg",
+          "alt": "Oferta Baterías en Tenerife cambio gratuito",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "especiales"
+   ]
+  },
+  {
+   "hideD": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "10px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "image",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-en-Tenerife-Ireauto-2000-iniciativa-solidaria-sanitarios.jpg",
+          "alt": "",
+          "w": null,
+          "h": null
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "especiales"
+   ]
+  },
+  {
+   "padD": [
+    "28.8px",
+    "40px"
+   ],
+   "padM": [
+    "15.6px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "center",
+         "color": "rgb(23, 23, 40)",
+         "maxWidth": "80%",
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "65px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "none",
+          "letterSpacing": "1px",
+          "lineHeight": "91px",
+          "textAlign": "center",
+          "fontSizeM": "25px",
+          "lineHeightM": "35px"
+         },
+         "html": "<p>¿Qué opinan nuestros clientes del servicio de <span style=\"color:#C10F1B !important;\">IREAUTO 2000?</span></p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "115.188px"
+     ],
+     "padM": [
+      "30px",
+      "3.89062px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“Atención muy profesional y personalizada. Me han dado toda la información y todas las facilidades. Para mí es la mejor opción”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": 240,
+          "h": 80
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“Para mi es el mejor taller de mecánica que hay en Santa Cruz de Tenerife, tanto en servicio como en calidad”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": 240,
+          "h": 80
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "testimonial",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "30px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "html": "“Confío en Ireauto porque llevan toda la vida dando servicio a mi familia y ahora a mi empresa. Su servicio de taller es de 10”"
+        },
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 176,
+         "wM": 172,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Opiniones-Ireauto-2000-concesionario-Citroen-en-Tenerife.jpg",
+          "alt": "",
+          "w": 240,
+          "h": 80
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "bgImage": {
+    "css": "linear-gradient(rgba(24, 30, 36, 0.9) 0%, rgba(213, 26, 39, 0.69) 100%), url(\"/sites/ireauto/uploads/car-dealer-34.jpg\")",
+    "size": "cover, cover",
+    "pos": "50% 50%, 50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.5,
+       "bgImage": {
+        "css": "url(\"/sites/ireauto/uploads/Promocion-Concesionario-Citroen-Tenerife-C3-960x540.jpg\")",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "padding": "172.797px 60px 86.3906px 144px",
+       "paddingM": "97.5px 11.6875px 0px",
+       "modules": [
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": []
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "25.6px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\"><i></i><a href=\"mailto:industrial@ireauto.com\" target=\"_blank\">industrial@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922622896\"><span>922 622 896</span></a><span>&nbsp;</span>&nbsp; &nbsp;<span>&nbsp;</span><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34672398473\">672 398 473</a><i></i></p>\n<p style=\"text-align: left;\">Calle 305,&nbsp; Nº. 1<br>Pol. Ind. Costa Sur<br>38009 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 226,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "frac": 0.5,
+       "bg": "rgb(193, 15, 27)",
+       "padding": "115.188px 115.188px 86.3906px 100.797px",
+       "paddingM": "58.5px 39px 62.3906px",
+       "modules": [
+        {
+         "type": "form",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "40px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "48px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "title": "Envía un Mensaje",
+         "text": "<label>Nombre</label>\n\t\t\t\t<input>",
+         "fields": [
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_name_1",
+           "placeholder": "Nombre",
+           "half": false,
+           "label": "Nombre",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_email_1",
+           "placeholder": "Email",
+           "half": true,
+           "label": "Email",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_phone_1",
+           "placeholder": "Teléfono",
+           "half": true,
+           "label": "Teléfono",
+           "options": []
+          },
+          {
+           "tag": "textarea",
+           "type": "textarea",
+           "name": "et_pb_contact_message_1",
+           "placeholder": "Mensaje",
+           "half": false,
+           "label": "Mensaje",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "hidden",
+           "name": "et_pb_contact_aviso_legal_1",
+           "placeholder": "Aviso Legal",
+           "half": false,
+           "label": "Aviso Legal",
+           "options": [
+            "La información solicitada tiene carácter voluntario. Los datos personales facilitados serán incorporados a los ficheros de Ireauto 2000 con el único fin de atender las consultas y servicios solicitados. En ningún caso serán cedidos a terceros, compartidos ni utilizados para prospección comercial de productos o servicios. En cualquier caso, puede ejercer los derechos de acceso, rectificación, oposición y/o cancelación por escrito, con su DNI/NIE, dirigido al correo electrónico info@ireauto.com"
+           ]
+          }
+         ],
+         "button": "Enviar Mensaje"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "contacto",
+    "_wpnonce-et-pb-contact-form-submitted-1"
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(248, 249, 250)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 6px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1187.743685895442!2d-16.286556458019305!3d28.44393812817303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc41ccc33a0d4195%3A0xd9293d9454b47ed7!2sIreauto%202000!5e0!3m2!1ses!2ses!4v1572615142951!5m2!1ses!2ses\" width=\"1920\" height=\"600\"></iframe>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "financing"
+   ]
+  }
+ ]
+}

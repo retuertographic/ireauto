@@ -1,0 +1,80 @@
+"use client";
+
+/* eslint-disable @next/next/no-img-element */
+import { useCallback, useEffect, useRef, useState } from "react";
+import type { Slide } from "@/lib/ireauto/types";
+import { fluid, typoVars } from "@/lib/ireauto/style";
+
+export function DiviSlider({ slides, height, className }: { slides: Slide[]; height?: string; className?: string }) {
+  const [i, setI] = useState(0);
+  const paused = useRef(false);
+  const n = slides.length;
+  const go = useCallback((d: number) => setI((v) => (v + d + n) % n), [n]);
+
+  useEffect(() => {
+    if (n < 2) return;
+    const t = setInterval(() => !paused.current && go(1), 6500);
+    return () => clearInterval(t);
+  }, [go, n]);
+
+  const touch = useRef<number | null>(null);
+  if (!n) return null;
+
+  return (
+    <div
+      className={`${className ?? ""} dv-slider`}
+      style={{ minHeight: height }}
+      onMouseEnter={() => (paused.current = true)}
+      onMouseLeave={() => (paused.current = false)}
+      onTouchStart={(e) => (touch.current = e.touches[0].clientX)}
+      onTouchEnd={(e) => {
+        if (touch.current === null) return;
+        const dx = e.changedTouches[0].clientX - touch.current;
+        if (Math.abs(dx) > 40) go(dx < 0 ? 1 : -1);
+        touch.current = null;
+      }}
+      aria-roledescription="carrusel"
+    >
+      {slides.map((s, k) => (
+        <div
+          key={k}
+          className="dv-slide"
+          data-active={k === i}
+          aria-hidden={k !== i}
+          style={{
+            backgroundColor: s.bg,
+            backgroundImage: s.bgImage?.css,
+            backgroundSize: s.bgImage?.size || "cover",
+            backgroundPosition: s.bgImage?.pos || "center",
+            ...(typoVars("h", s.titleTypo) as object),
+            ["--slide-fs" as string]: fluid(s.titleTypo?.fontSize, s.titleTypo?.fontSizeM),
+          }}
+        >
+          <div className="dv-slide-inner">
+            {s.image?.src && <img className="dv-slide-image" src={s.image.src} alt={s.image.alt || ""} />}
+            <div className="dv-slide-desc">
+              {s.title && <h2 className="dv-slide-title">{s.href ? <a href={s.href}>{s.title}</a> : s.title}</h2>}
+              {s.html && <div className="dv-rich dv-slide-content" dangerouslySetInnerHTML={{ __html: s.html }} />}
+              {s.button?.text && (
+                <a className="dv-btn dv-slide-btn" href={s.button.href || "#"} style={{ ["--b-bg" as string]: s.button.bg, ["--b-c" as string]: s.button.color, ["--b-bc" as string]: s.button.border }} tabIndex={k === i ? 0 : -1}>
+                  {s.button.text}
+                </a>
+              )}
+            </div>
+          </div>
+        </div>
+      ))}
+      {n > 1 && (
+        <>
+          <button type="button" className="dv-slider-arrow dv-prev" onClick={() => go(-1)} aria-label="Anterior">‹</button>
+          <button type="button" className="dv-slider-arrow dv-next" onClick={() => go(1)} aria-label="Siguiente">›</button>
+          <div className="dv-dots">
+            {slides.map((_, k) => (
+              <button type="button" key={k} data-active={k === i} onClick={() => setI(k)} aria-label={`Diapositiva ${k + 1}`} />
+            ))}
+          </div>
+        </>
+      )}
+    </div>
+  );
+}

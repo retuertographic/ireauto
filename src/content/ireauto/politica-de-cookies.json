@@ -1,0 +1,96 @@
+{
+ "slug": "politica-de-cookies",
+ "title": "Política de Cookies - Ireauto 2000",
+ "description": "",
+ "sections": [
+  {
+   "padD": [
+    "45px",
+    "54px"
+   ],
+   "padM": [
+    "45px",
+    "50px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(51, 51, 51)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "24px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "28.8px",
+          "textAlign": "left",
+          "fontSizeM": "20px",
+          "lineHeightM": "24px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "13px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2>POLÍTICA DE COOKIES</h2>\n<p>Una cookie es un fragmento de información que envía un sitio web y que se almacena en el navegador del usuario. Cuando el sitio web consulta la actividad reciente puede mejorar la experiencia del usuario.</p>\n<p>En este sitio web se utilizan las cookies que se detallan a continuación:</p>\n<ul>\n<li>Cookies imprescindibles para atender determinados servicios solicitados expresamente por el usuario: si se desactivan estas cookies dejarán de servirse, o no se podrán recibir correctamente, los contenidos y servicios de esta web</li>\n<li>Cookies de análisis que proporiconan datos estadísticos de uso de la web y ayudan a mejorar el contenido y servicio que ofrece la web.</li>\n</ul>\n\n<h2>CÓMO DESACTIVAR LAS COOKIES</h2>\n<p>El usuario de esta web en cualquier momento puede decidir qué cookies quiere que funcionen en este sitio web a través de la configuración del navegador que utiliza:</p>\n<p>Chrome, desde <a href=\"http://support.google.com/chrome/bin/answer.py?hl=es&amp;answer=95647\" target=\"_blank\">http://support.google.com/chrome/bin/answer.py?hl=es&amp;answer=95647</a><br>\nExplorer, desde <a href=\"http://windows.microsoft.com/es-es/windows7/how-to-manage-cookies-in-internet-explorer-9\" target=\"_blank\">http://windows.microsoft.com/es-es/windows7/how-to-manage-cookies-in-internet-explorer-9</a><br>\nFirefox, desde <a href=\"http://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-que-los-sitios-we\" target=\"_blank\">http://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-que-los-sitios-we</a><br>\nSafari, desde <a href=\"http://support.apple.com/kb/ph5042\" target=\"_blank\">http://support.apple.com/kb/ph5042</a></p>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "VOLVER A LA WEB",
+          "href": "/",
+          "bg": "rgb(224, 77, 26)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Saira Extra Condensed",
+          "fontSize": "20px",
+          "letterSpacing": "2px",
+          "align": "left"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

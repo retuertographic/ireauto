@@ -1,0 +1,287 @@
+{
+ "slug": "descarbonizar-motor-tenerife",
+ "title": "Descarbonizar el motor de tu coche en Tenerife - Ireauto 2000",
+ "description": "",
+ "legacy": true,
+ "sections": [
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "rows": [],
+   "bg": "#1c1b1a",
+   "fullwidth": true,
+   "modules": [
+    {
+     "type": "header",
+     "title": "DESCARBONIZA TU MOTOR",
+     "bgImage": {
+      "css": "linear-gradient(rgba(0,0,0,.45),rgba(0,0,0,.45)), url(\"/sites/ireauto/uploads/Descarbonizar-motor-Tenerife.jpg\")",
+      "size": "cover",
+      "pos": "center"
+     },
+     "height": 520,
+     "heightM": 420,
+     "h1": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "56px",
+      "fontSizeM": "30px",
+      "fontWeight": "700",
+      "color": "#ffffff"
+     }
+    }
+   ]
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h3>¿Por qué deberías descarbonizar el motor de tu coche?</h3>\n<p>Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar un perfecto mantenimiento para conservarlo durante muchos años, pero también es cierto que a nadie le gusta dejar el coche en el taller y gastar dinero. De ayudarte a resolver todas estas situaciones va el consejo que hoy te dejamos en nuestro blog: <br /><i>La descarbonización del motor para no acortar la vida útil de tu vehículo</i>\n</p>\n<p></p>\n<h3>¿Carbonilla en el motor?</h3>\n<p>Los motores de combustión generan el movimiento del vehículo porque “queman” una mezcla de aire y combustible (diésel o gasolina). El proceso no es para nada limpio, y no todos los residuos que se generan salen por el sistema de escape. Algunos de estos residuos sólidos se quedan en el motor y lo obstruyen. Así es como se forma la carbonilla, que afecta en mayor o menor medida a todos los motores, también al de tu coche</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": "#171728"
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>Carbonilla en motores diésel</h2>\n<p>Los combustibles contienen azufre. El azufre tiene tendencia a unirse con los residuos sólidos que se generan en los motores, resultando una mezcla “pegajosa” que se adhiere a las superficies. Es algo muy parecido al colesterol que obstruye las arterias en el cuerpo humano. El combustible diésel tiene mayor concentración de azufre por lo que la carbonilla aparece antes que en los motores gasolina. Seguro que habrás oído hablar de los filtros de partículas y de la válvula EGR, que ahora también incorporan muchos vehículos con motor de gasolina. Y seguro que habrás visto y padecido las humaredas de los escapes de muchos vehículos</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-descarbonizar-motor-diesel-gasolina-Tenerife.jpg",
+          "alt": "Taller especialista en descarbonizacion de motores diesel y gasolina en Tenerife"
+         }
+        },
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-limpieza-motores-diesel-gasolina-Tenerife.jpg",
+          "alt": "el mejor SUV de 2019 por su interior y confort"
+         }
+        },
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Donde-limpiar-y-mejorar-la-potencia-del-motor-en-Tenerife.jpg",
+          "alt": "Donde limpiar el motor de carbonilla en Tenerife"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>¿Por qué tienes que librarte de la carbonilla de tu coche?</h2>\n<p> </p>\n<p>Ya sabes que el hollín o carbonilla obstruye los conductos y reduce el espacio para que se realice correctamente la combustión. Esto genera problemas y más graves de lo que parece.</p>\n<p><b>Mala experiencia al volante</b>. Pisas el acelerador y pides al coche más alegría, pero no te responde como te gustaría. Tu coche parece “ahogado”. Además de lo frustrante por la clara pérdida de potencia, en ciertas situaciones puede resultar incluso peligroso. Por ejemplo, en algunos adelantamientos</p>\n<p><b>Mayor consumo</b>. La carbonilla en el interior del motor no permite una correcta combustión por lo que se consume más combustible. Un motor sucio sale caro.</p>\n<p><b>Te cuesta dinero</b>. Además del mayor consumo de combustible aparecerán averías que incrementarán la factura. Lo peor es que en la mayoría de los casos esto ocurre sin previo aviso y en el peor de los momentos<br />\n<br /><b>Menor duración</b>. El motor trabaja obligado y sus elementos sufren más. El resultado es un acortamiento de su vida útil.</p>\n<p><b>Problema Ambiental</b>. Un motor lleno de carbonilla emite un humo espeso muy molesto, tóxico para las personas y altamente contaminante para el medio ambiente.</p>"
+        },
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Donde-limpiar-y-mejorar-la-potencia-del-motor-en-Tenerife.jpg",
+          "alt": "Donde limpiar el motor de carbonilla en Tenerife"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>¿Puedo limpiar yo mismo la carbonilla del motor?</h2>\n<p>La respuesta es muy clara, no. Como usuario puedes tener un estilo de conducción que mejore las condiciones, pero a la larga, sobre todo si habitualmente conduces en ciudad o sufres retenciones en autopista tu coche necesitará de un tratamiento de descarbonización por un taller especializado. Es un buen consejo realizar esta limpieza cada 15.000 km, por lo que puedes aprovechar tu próxima visita al taller para el cambio de aceite y solicitar una descarbonización del motor</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": "rgba(0,240,244,0.49)"
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>¿Dónde limpiar la carbonilla del motor en Tenerife?</h2>\n<p>IREAUTO 2000 es un taller de confianza con más de 30 años de experiencia. Desde sus instalaciones en Santa Cruz de Tenerife te ofrecen un servicio cercano y totalmente a medida. Tanto si tu vehículo es diésel como gasolina, el <a href=\"/taller-multimarca-tenerife/\" target=\"_blank\" rel=\"noopener noreferrer\">taller multimarca IREAUTO</a> es la opción ideal para mantener el motor de tu coche en perfecto estado, disfrutando de todo su potencial, como si siempre fuera nuevo, a la vez que ahorras dinero y visitas inesperadas al taller. Tienes más información del Taller IREAUTO y opción de pedir online cita previa en <a href=\"/taller-multimarca-tenerife/\">IREAUTO 2000</a>.</p>"
+        },
+        {
+         "type": "text",
+         "html": "<p style=\"text-align: right;\">Copyright © 2022-2024 IREAUTO.es · Todos los Derechos Reservados</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.38,
+       "modules": [
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Promo-descarbonizacion-motor-coche-en-Taller-Ireauto-1920.jpg",
+          "alt": "Taller descarbonizar el motor del coche en Tenerife"
+         },
+         "href": "/descarbonizacion-motor-promo-taller-ireauto-tenerife/"
+        }
+       ]
+      },
+      {
+       "frac": 0.58,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>DESCARBONIZA-T</h2>\n<h3>¡Rejuvenece tu Motor!</h3>"
+        },
+        {
+         "type": "promo",
+         "html": "<p>Taller IREAUTO 2000 ha preparado una PROMO para que la próxima vez que vengas a cambiar el aceite recuperes el motor de tu coche.</p>\n<p>Esta Promo no es una Promo cualquiera, es DESCARBONIZA-T pensada para volver a rejuvenecer el motor de tu coche sin que te lleve tiempo extra!</p>",
+         "button": {
+          "text": "PROMO DESCARBONIZA-T",
+          "href": "/descarbonizacion-motor-promo-taller-ireauto-tenerife/",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.2125,
+       "modules": []
+      },
+      {
+       "frac": 0.2125,
+       "modules": [
+        {
+         "type": "button",
+         "button": {
+          "text": "IREAUTO NEWS",
+          "href": "/blog",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.2125,
+       "modules": [
+        {
+         "type": "button",
+         "button": {
+          "text": "TALLER IREAUTO",
+          "href": "/taller-multimarca-tenerife/",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.2125,
+       "modules": []
+      }
+     ]
+    }
+   ],
+   "bg": "#171728"
+  }
+ ],
+ "post": {
+  "title": "Descarbonizar el motor de tu coche en Tenerife",
+  "meta": "por Ireauto | 2020-03-11"
+ }
+}

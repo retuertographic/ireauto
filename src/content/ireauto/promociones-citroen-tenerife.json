@@ -1,0 +1,879 @@
+{
+ "slug": "promociones-citroen-tenerife",
+ "title": "Promociones Citroen Tenerife - Ireauto 2000",
+ "description": "",
+ "legacy": true,
+ "sections": [
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.7375,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>Promo<br />Cuota RELAX</h2>"
+        },
+        {
+         "type": "text",
+         "html": "<h2> </h2>\n<h2>Promo Cuota<br />Relax</h2>"
+        }
+       ]
+      },
+      {
+       "frac": 0.2125,
+       "modules": []
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.7375,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<p>Relájate, conduce tu nuevo Citroën y paga de la forma más cómoda e inteligente. Sólo en Ireauto 2000</p>"
+        }
+       ]
+      },
+      {
+       "frac": 0.2125,
+       "modules": [
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver Promoción",
+          "href": "#promo",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver Vehículos",
+          "href": "#promo",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/top-bg-banner-home.jpg\")",
+    "size": "cover",
+    "pos": "center"
+   }
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Tu Citroën DESDE 13.551 €*",
+         "html": "<p>Sólo en IREAUTO 2000 ahora puedes llevarte tu nuevo Citroën al mejor precio o financiado con la Cuota Relax. Un sistema de financiación inteligente y 100% flexible que te da todas las opciones para que siempre conduzcas el coche que necesitas. Tú decides!</p>"
+        },
+        {
+         "type": "blurb",
+         "title": "Tu Citroën DESDE 126 €/MES*",
+         "html": "<p>Sólo en Ireauto 2000 puedes llevarte tu nuevo Citroën financiado desde solo 126 euros al mes* o si lo prefieres quédatelo con  la Cuota Relax. Un sistema de financiación inteligente y 100% flexible que te da todas las opciones para que siempre tengas el coches que necesitas. Tú decides!</p>"
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver Ofertas",
+          "href": "#ofertasire",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "CON GARANTÍA AMPLIADA*",
+         "html": "<p>Y para que la promoción sea perfecta ahora IREAUTO te regala la ampliación de garantía a 36 meses*. O si lo prefieres puedes elegir entre el resto de regalos de la PROMO Citroën IREAUTO 2000. ¿Quieres conocer todas las ventajas de comprar tu Citroën en IREAUTO 2000?</p>"
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver Regalos",
+          "href": "#regaloire",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": "#2a3039"
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>elige tu regalo</h2>\n<p style=\"text-align: left;\">Comprando tu nuevo Citroën en IREAUTO 2000 podrás elegir uno de los siguientes regalos. Pero si nos llamas ahora, además te prepararemos un regalo personalizado.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/comprar-citroen-con-revision-gratis-ireauto-2000-tenerife.jpg",
+          "alt": ""
+         }
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "1ª Revisión Gratuita",
+          "href": "#promo-ireauto",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/comprar-citroen-con-seguro-gratis-ireauto-2000-tenerife.jpg",
+          "alt": ""
+         }
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "GARANTÍA 36 GRATIS*",
+          "href": "#promo-ireauto",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Regalos-promocion-Citroen-Tenerife-Ireauto-2000.jpg",
+          "alt": ""
+         }
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Revisión + garantía 36**",
+          "href": "#promo-ireauto",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<p><marquee scrolldelay=\"100\" scrollamount=\"8\" direction=\"left\" loop=\"infinite\"><br />\n1ª REVISION GRATIS*        GARANTÍA 36 GRATIS*         (*) Promoción sujeta a financiación de 10.000€ en un periodo mínimo de 60 meses, a través de PSA Finance. Promoción no acumulable con otras promociones. No aplicable a JUMPER, JUMPY Y SPACETOURT.         1ª REVISIÓN + AMPLIACIÓN DE GARANTÍA 36 GRATIS **          (**) Garantía a 36 meses / 50.000km. Promoción sujeta a financiación de 12.000€ en un periodo mínimo de 72 meses, a través de PSA Finance. Promoción no acumulable con otras promociones. **No aplicable a JUMPER, JUMPY Y SPACETOURT.         1ª REVISION GRATIS*        GARANTÍA 36 GRATIS*         (*) Promoción sujeta a financiación de 10.000€ en un periodo mínimo de 60 meses, a través de PSA Finance. Promoción no acumulable con otras promociones. No aplicable a JUMPER, JUMPY Y SPACETOURT.         1ª REVISIÓN + AMPLIACIÓN DE GARANTÍA 36 GRATIS **          (**) Garantía a 36 meses / 50.000km. Promoción sujeta a financiación de 12.000€ en un periodo mínimo de 72 meses, a través de PSA Finance. Promoción no acumulable con otras promociones. **No aplicable a JUMPER, JUMPY Y SPACETOURT.         </marquee></p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": "#ffffff"
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h4>NUEVO HÍBRIDO ENCHUFABLE!!</h4>\n<p> </p>"
+        },
+        {
+         "type": "blurb",
+         "title": "CITROËN C5 AIRCROSS HYBRID",
+         "image": {
+          "src": "/sites/ireauto/uploads/Citroen-C5-Aircross-Hybrid-oferta-Tenerife-02_1920.jpg",
+          "alt": "Oferta Berlingo gasolina nueva en Tenerife"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h4>TU C5 AIRCROSS HYBRID EN TENERIFE</h4>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 34px; font-weight: bold;\">35.045 € </span></p>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 13px; font-weight: 500;\">Financia con la fórmula personalizada de IREAUTO 2000 </span></p>"
+        },
+        {
+         "type": "text",
+         "html": "<h3>CITRÖEN C5 AIRCROSS HYBRID (Solo vehículos en stock)</h3>\n<ul>\n<li>Incluye Dto. Promoción para vehículos matriculados antes del 30 de Noviembre de 2021</li>\n<li>Incluye Dto. Financiación</li>\n<li>Incluye IGIC</li>\n<li>Promo sujeta a stock. Consulta disponibilidad</li>\n<li><b>Cuota RELAX</b>: Pregúntanos por las opciones de Financiación mediante la Cuota Relax. La fórmula diseñada por IREAUTO 2000 para que puedas pagar tu vehículo de la forma más cómoda, y con todas las posibilidades para que siempre conduzcas un coche nuevo</li>\n</ul>\n<h4>Color:</h4>\n<p>Blanco Nacarado</p>\n<h4>Tapicería:</h4>\n<p>Ambiente Confort Hype Brown</p>\n<h4>Equipamiento de serie:</h4>\n<p>Acceso y Arranque Manos Libres, Airbags Frontales del + Laterales del + Cortina, Asientos Delanteros Calefactables, Ayuda Estacionamiento + Camara Visión Trasera, Barras de Techo Silver Anodizado, Calandra Delantera Negro Brillante + Paragolpes del Y tras Color Carroceria + 1 Canula Escape, Cargador 3kw Monofasico, Climatizador Automático Bizona, Cuadro Instrumentos Digital con Pantalla Panorámica HD 30.5cm, Faros Antiniebla Función Cornering Light, Faros Delanteros Full Led con Intermitentes delanteros LED, Llantas Aluminio Art 19\" Bitono Diamantadas Gris – Negro, Lunas Laterales Delanteras Laminadas y Acústicas + Trasera Templada + Custodia Templada, Lunas Traseras y Luneta Sobretintadas, Pack Color Silver, Pack Drive Assist & Highway Driver Assist, Porton Trasero Apertura Electrica “Manos Libres” y Acceso “Brazos Cargados”, Recarga Inalambrica Movil, Reglaje Lumbar Conductor, Retrovisor Interior Electrocromo Frameless, Retrovisores Abatibles Eléctricamente + Luz Acogida, Techo Color Carrocería.</p>\n<h4>Equipamiento Opcional:</h4>\n<p>“Black Top” Bitono Techo Negro Perla Nera, Cargador 7kw Monofasico, Techo Practicable Panoramico, Pack Park Assist + camara Vision 360, Llantas Aluminio Art Black 19\"."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Citroën C3 PURE TECH – GRIS ARTENSE",
+         "image": {
+          "src": "/sites/ireauto/uploads/Oferta-C3-Pure-Tech-Gris-Artense-en-Tenerife.jpg",
+          "alt": "Oferta Citroen C3 PureTech color gris Artense"
+         }
+        },
+        {
+         "type": "text",
+         "html": "<h4>Cuota Relax</h4>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 30px; font-weight: bold;\"><span>13.835 €</span> </span></p>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 13px; font-weight: 500;\">Financia con la fórmula personalizada de IREAUTO 2000 </span></p>"
+        },
+        {
+         "type": "text",
+         "html": "<h4>Cuota Relax</h4>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 30px; font-weight: 700;\"> 261 € </span><span style=\"font-family: open sans; color: #fff; font-size: 20px; font-weight: 700;\">/mes *</span></p>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 13px; font-weight: 500;\">en 60 meses y con 3 opciones al finalizar el pago </span></p>"
+        },
+        {
+         "type": "text",
+         "html": "<h3>NUEVO C3 PURE TECH 83 S&S FEEL PACK (solo stock)</h3>\n<ul>\n<li>Incluye descuento promoción para vehículos matriculados antes del 28/02/2022</li>\n<li>Oferta válida solo para vehículos en Stock. Unidades limitadas</li>\n<li>Incluye Dto. Financiación</li>\n<li>Incluye IGIC</li>\n<li>Incluye Impuesto de Matriculación</li>\n<li>Promo sujeta a stock. Consulta disponibilidad</li>\n<li>*Cuota mensual desde <b>Estudio a medida</b></li>\n<li><b>Consulta dsiponibilidad</b></li>\n</ul>\n<h4>Color:</h4>\n<p><span>GRIS ARTENSE</span></p>\n<h4>Tapicería:</h4>\n<p><span>ARMONÍA INTERIOR URBAN BLUE</span></p>\n<h4>Equipamiento de serie:</h4>\n<p><span>6 AIRBAGS (FRONTALES, LATERALES DELANTEROS Y DE CORTINA), ALERTA DE CAMBIO INVOLUNTARIO DE CARRIL, ASIENTO CONDUCTOR REGULABLE EN ALTURA, CITROËN CONNECT RADIO DAB, CLIMATIZADOR AUTOMÁTICO, ELEVALUNAS ELÉCTRICOS DELANTEROS SECUENCIALES Y ANTIPINZAMIENTO, ENCENDIDO AUTOMÁTICO DE LUCES y SENSOR DE LLUVIA, FAROS ANTINIEBLA, KIT ANTIPINCHAZO, LUCES DIURNAS LED DELANTERAS, PACK COLOR NEGRO, REGULADOR Y LIMITADOR DE VELOCIDAD, RETROVISORES EXTERIORES ABATIBLES ELECTRICAMENTE. TECHO BITONO…</span></p>\n<h4>Equipamiento Opcional:</h4>\n<p><span>PREDISPOSICION RUEDA DE REPUESTO, LLANTA ALEACIÓN 16\" MATRIX DIAMANTADA 205/55 R16 V.</span></p>\n<p>Válido hasta final de mes para vehículos en stock. Consulta disponibilidad</p>"
+        },
+        {
+         "type": "text",
+         "html": "<h3>Nuevo Berlingo Talla M PureTech 110 S&S 6v 100 AÑOS (Solo stock)</h3>\n<ul>\n<li>Incluye Dto. Promoción Noviembre</li>\n<li>Incluye IGIC</li>\n<li>Incluye Impuesto de Matriculación</li>\n<li>*<b>Cuota RELAX</b>: Financiación en 59 meses y una última cuota de 2.750,17 € con compromiso de recompra. Entrada del 10%</li>\n<li>*<b>Opciones con la Cuota RELAX</b>:</li>\n</ul>\n<p><b>1. Refinancia la última cuota: 2.750,17 €<br />2. Quédate el vehículo: Paga la última cuota (importe confirmado en contrato)<br />3. Entrega el vehículo y llévate uno nuevo: Ireauto 2000 te tasa el vehículo según estado y se encarga de gestionar esa última cuota</b></p>\n<h4>Equipamiento de serie:</h4>\n<p>Airbag delantero conductor y pasajero (Airbag in Roof) – Airbag lateral en Fila 1 – Airbag de cortina Filas 1 y 2, Airbag delantero conductor y pasajero (Airbag in Roof) – Airbag lateral en Fila 1 – Airbag de cortina Filas 1 y 2, Asiento conductor con reglaje longitudinal. altura e inclinación de respaldo, Asiento pasajero con reglaje de inclinación de respaldo, Bandeja cubre equipaje rígida – 2 posiciones, Bnadeja portaobjetos bajo techo cabina, Detector de neumáticos poco inflados (DSGi), ESP (ABS + AFU + ESC + ASR) + Ayuda a la salida en pendiente (Hill Assist), Encendido automático de faros + Limpiaparabrisas delantero magicwash, Fila 2: 2 Puertas deslizantes con elevalunas eléctricos secuenciales (der./izq.) – Fila 3: 2 Ventanas fijas (der./izq.) + Cierre eléctrico seguridad niños puertas traseras + Elevalunas eléctricos secuenciales en la Fila 1, Fila 2: Banqueta abatible (suelo plano) 1/3-2/3 con fijaciones isofix en cada asiento, Indicador de descanso recomendado (Coffe Break Alert), Juego de llaves: 1 Llave + 1 Plip, Lanta 16\" – Embllecedor TWIRL – Michelin 205/60 R16 UBRR, Pack Color Blanco: Faros antiniebla con función cornering light – Retrovisores color carrocería – Inserciones en blanco en contorno antinieblas y en las protecciones laterales Airbump, Pack Safety: Regulador / Limitador de velocidad – Reconocimiento de señales de límite de velocidad y Recomendación de velocidad – Aviso de cambio involuntario de carril activo – Alerta riesgo de colisión – Frenado de emergencia automático, Pack Visibilidad: Limpiaparabrisas delantero automático magicwash – Volante con mandos integrados – Faros antiniebla con función cornering light, Portón trasero con limpialuneta y cristal térmico, Suelo moqueta (Filas 1. 2 y 3 / maletero).</p>\n<p>Válido hasta final de mes para vehículos en stock</p>"
+        }
+       ]
+      },
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Nuevo C4 PureTech 130 S&S 6V FEEL PACK",
+         "image": {
+          "src": "/sites/ireauto/uploads/Oferta-Citroen-C4-CACTUS-en-Tenerife-Ireauto.jpg",
+          "alt": "Oferta Nuevo Citroen C4 Puretech en Tenerife"
+         }
+        },
+        {
+         "type": "text",
+         "html": "<h4>VEHÍCULO NUEVO</h4>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 30px; font-weight: bold;\"><span>19.460 € </span> </span></p>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 13px; font-weight: 500;\">Financia con la fórmula personalizada de IREAUTO 2000</span></p>"
+        },
+        {
+         "type": "text",
+         "html": "<h4>Financiación 100%</h4>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 30px; font-weight: bold;\"> 126 € </span><span style=\"font-family: open sans; color: #fff; font-size: 20px; font-weight: bold;\">/mes *</span></p>\n<p><span style=\"font-family: open sans; color: #fff; font-size: 13px; font-weight: 500;\">hasta en 120 meses y SIN ENTRADA </span></p>"
+        },
+        {
+         "type": "text",
+         "html": "<h3>Nuevo Nuevo C4 PureTech 130 S&S 6V FEEL PACK (Solo stock)</h3>\n<ul>\n<li>Incluye descuento promoción para vehículos matriculados antes del 28/02/2022</li>\n<li>Incluye Dto. Financiación</li>\n<li>Incluye IGIC</li>\n<li>Incluye Impuesto de Matriculación</li>\n<li>Promo sujeta a stock. Consulta disponibilidad</li>\n<li>*Cuota mensual desde <b>Estudio a medida</b></li>\n<li><b>Consulta Disponibilidad</b></li>\n</ul>\n<h4>Color:</h4>\n<p>NEGRO OBSIDIEN</p>\n<h4>Tapicería:</h4>\n<p>METROPOLITAN BLUE</p>\n<h4>Equipamiento de serie:</h4>\n<p>CLIMATIZADOR AUTOMÁTICO BIZONA, CÁMARA DE VISIÓN TRASERA, ESPEJOS RETROVISORES ELÉCTRICOS Y ABATIBLES, FRENO ESTACIONAMIENTO ELÉCTRICO, HEAD UP DISPLAY, PACK COLOR NEGRO BRILLANTE, PACK SAFETY.</p>\n<h4>Equipamiento Opcional:</h4>\n<p>SISTEMA VIGILANCIA ÁNGULO MUERTO, RECARGA INALÁMBRICA SMARTPHONE, CITROËN CONNECT CAM, PACK COLOR ARENA, LLANTA 18 DE ALEACIÓN AEROBLADE DIAMANTADA.</p>\n<p>Válido hasta final de mes para vehículos en stock</p>"
+        },
+        {
+         "type": "text",
+         "html": "<h3>C1 VTi 72cv 5 puertas City Edition (Vehículos en Stock)</h3>\n<ul>\n<li>Incluye Dto. Promoción Noviembre</li>\n<li>Incluye IGIC</li>\n<li>Incluye Impuesto de Matriculación</li>\n<li>*Cuota mensual desde <b>126 €. Financiado hasta en 120 meses y sin entrada. Sujeto a estudio y aprobación por la entidad financiera. Consulta el resto de condiciones en Ireauto 2000</b></li>\n</ul>\n<h4>Color:</h4>\n<p>Rojo Scarlet Opaco</p>\n<h4>Equipamiento de serie:</h4>\n<p>2 Reposacabezas traseros, 4 Llantas de aleación de 15\", 6 Airbags, ABS + REF + AFU + ESP + ASR + HILL ASSIST, Aire acondicionado, Asiento del conductor regulable en altura, Banqueta trasera fraccionable 50-50, Cierre centralizado con mando a distancia, Cuentarrevoluciones, DIRECCIÓN ASISTIDA ELÉCTRICA CON VOLANTE REGULABLE EN ALTURA, Limitador de velocidad, Luces diurnas LED delanteras, Mirror Screen, Retrovisores exteriores regulables eléctricamente y térmicos, Tiradores de puertas en color carrocería, Volante de cuero</p>\n<h4>Equipamiento Opcional:</h4>\n<p>Techo bitono negro, Cámara de visión trasera (implica Mirror Screen (Pantalla táctil 7\").</p>\n<p>Válido hasta final de mes para vehículos en stock</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": "#171728"
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h3>cuota relax</h3>\n<p>Cuota Relax es una fórmula de financiación inteligente diseñada por IREAUTO 2000 para que tengas la máxima tranquilidad a la hora de comprar tu nuevo Citroën. Además de pagar tu vehículo de la forma más cómoda, te beneficiarás de un sistema flexible que te da todas las opciones de conducir siempre un coche nuevo. Tú decides!</p>"
+        },
+        {
+         "type": "text",
+         "html": "<h4><span style = \"color: #ffffff90;\">Condiciones del Sistema de Financiación CUOTA RELAX</span></h4>\n<ul>\n<li>Sistema de financiación disponible exclusivamente para clientes particulares</li>\n<li>100% Personalizado</li>\n<li>Estudio 100% Gratuito</li>\n<li>Más información en IREAUTO 2000. Calle Laura Grote de la Puerta, 21. 38110 Santa Cruz de Tenerife</li>\n</ul>"
+        },
+        {
+         "type": "text",
+         "html": "<h4><span style = \"color: #ffffff90;\">Condiciones del Sistema de Financiación CUOTA RELAX</span></h4>\n<ul>\n<li>Sistema de financiación disponible exclusivamente para clientes particulares</li>\n<li>Entrada mínima a partir del 10% del valor del vehículo</li>\n<li>Periodo de financiación máximo de 60 meses</li>\n<li>El valor residual del vehículo quedará establecido en función de la entrada y la cuota seleccionada</li>\n</ul>\n<h4><span style = \"color: #ffffff90;\">Opciones con la última cuota</span></h4>\n<ul>\n<li>El cliente podrá pagar la última cuota y quedarse en propiedad el vehículo</li>\n<li>El cliente podrá entregar el vehículo tras tasación previa con la opción de comprar un vehículo nuevo</li>\n<li>El cliente podrá refinanciar el resto pendiente</li>\n</ul>\n<h4><span style = \"color: #ffffff90;\">Condiciones generales de financiación</span></h4>\n<p>(*) Cuota de 128 euros / mes comprando el CITROËN C1 CITY EDITION. Financiación en 120 cuotas sin entrada. Financiación sujeta a estudio y aprobación. Consulta el resto de detalles en Ireauto 2000 SL</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Ut enim ad minim veniam, quis nostrud",
+         "href": "#"
+        },
+        {
+         "type": "blurb",
+         "title": "Lorem ipsum dolor sit amet, consectetur",
+         "href": "#"
+        }
+       ]
+      },
+      {
+       "frac": 0.47,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Adipiscing elit, sed do eiusmod tempor incididunt",
+         "href": "#"
+        },
+        {
+         "type": "blurb",
+         "title": "Ut labore et dolore magna aliqua",
+         "href": "#"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.38,
+       "modules": [
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Citroen-Berlingo-Ireauto-Tenerife-gama.jpg",
+          "alt": ""
+         },
+         "href": "https://citroentenerife.es/oferta-nuevo-berlingo/"
+        }
+       ]
+      },
+      {
+       "frac": 0.58,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>GARANTÍA 36 GRATIS*</h2>"
+        },
+        {
+         "type": "promo",
+         "html": "Comprando en IREAUTO 2000 tu nuevo Citroën llévate una ampliación de Garantía a 36 meses / 50.000km.</p>\n<h4><span style=\"color: #ffffff70;\">Condiciones</span></h4>\n<p>(*) Promoción sujeta a financiación de 10.000€ en un periodo mínimo de 60 meses, a través de PSA Finance. Promoción no acumulable con otras promociones. **No aplicable a JUMPER, JUMPY Y SPACETOURT",
+         "button": {
+          "text": "Consulta tu cuota",
+          "href": "tel:+34672398473",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        },
+        {
+         "type": "promo",
+         "html": "<p>Comprando en IREAUTO 2000 tu nuevo Citroën llévate una ampliación de Garantía a 36 meses / 50.000km.</p>\n<h4><span style=\"color: #ffffff70;\">Condiciones</span></h4>\n<p>(*) Promoción sujeta a financiación de 10.000€ en un periodo mínimo de 60 meses, a través de PSA Finance. Promoción no acumulable con otras promociones. **No aplicable a JUMPER, JUMPY Y SPACETOURT</p>",
+         "button": {
+          "text": "922 826 427",
+          "href": "tel:+34672398473",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        },
+        {
+         "type": "text",
+         "html": "<h4><span style = \"color: #ffffff70;\">Condiciones del Seguro Gratuito</span></h4>\n<p>Seguro gratuito para vehículos nuevos y clientes exclusivamente particulares (excluidos autónomos y empresas). No acumulable a otras promociones</p>\n<h4><span style = \"color: #ffffff70;\">Requisitos de Contratación</span></h4>\n<ul>\n<li>Cliente con bonificación mínima del 50%</li>\n<li>Mayores de 25 años</li>\n<li>Antigüedad del carnet superior a 2 años</li>\n<li>Sin siniestralidad</li>\n</ul>\n<p>Seguro sujeto a estudio y aprobación. Consulta detalles en Ireauto 2000 SL</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.58,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>Primera Revisión Gratuita</h2>"
+        },
+        {
+         "type": "promo",
+         "html": "<p>Por la compra de tu Citroën nuevo, elige llevarte la Primera Revisión GRATIS. (*Promo sujeta a financiar 10.000€ en un periodo mínimo de 60 meses a través de PSA Finance). Promoción no acumulable con otras promociones. **No aplicable a JUMPER, JUMPY Y SPACETOURT.</p>\n<p>Contacta ahora mismo y te mejoraremos aún más las condiciones de esta oferta!</p>",
+         "button": {
+          "text": "922 826 427",
+          "href": "tel:+922826427",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.38,
+       "modules": [
+        {
+         "type": "image",
+         "image": {
+          "src": "/sites/ireauto/uploads/Oferta-Citroen-C4-CACTUS-en-Tenerife-scaled.jpg",
+          "alt": ""
+         },
+         "href": "https://citroentenerife.es/#nuevo-citroen-c4"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": "#171728"
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "html": "<h2>Las ventajas de tu Promoción</h2>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Coches en Stock",
+         "html": "Sin esperas, tenemos tu coche en Tenerife."
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver  oportunidades",
+          "href": "https://citroentenerife.es/#ofertastock",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Cuota Relax",
+         "html": "<p>Relájate, disfruta de tu nuevo Citroën y paga cómodamente.</p>"
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver cuota relax",
+          "href": "#cuotarelax",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Descuento de Financión",
+         "html": "A los descuentos de la promo añadimos el descuento por financiación."
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "VER CONDICIONES",
+          "href": "#seguroreg",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Ampliación de Garantía",
+         "html": "<p>Gratis ampliación a 36 meses. Consulta condiciones en IREAUTO 2000.</p>"
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver Promo Ireauto",
+          "href": "#promorelax",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Revisión Gratuita",
+         "html": "Servicio Exlusivo en tu taller Ireauto. La primera revisión te saldrá gratis."
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver Promo Ireauto",
+          "href": "#listings",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "blurb",
+         "title": "Revisión + Garantía",
+         "html": "Gratis la Primera Revisión + ampliación de Garantía a 36 meses*"
+        },
+        {
+         "type": "button",
+         "button": {
+          "text": "Ver Promo Ireauto",
+          "href": "#iberostar",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/Promocion-Concesionario-Citroen-Tenerife-C3-960x540.jpg\")",
+    "size": "cover",
+    "pos": "center"
+   }
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [
+    {
+     "width": 1080,
+     "cols": [
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "promo",
+         "title": "SERVICIO OFICIAL",
+         "html": "<p>Servicio Oficial Citroën en Santa Cruz de Tenerife.  Con más de 30 años de experiencia IREAUTO 2000 se ha ganado ser el servicio oficial de venta y reparación de la marca Citroën de mayor confianza en Tenerife</p>",
+         "button": {
+          "text": "Coches nuevos",
+          "href": "https://citroentenerife.es/",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "promo",
+         "title": "Taller Mecánico",
+         "html": "<p>IREAUTO 2000 también cuenta dentro de sus 1.500 m2 de instalaciones con un taller de confianza para reparaciones y mantenimiento de tu coche o vehículo industrial. Prestamos servicios de mecánica, chapa, pintura y carrocería</p>",
+         "button": {
+          "text": "servicios",
+          "href": "/taller-multimarca-tenerife/",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "modules": [
+        {
+         "type": "promo",
+         "title": "Coches de Ocasión",
+         "html": "<p>En IREAUTO 2000 podrás encontrar vehículos de segunda mano, Km 0 y seminuevos. Totalmente revisados y garantizados. Al comprar tu nuevo Citroën ofrecemos la recogida y la mejor tasación para tu coche usado</p>",
+         "button": {
+          "text": "Oferta Ocasión",
+          "href": "https://citroenocasion.com/",
+          "bg": "#c10f1b",
+          "color": "#ffffff",
+          "border": "#c10f1b",
+          "borderWidth": "2px",
+          "radius": "0px",
+          "fontFamily": "Teko",
+          "fontSize": "18px",
+          "letterSpacing": "4px"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "bg": "#333B44"
+  },
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "40px",
+    "40px"
+   ],
+   "rows": [],
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/car-dealer-34.jpg\")",
+    "size": "cover",
+    "pos": "center"
+   }
+  }
+ ]
+}

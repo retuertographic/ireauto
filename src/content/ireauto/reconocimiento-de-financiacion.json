@@ -1,0 +1,190 @@
+{
+ "slug": "reconocimiento-de-financiacion",
+ "title": "Reconocimiento de financiación - Ireauto 2000",
+ "description": "",
+ "sections": [
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "50px",
+    "50px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "86.3906px",
+      "43.1875px"
+     ],
+     "padM": [
+      "23.3906px",
+      "11.6875px"
+     ],
+     "padX": [
+      "86.3906px",
+      "72px"
+     ],
+     "bg": "rgba(0, 0, 0, 0.1)",
+     "bgImage": {
+      "css": "linear-gradient(rgba(242, 242, 242, 0.89) 0%, rgba(242, 242, 242, 0.89) 100%)",
+      "size": "cover",
+      "pos": "50% 50%"
+     },
+     "cols": [
+      {
+       "frac": 0.983,
+       "modules": [
+        {
+         "type": "image",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "wD": 907,
+         "wM": 254,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Reconocimiento-financiacion-Taller-Gobierno-de-Canarias.jpg",
+          "alt": "",
+          "w": 470,
+          "h": 235
+         }
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(51, 51, 51)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "24px",
+          "fontWeight": "600",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "36px",
+          "textAlign": "left",
+          "fontSizeM": "19px",
+          "lineHeightM": "28.5px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "13px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2>COMPROMISO DE TRANSPARENCIA IREAUTO 2000</h2>\n\n<p>El nuevo taller se ha financiado con fondos públicos con cargo a la Orden de 5 de abril de 2019 (B.O.C. nº 76, de 22/04/2019), en la que se convoca para el año 2019 la concesión de subvenciones para la modernización y diversificación del sector industrial.</p>\n<p>Título del proyecto subvencionado: Creación de un nuevo establecimiento industrial de reparación de cualquier tipo de vehículos a motor incluyendo vehículos industriales</p>\n<p>Importe de la subvención concedida: 80.606,63€</p>\n<p>Fecha de concesión: Resolución definitiva de 22 de noviembre de 2019</p>\n<p>Órgano concedente: Consejería de Turismo, Industria y Comercio</p>"
+        },
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(51, 51, 51)",
+         "padding": "60px 0px 12px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "13px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "19.5px",
+          "textAlign": "center",
+          "fontSizeM": "11px",
+          "lineHeightM": "16.5px"
+         },
+         "html": "<p>Política Transparencia&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rev.01</p>\n<p>Página 1 de 1</p>"
+        },
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(51, 51, 51)",
+         "padding": "60px 0px 0px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "13px",
+          "fontWeight": "500",
+          "color": "rgb(51, 51, 51)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p style=\"text-align: center;\">Política Transparencia&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Rev.01&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Página 1 de 1</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "VOLVER A LA WEB",
+          "href": "/",
+          "bg": "rgb(51, 51, 51)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Saira Extra Condensed",
+          "fontSize": "20px",
+          "letterSpacing": "2px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "legal",
+    "legal",
+    "legal"
+   ]
+  }
+ ]
+}

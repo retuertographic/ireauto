@@ -1,0 +1,167 @@
+export interface Typo {
+  fontFamily?: string;
+  fontSize?: string;
+  fontSizeM?: string;
+  fontWeight?: string;
+  color?: string;
+  textTransform?: string;
+  letterSpacing?: string;
+  lineHeight?: string;
+  lineHeightM?: string;
+  textAlign?: string;
+  textAlignM?: string;
+}
+
+export interface Bg {
+  css: string;
+  size?: string;
+  pos?: string;
+}
+
+export interface Img {
+  src: string;
+  alt?: string;
+  w?: number | null;
+  h?: number | null;
+  frame?: { border?: string; padding?: string; bg?: string; shadow?: string; radius?: string };
+}
+
+export interface Btn {
+  text: string;
+  href?: string | null;
+  bg?: string;
+  color?: string;
+  border?: string;
+  borderWidth?: string;
+  radius?: string;
+  fontFamily?: string;
+  fontSize?: string;
+  letterSpacing?: string;
+  align?: string;
+}
+
+export interface Slide {
+  title?: string;
+  titleTypo?: Typo | null;
+  html?: string;
+  bg?: string;
+  bgImage?: Bg | null;
+  image?: Img | null;
+  button?: Btn | null;
+  href?: string | null;
+}
+
+export interface FormField {
+  tag: string;
+  type?: string;
+  name: string;
+  placeholder?: string;
+  label?: string;
+  half?: boolean;
+  options?: string[];
+}
+
+export interface Post {
+  title: string;
+  href?: string;
+  image?: Img | null;
+  excerpt?: string;
+  meta?: string;
+}
+
+export interface Module {
+  type: string;
+  hideD?: boolean;
+  hideM?: boolean;
+  bg?: string;
+  bgImage?: Bg;
+  align?: string;
+  color?: string;
+  padding?: string;
+  paddingM?: string;
+  wD?: number;
+  wM?: number;
+  hD?: number;
+  hM?: number;
+  border?: string;
+  filter?: string;
+  blend?: string;
+  maxWidth?: string;
+  h?: Typo;
+  p?: Typo;
+  html?: string;
+  text?: string;
+  title?: string;
+  subtitle?: string;
+  author?: string;
+  meta?: string;
+  portrait?: string;
+  href?: string;
+  image?: Img;
+  icon?: { ch: string; color: string; size: string };
+  imgPos?: string;
+  button?: Btn | string;
+  buttons?: Btn[];
+  height?: number;
+  heightM?: number;
+  logo?: Img;
+  overlay?: string;
+  h1?: Typo;
+  sub?: Typo;
+  slides?: Slide[];
+  images?: Img[];
+  fields?: FormField[];
+  posts?: Post[];
+  cols?: { frac: number; modules: Module[] }[];
+}
+
+export interface Column {
+  frac: number;
+  hideD?: boolean;
+  hideM?: boolean;
+  bg?: string;
+  bgImage?: Bg;
+  padding?: string;
+  paddingM?: string;
+  border?: string;
+  shadow?: string;
+  justify?: string;
+  modules: Module[];
+}
+
+export interface Row {
+  hideD?: boolean;
+  hideM?: boolean;
+  width: number;
+  padD?: string[];
+  padM?: string[];
+  padX?: string[];
+  offset?: "left" | "right";
+  bg?: string;
+  bgImage?: Bg;
+  cols: Column[];
+}
+
+export interface Section {
+  hideD?: boolean;
+  hideM?: boolean;
+  fullwidth?: boolean;
+  padD?: string[];
+  padM?: string[];
+  bg?: string;
+  bgImage?: Bg;
+  anchors?: string[];
+  modules?: Module[];
+  rows: Row[];
+}
+
+export interface PageContent {
+  slug: string;
+  title: string;
+  description: string;
+  legacy?: boolean;
+  html?: string;
+  post?: { title?: string; meta?: string; featured?: Img | null };
+  archive?: { posts: Post[] };
+  sections: Section[];
+}

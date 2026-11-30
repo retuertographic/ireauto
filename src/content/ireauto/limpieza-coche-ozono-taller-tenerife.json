@@ -1,0 +1,2122 @@
+{
+ "slug": "limpieza-coche-ozono-taller-tenerife",
+ "title": "Limpieza de coche con ozono en tenerife - Ireauto 2000",
+ "description": "El Taller IREAUTO en Tenerife quiere agradecer a sus clientes su confianza y fidelidad con un servicio gratis de limpieza de su vehículo mediante OZONO",
+ "sections": [
+  {
+   "hideM": true,
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": []
+  },
+  {
+   "hideD": true,
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "modules": [
+    {
+     "type": "header",
+     "hideD": true,
+     "bg": "rgb(126, 190, 197)",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Desinfeccion-coche-tratamiento-ozono-parada-solidaria-background.jpg\")",
+      "size": "cover",
+      "pos": "0% 50%"
+     },
+     "align": "left",
+     "color": "rgb(255, 255, 255)",
+     "padding": "50px 0px",
+     "h": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "56px",
+      "fontWeight": "700",
+      "color": "rgb(53, 0, 50)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "67.2px",
+      "textAlign": "left",
+      "fontSizeM": "33px",
+      "lineHeightM": "39.6px"
+     },
+     "p": {
+      "fontFamily": "Open Sans",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "23.8px",
+      "textAlign": "left"
+     },
+     "html": "<!--\n<p>IREAUTO 2000 ofrecen cambio de aceite gratuito para turismos y motos particulares del personal sanitario y afines durante el estado de alarma</p>\n-->",
+     "title": "PARADA SOLIDARIA",
+     "subtitle": "HIGIENIZACIÓN CON OZONO GRATUITA*",
+     "buttons": [
+      {
+       "text": "Ver iniciativa",
+       "href": "/limpieza-coche-ozono-taller-tenerife/#iniciativa-solidaria",
+       "bg": "rgb(83, 166, 22)",
+       "color": "rgb(255, 255, 255)",
+       "border": "rgb(83, 166, 22)",
+       "borderWidth": "4px",
+       "radius": "3px",
+       "fontFamily": "Teko",
+       "fontSize": "17px",
+       "letterSpacing": "4px",
+       "align": "left"
+      }
+     ],
+     "heightM": 554,
+     "logo": {
+      "src": "/sites/ireauto/uploads/Stop-Coronavirus-Limpieza-coche-con-ozono.png",
+      "alt": "",
+      "w": 795,
+      "h": 280
+     },
+     "overlay": "rgba(0, 0, 0, 0)",
+     "h1": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "56px",
+      "fontWeight": "700",
+      "color": "rgb(53, 0, 50)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "67.2px",
+      "textAlign": "left",
+      "fontSizeM": "33px",
+      "lineHeightM": "39.6px"
+     },
+     "sub": {
+      "fontFamily": "Lato",
+      "fontSize": "20px",
+      "fontWeight": "500",
+      "color": "rgb(98, 82, 170)",
+      "textTransform": "uppercase",
+      "letterSpacing": "normal",
+      "lineHeight": "26px",
+      "textAlign": "left"
+     }
+    }
+   ],
+   "rows": []
+  },
+  {
+   "hideM": true,
+   "fullwidth": true,
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "modules": [
+    {
+     "type": "header",
+     "hideM": true,
+     "bg": "rgb(126, 190, 197)",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Desinfeccion-coche-tratamiento-ozono-parada-solidaria-background.jpg\")",
+      "size": "cover",
+      "pos": "100% 50%"
+     },
+     "align": "left",
+     "color": "rgb(255, 255, 255)",
+     "h": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "56px",
+      "fontWeight": "700",
+      "color": "rgb(53, 0, 50)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "67.2px",
+      "textAlign": "left",
+      "fontSizeM": "33px",
+      "lineHeightM": "39.6px"
+     },
+     "p": {
+      "fontFamily": "Open Sans",
+      "fontSize": "14px",
+      "fontWeight": "500",
+      "color": "rgb(255, 255, 255)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "23.8px",
+      "textAlign": "left"
+     },
+     "html": "<!--\n<p>IREAUTO 2000 ofrecen cambio de aceite gratuito para turismos y motos particulares del personal sanitario y afines durante el estado de alarma</p>\n-->",
+     "title": "PARADA SOLIDARIA",
+     "subtitle": "HIGIENIZACIÓN CON OZONO GRATUITA*",
+     "buttons": [
+      {
+       "text": "Ver iniciativa",
+       "href": "/limpieza-coche-ozono-taller-tenerife/#iniciativa-solidaria",
+       "bg": "rgb(83, 166, 22)",
+       "color": "rgb(255, 255, 255)",
+       "border": "rgb(83, 166, 22)",
+       "borderWidth": "4px",
+       "radius": "3px",
+       "fontFamily": "Teko",
+       "fontSize": "17px",
+       "letterSpacing": "4px",
+       "align": "left"
+      },
+      {
+       "text": "solicitar servicio",
+       "href": "/limpieza-coche-ozono-taller-tenerife/#solicitar-servicio",
+       "bg": "rgb(83, 166, 22)",
+       "color": "rgb(255, 255, 255)",
+       "border": "rgb(83, 166, 22)",
+       "borderWidth": "4px",
+       "radius": "2px",
+       "fontFamily": "Teko",
+       "fontSize": "17px",
+       "letterSpacing": "4px",
+       "align": "left"
+      }
+     ],
+     "height": 900,
+     "logo": {
+      "src": "/sites/ireauto/uploads/Stop-Coronavirus-Limpieza-coche-con-ozono.png",
+      "alt": "",
+      "w": 795,
+      "h": 280
+     },
+     "overlay": "rgba(0, 0, 0, 0)",
+     "h1": {
+      "fontFamily": "Ubuntu",
+      "fontSize": "56px",
+      "fontWeight": "700",
+      "color": "rgb(53, 0, 50)",
+      "textTransform": "none",
+      "letterSpacing": "normal",
+      "lineHeight": "67.2px",
+      "textAlign": "left",
+      "fontSizeM": "33px",
+      "lineHeightM": "39.6px"
+     },
+     "sub": {
+      "fontFamily": "Lato",
+      "fontSize": "25px",
+      "fontWeight": "500",
+      "color": "rgb(98, 82, 170)",
+      "textTransform": "uppercase",
+      "letterSpacing": "normal",
+      "lineHeight": "37.5px",
+      "textAlign": "left"
+     }
+    }
+   ],
+   "rows": []
+  },
+  {
+   "padD": [
+    "100.8px",
+    "158.4px"
+   ],
+   "padM": [
+    "19.5px",
+    "19.5px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "bgImage": {
+    "css": "linear-gradient(rgba(255, 255, 255, 0.74) 39%, rgb(255, 255, 255) 100%)",
+    "size": "cover",
+    "pos": "50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1152,
+     "padD": [
+      "27px",
+      "4px"
+     ],
+     "padM": [
+      "27px",
+      "4px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "75px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "97.5px",
+          "textAlign": "left",
+          "fontSizeM": "35px",
+          "lineHeightM": "45.5px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "36px",
+          "textAlign": "center"
+         },
+         "html": "<h2>CLIENTES<br><span style=\"color: #c00f1b;\"> ireauto 2000</span></h2>"
+        },
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "75px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "97.5px",
+          "textAlign": "left",
+          "fontSizeM": "33px",
+          "lineHeightM": "42.9px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "36px",
+          "textAlign": "center"
+         },
+         "html": "<h2>CLIENTES<span style=\"color: #c00f1b;\"> ireauto 2000</span></h2>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(26, 29, 62)",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(26, 29, 62)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<p>Queremos agradecer a nuestros clientes su confianza y fidelidad con un servicio gratuito de higienización de su vehículo mediante OZONO.<br>Todos los clientes que han pasado por nuestras instalaciones durante el último año pueden beneficiarse de la iniciativa STOP, PARADA SOLIDARIA.</p>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "iniciativa-solidaria"
+   ]
+  },
+  {
+   "padD": [
+    "70px",
+    "0px"
+   ],
+   "padM": [
+    "70px",
+    "0px"
+   ],
+   "bg": "rgb(23, 23, 40)",
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "120px",
+      "120px"
+     ],
+     "padM": [
+      "60px",
+      "60px"
+     ],
+     "padX": [
+      "172.8px",
+      "40px"
+     ],
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Stop-parada-solidaria-en-Taller-Ireauto-desinfeccion-ozono.jpg\"), linear-gradient(113deg, rgba(0, 0, 0, 0) 23%, rgb(83, 166, 22) 100%)",
+      "size": "cover, cover",
+      "pos": "0% 0%, 0% 0%"
+     },
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Lato",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "34.5px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h4>Es nuestra manera de decir <b>GRACIAS!</b></h4>\n<p>Los clientes de IREAUTO 2000 tienen un buen motivo para hacer un Stop en el taller: LA PARADA SOLIDARIA de IREAUTO 2000</p>"
+        },
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "41.6px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2><b>HIGIENIZACIÓN</b> CON OZONO</h2>\n<p>El ozono es microbicida, viricida, fungicida, germicida y actúa como desodorizante eliminando los olores en tu coche</p>"
+        },
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "39px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2>TU COCHE<b> UN ESPACIO SEGURO</b></h2>\n<p>Aplicamos un tratamiento en el interior de tu coche que te protege de virus y bacterias</p>"
+        },
+        {
+         "type": "button",
+         "hideD": true,
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "Mas info",
+          "href": "/limpieza-coche-ozono-taller-tenerife/#beneficiarios",
+          "bg": "rgb(83, 166, 22)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(83, 166, 22)",
+          "borderWidth": "4px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "22px",
+          "letterSpacing": "3px",
+          "align": "start"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideM": true,
+     "width": 1224,
+     "padD": [
+      "120px",
+      "120px"
+     ],
+     "padM": [
+      "60px",
+      "60px"
+     ],
+     "padX": [
+      "172.8px",
+      "40px"
+     ],
+     "offset": "left",
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Stop-parada-solidaria-en-Taller-Ireauto-desinfeccion-ozono.jpg\"), linear-gradient(113deg, rgba(0, 0, 0, 0) 23%, rgb(83, 166, 22) 100%)",
+      "size": "cover, cover",
+      "pos": "0% 0%, 0% 0%"
+     },
+     "cols": [
+      {
+       "frac": 0.472,
+       "hideM": true,
+       "modules": []
+      },
+      {
+       "frac": 0.472,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Lato",
+          "fontSize": "23px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "34.5px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h4>Es nuestra manera de decir <b>GRACIAS!</b></h4>\n<p>Los clientes de IREAUTO 2000 tienen un buen motivo para hacer un Stop en el taller: LA PARADA SOLIDARIA de IREAUTO 2000</p>"
+        },
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "41.6px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2><b>HIGIENIZACIÓN</b> CON OZONO</h2>\n<p>El ozono es microbicida, viricida, fungicida, germicida y actúa como desodorizante eliminando los olores en tu coche</p>"
+        },
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "39px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2>TU COCHE<b> UN ESPACIO SEGURO</b></h2>\n<p>Aplicamos un tratamiento en el interior de tu coche que te protege de virus y bacterias</p>"
+        },
+        {
+         "type": "button",
+         "hideM": true,
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "Mas info",
+          "href": "/limpieza-coche-ozono-taller-tenerife/#beneficiarios",
+          "bg": "rgb(83, 166, 22)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(83, 166, 22)",
+          "borderWidth": "4px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "22px",
+          "letterSpacing": "3px",
+          "align": "start"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "padD": [
+    "40px",
+    "0px"
+   ],
+   "padM": [
+    "40px",
+    "0px"
+   ],
+   "bg": "rgb(23, 23, 40)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "bg": "rgb(23, 23, 40)",
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.74)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "50px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "70px",
+          "textAlign": "left",
+          "fontSizeM": "38px",
+          "lineHeightM": "53.2px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.74)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "32.3px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "28.5px"
+         },
+         "html": "<h3>¿Quién se puede beneficiar?</h3>\n<p>(*) Todos los clientes de IREAUTO 2000 que han pasado por nuestras instalaciones durante el último año recibirán el servicio de forma totalmente gratuita.<br>Si no nos has visitado durante el último año, o aún no nos conoces, no te preocupes. Estaremos encantados de ser tu taller de confianza en Tenerife. Solicita el servicio de HIGIENIZACIÓN de tu vehículo con OZONO y podrás beneficiarte de un descuento especial.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1440,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.4,
+       "bgImage": {
+        "css": "linear-gradient(rgb(255, 255, 255) 15%, rgba(255, 255, 255, 0) 15%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "image",
+         "bgImage": {
+          "css": "linear-gradient(rgb(193, 15, 27) 0%, rgb(255, 255, 255) 92%)",
+          "size": "cover",
+          "pos": "50% 50%"
+         },
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wD": 576,
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/servicio-taller-tenerife-desinfeccion-interior-de-coche-con-ozono.jpg",
+          "alt": "",
+          "w": 1080,
+          "h": 735,
+          "frame": {
+           "border": "30px solid rgb(255, 255, 255)"
+          }
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.6,
+       "padding": "0px 72px 28.8px 144px",
+       "paddingM": "15.6px 7.8px 15.6px 39px",
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "paddingM": "15.6px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "36px",
+          "lineHeightM": "50.4px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>¿Qué vehículos están incluidos?</h2>"
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 15px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.6px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "27px"
+         },
+         "html": "<div><p>Entran dentro de la iniciativa PARADA SOLIDARIA todos los vehículos turismos y vehículos comerciales de hasta 3.500 kg.</p></div>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "paddingM": "7.8px 0px 0px",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "36px",
+          "lineHeightM": "50.4px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>¿Cuánto tiempo dura la iniciativa?</h2>"
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 40px 0px",
+         "paddingM": "0px 40px 0px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.6px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "27px"
+         },
+         "html": "<div><p>La iniciativa estará en vigor mientras dure el estado de alarma o hasta agotar las existencias destinadas a la iniciativa</p></div>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "bgImage": {
+      "css": "url(\"/sites/ireauto/uploads/Servicio-Taller-Citroen-Tenerife-durante-crisis-coronavirus-covid-19-1.jpg\")",
+      "size": "cover",
+      "pos": "0% 50%"
+     },
+     "cols": [
+      {
+       "frac": 0.6,
+       "bgImage": {
+        "css": "linear-gradient(rgb(23, 23, 40) 0%, rgba(0, 0, 0, 0) 100%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "padding": "0px 72px 28.8px 144px",
+       "paddingM": "0px 7.8px 0px 39px",
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(255, 255, 255)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "46px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "64.4px",
+          "textAlign": "left",
+          "fontSizeM": "36px",
+          "lineHeightM": "50.4px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.4px",
+          "textAlign": "left",
+          "fontSizeM": "14px",
+          "lineHeightM": "26.6px"
+         },
+         "html": "<h2>¿Cómo solicitas el servicio gratuito?</h2>"
+        },
+        {
+         "type": "promo",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "0px 40px 108px 0px",
+         "paddingM": "0px 40px 50px 0px",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "30.6px",
+          "textAlign": "left",
+          "fontSizeM": "15px",
+          "lineHeightM": "27px"
+         },
+         "html": "<div><p>Si eres cliente IREAUTO,&nbsp; durante el último año has pasado por nuestras instalaciones y quieres recibir el servicio totalmente gratis tan sólo tienes que enviarnos un email en el que nos indiques:</p>\n\n<ul>\n<li>Tú nombre completo</li>\n<li>Teléfono de contacto</li>\n<li>Matrícula de tu vehículo</li>\n</ul></div>",
+         "button": {
+          "text": "recepcion@ireauto.com",
+          "href": "mailto:recepcion@ireauto.com",
+          "bg": "rgb(255, 255, 255)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "6px",
+          "radius": "0px",
+          "fontFamily": "Lato",
+          "fontSize": "16px",
+          "letterSpacing": "2px",
+          "align": "left"
+         }
+        }
+       ]
+      },
+      {
+       "frac": 0.4,
+       "bgImage": {
+        "css": "linear-gradient(rgb(23, 23, 40) 15%, rgba(255, 255, 255, 0) 15%)",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "modules": [
+        {
+         "type": "image",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 144px",
+         "paddingM": "0px",
+         "wD": 576,
+         "wM": 390,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Taller-en-Tenerife-Ireauto-2000-iniciativa-solidaria-sanitarios.jpg",
+          "alt": "",
+          "w": 1080,
+          "h": 608,
+          "frame": {
+           "border": "30px solid rgb(255, 255, 255)"
+          }
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "beneficiarios",
+    "solicitar-servicio"
+   ]
+  },
+  {
+   "hideM": true,
+   "padD": [
+    "70px",
+    "100px"
+   ],
+   "padM": [
+    "70px",
+    "100px"
+   ],
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/Taller-de-confianza-en-Tenerife-Ireauto-2000-home.jpg\"), linear-gradient(rgba(255, 255, 255, 0.6) 0%, rgb(255, 255, 255) 92%)",
+    "size": "cover, cover",
+    "pos": "50% 0%, 50% 0%"
+   },
+   "rows": [
+    {
+     "hideM": true,
+     "width": 1152,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "85px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "110.5px",
+          "textAlign": "center",
+          "fontSizeM": "50px",
+          "lineHeightM": "65px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "36px",
+          "textAlign": "center"
+         },
+         "html": "<h2>Taller Ireauto 2000</h2>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideM": true,
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Para tu máxima comodidad Ireauto 2000 recoge el vehículo en tu domicilio, en el día y hora acordado y te lo deja reparado de nuevo en la puerta de tu casa</p>",
+         "title": "Servicio puerta a puerta",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Te ofrecemos un Servicio Integral de Mecánica, Chapa y Pintura. Sea cual sea la marca de tu coche IREAUTO 2000 es tu Taller de Confianza en Tenerife</p>",
+         "title": "taller multimarca",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Mantenemos tu coche en perfecto estado para que ahorres en reparaciones y alargues al máximo su vida útil. Además nos encargamos de pasar la ITV</p>",
+         "title": "Servicio ITV",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Trabajamos vehículos industriales pesados, camiones y autobuses. Estamos comprometidos con la calidad y con plazos y presupuestos muy ajustados</p>",
+         "title": "Vehículos Industriales",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 0.297,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Ireauto 2000 te ofrece el servicio de alquiler de coches AIVALU.  Nuestro Rent a Car de confianza para que no pares en ningún momento</p>",
+         "title": "Alquiler de Coches",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "blurb",
+         "hideM": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Solicita una cita en el Taller IREAUTO, verifica el estado de la reparación, consulta detalles y aprueba tus presupuestos</p>",
+         "title": "App Ireauto",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideM": true,
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideM": true,
+       "modules": [
+        {
+         "type": "button",
+         "hideM": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "ir a taller",
+          "href": "/taller-multimarca-tenerife/",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(193, 15, 27)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "16px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "tallerire"
+   ]
+  },
+  {
+   "hideD": true,
+   "padD": [
+    "70px",
+    "100px"
+   ],
+   "padM": [
+    "70px",
+    "30px"
+   ],
+   "bgImage": {
+    "css": "url(\"/sites/ireauto/uploads/Taller-de-confianza-en-Tenerife-Ireauto-2000-home.jpg\"), linear-gradient(rgba(255, 255, 255, 0.76) 0%, rgb(255, 255, 255) 100%)",
+    "size": "cover, cover",
+    "pos": "50% 0%, 50% 0%"
+   },
+   "rows": [
+    {
+     "hideD": true,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "text",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "85px",
+          "fontWeight": "700",
+          "color": "rgb(23, 23, 40)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "110.5px",
+          "textAlign": "center",
+          "fontSizeM": "50px",
+          "lineHeightM": "65px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "20px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "36px",
+          "textAlign": "center"
+         },
+         "html": "<h2>Taller</h2>\n<h3>IREAUTO 2000</h3>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "hideD": true,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Para tu máxima comodidad Ireauto 2000 recoge el vehículo en tu domicilio, en el día y hora acordado y te lo deja reparado de nuevo en la puerta de tu casa</p>",
+         "title": "Servicio puerta a puerta",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Te ofrecemos un Servicio Integral de Mecánica, Chapa y Pintura. Sea cual sea la marca de tu coche IREAUTO 2000 es tu Taller de Confianza en Tenerife</p>",
+         "title": "Taller Multimarca",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Mantenemos tu coche en perfecto estado para que ahorres en reparaciones y alargues al máximo su vida útil. Además nos encargamos de pasar la ITV</p>",
+         "title": "Servicio ITV",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Trabajamos vehículos industriales pesados, camiones y autobuses. Estamos comprometidos con la calidad y con plazos y presupuestos muy ajustados</p>",
+         "title": "Vehículos Industriales",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        }
+       ]
+      },
+      {
+       "frac": 1,
+       "hideD": true,
+       "modules": [
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Ireauto 2000 te ofrece el servicio de alquiler de coches AIVALU.  Nuestro Rent a Car de confianza para que no pares en ningún momento</p>",
+         "title": "Alquiler de Coches",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "blurb",
+         "hideD": true,
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "20px",
+          "fontWeight": "700",
+          "color": "rgb(32, 37, 44)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "20px",
+          "textAlign": "center"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>Solicita una cita en el Taller IREAUTO, verifica el estado de la reparación, consulta detalles y aprueba tus presupuestos</p>",
+         "title": "App Ireauto",
+         "icon": {
+          "ch": "R",
+          "color": "rgb(192, 15, 27)",
+          "size": "60px"
+         },
+         "imgPos": "top"
+        },
+        {
+         "type": "button",
+         "hideD": true,
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "ir a taller",
+          "href": "/taller-multimarca-tenerife/",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(193, 15, 27)",
+          "border": "rgb(193, 15, 27)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Teko",
+          "fontSize": "14px",
+          "letterSpacing": "4px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "talleriremb"
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "bgImage": {
+    "css": "linear-gradient(rgba(24, 30, 36, 0.9) 0%, rgba(213, 26, 39, 0.69) 100%), url(\"/sites/ireauto/uploads/car-dealer-34.jpg\")",
+    "size": "cover, cover",
+    "pos": "50% 50%, 50% 50%"
+   },
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "0px",
+      "0px"
+     ],
+     "padM": [
+      "0px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 0.5,
+       "bgImage": {
+        "css": "url(\"/sites/ireauto/uploads/Promocion-Concesionario-Citroen-Tenerife-C3-960x540.jpg\")",
+        "size": "cover",
+        "pos": "50% 50%"
+       },
+       "padding": "172.797px 60px 86.3906px 144px",
+       "paddingM": "97.5px 11.6875px 0px",
+       "modules": [
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": []
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "25.6px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\"><i></i><a href=\"mailto:industrial@ireauto.com\" target=\"_blank\">industrial@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922622896\"><span>922 622 896</span></a><span>&nbsp;</span>&nbsp; &nbsp;<span>&nbsp;</span><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34672398473\">672 398 473</a><i></i></p>\n<p style=\"text-align: left;\">Calle 305,&nbsp; Nº. 1<br>Pol. Ind. Costa Sur<br>38009 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideD": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 20px 20px 25px",
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "16px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "24px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "type": "inner",
+         "cols": [
+          {
+           "frac": 1,
+           "modules": [
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER MULTIMARCA Y VEHÍCULOS DE OCASIÓN"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 493,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>TALLER VEHÍCULOS INDUSTRIALES</h3><div><p style=\"text-align: left;\">Lunes a Jueves: 07:30 h - 16:30 h.</p>\n<p style=\"text-align: left;\">Viernes: 07:30 h - 16:00 h.</p>\n<p style=\"text-align: left;\">Sábados: cerrado</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:recepcion@ireauto.com\">recepcion@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922235064\">922 235 064</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp; 616 623 477 (Whatsapp)<span></span></p>\n<p style=\"text-align: left;\">Laura Gröte de la Puerta, 21<br>Pol. Ind. El Mayorazgo<br>38110 Santa Cruz de Tenerife</p></div>",
+             "title": "TALLER VEHÍCULOS INDUSTRIALES"
+            },
+            {
+             "type": "promo",
+             "hideM": true,
+             "bg": "rgba(0, 0, 0, 0.2)",
+             "align": "center",
+             "color": "rgb(255, 255, 255)",
+             "padding": "20px 40px",
+             "hD": 226,
+             "h": {
+              "fontFamily": "Ubuntu",
+              "fontSize": "30px",
+              "fontWeight": "700",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "uppercase",
+              "letterSpacing": "1px",
+              "lineHeight": "45px",
+              "textAlign": "left"
+             },
+             "p": {
+              "fontFamily": "Lato",
+              "fontSize": "15px",
+              "fontWeight": "500",
+              "color": "rgb(255, 255, 255)",
+              "textTransform": "none",
+              "letterSpacing": "normal",
+              "lineHeight": "27px",
+              "textAlign": "left"
+             },
+             "html": "<h3>LAB DIÉSEL</h3><div><p style=\"text-align: left;\">Lunes a Viernes: 07:30 h - 15:00 h.</p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"mailto:tallerdiesel@ireauto.com\">tallerdiesel@ireauto.com</a></p>\n<p style=\"text-align: left;\"><i></i>&nbsp;<span>&nbsp;</span><a href=\"tel:+34922100599\">922 100 599</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<i></i>&nbsp;<a href=\"tel:+34687739900\">687 739 900</a></p></div>",
+             "title": "LAB DIÉSEL"
+            }
+           ]
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "frac": 0.5,
+       "bg": "rgb(193, 15, 27)",
+       "padding": "115.188px 115.188px 86.3906px 100.797px",
+       "paddingM": "58.5px 39px 62.3906px",
+       "modules": [
+        {
+         "type": "form",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "40px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "48px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "26px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "title": "Envía un Mensaje",
+         "text": "<label>Nombre</label>\n\t\t\t\t<input>",
+         "fields": [
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_name_0",
+           "placeholder": "Nombre",
+           "half": false,
+           "label": "Nombre",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_email_0",
+           "placeholder": "Email",
+           "half": true,
+           "label": "Email",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "text",
+           "name": "et_pb_contact_phone_0",
+           "placeholder": "Teléfono",
+           "half": true,
+           "label": "Teléfono",
+           "options": []
+          },
+          {
+           "tag": "textarea",
+           "type": "textarea",
+           "name": "et_pb_contact_message_0",
+           "placeholder": "Mensaje",
+           "half": false,
+           "label": "Mensaje",
+           "options": []
+          },
+          {
+           "tag": "input",
+           "type": "hidden",
+           "name": "et_pb_contact_aviso_legal_0",
+           "placeholder": "Aviso Legal",
+           "half": false,
+           "label": "Aviso Legal",
+           "options": [
+            "La información solicitada tiene carácter voluntario. Los datos personales facilitados serán incorporados a los ficheros de Ireauto 2000 con el único fin de atender las consultas y servicios solicitados. En ningún caso serán cedidos a terceros, compartidos ni utilizados para prospección comercial de productos o servicios. En cualquier caso, puede ejercer los derechos de acceso, rectificación, oposición y/o cancelación por escrito, con su DNI/NIE, dirigido al correo electrónico info@ireauto.com"
+           ]
+          }
+         ],
+         "button": "Enviar Mensaje"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "contacto",
+    "_wpnonce-et-pb-contact-form-submitted-0"
+   ]
+  },
+  {
+   "padD": [
+    "0px",
+    "0px"
+   ],
+   "padM": [
+    "0px",
+    "0px"
+   ],
+   "bg": "rgb(248, 249, 250)",
+   "rows": [
+    {
+     "width": 1440,
+     "padD": [
+      "27px",
+      "0px"
+     ],
+     "padM": [
+      "30px",
+      "0px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "padding": "0px 0px 6px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1187.743685895442!2d-16.286556458019305!3d28.44393812817303!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xc41ccc33a0d4195%3A0xd9293d9454b47ed7!2sIreauto%202000!5e0!3m2!1ses!2ses!4v1572615142951!5m2!1ses!2ses\" width=\"1920\" height=\"600\"></iframe>"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "financing"
+   ]
+  }
+ ]
+}

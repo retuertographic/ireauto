@@ -1,0 +1,1568 @@
+{
+ "slug": "portal-de-transparencia",
+ "title": "Portal de Transparencia - Ireauto 2000",
+ "description": "",
+ "sections": [
+  {
+   "padD": [
+    "54px",
+    "54px"
+   ],
+   "padM": [
+    "50px",
+    "50px"
+   ],
+   "bg": "rgb(255, 255, 255)",
+   "rows": [
+    {
+     "width": 1080,
+     "padD": [
+      "79.1875px",
+      "100.797px"
+     ],
+     "padM": [
+      "39px",
+      "46.7969px"
+     ],
+     "padX": [
+      "86.3906px",
+      "86.3906px"
+     ],
+     "bg": "rgba(0, 1, 53, 0.5)",
+     "cols": [
+      {
+       "frac": 0.983,
+       "modules": [
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(229, 229, 229)",
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgb(229, 229, 229)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center",
+          "fontSizeM": "13px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<p style=\"text-align: center;\">IREAUTO 2000, SL</p>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(135, 135, 135)",
+         "h": {
+          "fontFamily": "Open Sans",
+          "fontSize": "40px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "uppercase",
+          "letterSpacing": "normal",
+          "lineHeight": "60px",
+          "textAlign": "center",
+          "fontSizeM": "26px",
+          "lineHeightM": "39px"
+         },
+         "p": {
+          "fontFamily": "Lato",
+          "fontSize": "15px",
+          "fontWeight": "500",
+          "color": "rgb(135, 135, 135)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left",
+          "fontSizeM": "13px",
+          "lineHeightM": "23.8px"
+         },
+         "html": "<h2 style=\"text-align: center;\">PORTAL DE TRANSPARENCIA</h2>"
+        },
+        {
+         "type": "text",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<p>MENÚ DE ACCESO RÁPIDO</p>"
+        },
+        {
+         "type": "et_pb_menu",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div>\n\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t<div>\n\t\t\t\t\t\t\t\t<nav><ul><li><a href=\"/portal-de-transparencia/#1\">Inicio</a></li>\n<li><a href=\"/portal-de-transparencia/#2\">Protocolo</a></li>\n<li><a href=\"/portal-de-transparencia/#3\">Institucional</a></li>\n<li><a href=\"/portal-de-transparencia/#4\">Organizativa</a></li>\n<li><a href=\"/portal-de-transparencia/#5\">Méritos académicos</a></li>\n<li><a href=\"/portal-de-transparencia/#6\">Canal Denuncias</a></li>\n<li><a href=\"/portal-de-transparencia/#7\">Económico-Financiera</a></li>\n<li><a href=\"/portal-de-transparencia/#8\">Contratos y Convenios</a></li>\n<li><a href=\"/portal-de-transparencia/#9\">Ayudas y Subvenciones</a></li>\n</ul></nav>\n\t\t\t\t\t\t\t</div>\n\t\t\t\t\t\t\t<div>\n\t\t\t\t<div>\n\t\t\t\t\t<span></span>\n\t\t\t\t<ul><li><a href=\"/portal-de-transparencia/#1\">Inicio</a></li>\n<li><a href=\"/portal-de-transparencia/#2\">Protocolo</a></li>\n<li><a href=\"/portal-de-transparencia/#3\">Institucional</a></li>\n<li><a href=\"/portal-de-transparencia/#4\">Organizativa</a></li>\n<li><a href=\"/portal-de-transparencia/#5\">Méritos académicos</a></li>\n<li><a href=\"/portal-de-transparencia/#6\">Canal Denuncias</a></li>\n<li><a href=\"/portal-de-transparencia/#7\">Económico-Financiera</a></li>\n<li><a href=\"/portal-de-transparencia/#8\">Contratos y Convenios</a></li>\n<li><a href=\"/portal-de-transparencia/#9\">Ayudas y Subvenciones</a></li>\n</ul></div>\n\t\t\t</div>\n\t\t\t\t\t\t</div>\n\t\t\t\t\t</div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "padding": "40px 0px 0px",
+         "hD": 232,
+         "hM": 416,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "42px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "33.6px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "html": "<h2>1) Inicio</h2><div><p>Desde el Portal de Transparencia IREAUTO se puede acceder a toda la información que en materia de transparencia se recoge en la Ley de Transparencia Canaria, Ley 12/2014, de 26 de diciembre, de transparencia y de acceso a la información pública (BOC nº 5, de 9 de enero de 2015), así como en la Ley de Transparencia básica estatal, Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno (BOE nº 295, de 10 de diciembre de 2013).</p></div>",
+         "title": "1) Inicio"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 417,
+         "hM": 789,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "21px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "21px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>1.1. Normativa Aplicable y Enlaces de Interés:</h5>\n<ul>\n<li>\n<h6>Legislación de Transparencia básica estatal: Ley estatal 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno: <a style=\"color: #8fc4ef;\" href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887\">https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887</a></h6>\n</li>\n<li>\n<h6>Legislación Canaria de Transparencia: Ley 12/2014, de 26 de diciembre, de transparencia y de acceso a la información pública: <a style=\"color: #8fc4ef;\" href=\"https://www.boe.es/buscar/act.php?id=BOE-A-2015-1114\">https://www.boe.es/buscar/act.php?id=BOE-A-2015-1114</a></h6>\n</li>\n<li>\n<h6>Real Decreto Legislativo 1/2010, de 2 de julio, por el que se aprueba el texto refundido de la Ley de Sociedades de Capital.</h6>\n</li>\n<li>\n<h6>Más información: Portal Web del Comisionado de Transparencia: <a style=\"color: #8fc4ef;\" href=\"https://transparenciacanarias.org/\">https://transparenciacanarias.org/</a></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "1. ODT",
+          "href": "/sites/ireauto/uploads/01-inicio-120424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "1. PDF",
+          "href": "/sites/ireauto/uploads/01-inicio-120424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 1090,
+         "hM": 2598,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "60px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "48px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "html": "<h2>2) Protocolo de Transparencia</h2><div><p>El presente documento recoge las políticas sobre transparencia en la gestión y publicación de la empresa IREAUTO 2000 SL.<br>Principalmente son:</p>\n<ul>\n<li>Portal de transparencia en la web de nuestra empresa, donde se publica el organigrama y funcionamiento, y los servicios que prestamos</li>\n<li>Publicación anual de Memoria de Actividades y Rendición de cuentas a la sociedad general</li>\n<li>Identificación de las fuentes de financiación e importes anuales que recibe la entidad</li>\n<li>Depósito de documentación Económica de la Sociedad (Cuentas Anuales) en el Registro Mercantil de Tenerife</li>\n<li>Y todo aquello que como empresa, debemos atender según la Ley 12/2014 de Transparencia del Gobierno de Canarias</li>\n</ul>\n<p>La transparencia y el acceso a la información pública deben ser fundamental en estos días. El conocimiento sobre la gestión de las ayudas públicas, máxime cuando estas son gestionadas por empresas privadas, debe ser una información al alcance de los ciudadanos ya que les afecta de manera directa</p>\n<p>La Ley Canaria 12/2014 de 26 de diciembre de Transparencia y de Acceso a la Información Pública, obliga a ello, pero desde nuestra empresa entendemos que es una necesidad para promover la confianza de los ciudadanos en la correcta gestión de los recursos públicos.</p>\n<p>Este protocolo busca definir y desarrollar las actuaciones y procedimientos para cumplir la legislación vigente, y definir la estrategia en transparencia de la empresa IREAUTO 2000 SL. Al mismo tiempo, se pretende dar legal cumplimiento a las exigencias establecidas por el Comisionado de Transparencia y Acceso a la Información Pública de Canarias.</p>\n<p>Los principios éticos en los que se mueve nuestra empresa son:</p>\n<ul>\n<li>Los representantes de la entidad actuarán en el desempeño de sus funciones de acuerdo con sus estatutos y al ordenamiento jurídico de aplicación a la entidad y ajustarán su actividad a los principios éticos y de conducta contenidos en este Protocolo</li>\n<li>Actuarán con transparencia en la gestión de la entidad, de acuerdo con los principios de eficacia, economía y eficiencia, adoptando las decisiones en exclusivo beneficio del interés público, de los ciudadanos/as y de las personas a las cuales se atienden diariamente.</li>\n<li>Respetarán el principio de imparcialidad en su actuación ajeno a todo interés particular.</li>\n<li>Rendición de cuentas de las decisiones y actuaciones propias.</li>\n<li>Asegurarán el trato igual sin discriminaciones de ningún tipo en el ejercicio de sus funciones.</li>\n<li>Actuarán con diligencia debida en el cumplimiento de sus obligaciones y fomentarán la calidad de la prestación de servicios.</li>\n</ul>\n<p>IREAUTO 2000 SL cumple así con la Ley de Transparencia, Ley Canaria 12/2014 de 26 de diciembre, ampliando la transparencia de la entidad, y garantizando el derecho de acceso a la información. A través del Portal de Transparencia de nuestra página web franciscojavierc8.sg-host.com cumplimos con la actual Ley Canaria de Transparencia, estableciendo el mapa actual de obligaciones establecidas en la Ley, para entidades privadas. Los ciudadanos podrán acceder a toda la información pública de esta entidad.</p></div>",
+         "title": "2) Protocolo de Transparencia"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "2. ODT",
+          "href": "/sites/ireauto/uploads/02-protocolo-transparencia-120424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "2. PDF",
+          "href": "/sites/ireauto/uploads/02-protocolo-transparencia-120424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 541,
+         "hM": 697,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "60px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "48px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "24px",
+          "textAlign": "left"
+         },
+         "html": "<h2>3) Institucional</h2><div><h5>3.1 Información General:</h5>\n<p>La Sociedad IREAUTO 2000 SLU. se constituyó el 01 de septiembre de 1998 ante el notario José María Delgado Bello con número protocolo 3451</p>\n<p>Su domicilio fiscal se encuentra en Calle Laura Gröte de la Puerta, 21, Polígono Industrial El Mayorazgo. 38110 Santa Cruz de Tenerife.</p>\n<h5>3.2 Funciones que realiza la empresa:</h5>\n<p>Actividad Principal:<br>\n16912-Reparación de automóviles y bicicletas.</p>\n<p>Actividades secundarias:<br>\n1631- Intermediarios del comercio.<br>\n17515- Engrase y lavado de vehículos.<br>\n18542- Alquiler de Automóviles mediante renting.</p>\n<h5>3.3 Estatutos:</h5>\n<h6><a style=\"color: #8fc4ef; padding-left: 4vw;\" href=\"/sites/ireauto/uploads/estatutos-ireauto-2000-sl.pdf\">Estatutos IREAUTO 2000 SLU</a></h6></div>",
+         "title": "3) Institucional"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "3. ODT",
+          "href": "/sites/ireauto/uploads/03-institucional-120424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "3. PDF",
+          "href": "/sites/ireauto/uploads/03-institucional-120424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 123,
+         "hM": 115,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "42px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "33.6px"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<h2>4) Organizativa</h2><div><h5>4.1 Organigrama</h5></div>",
+         "title": "4) Organizativa"
+        },
+        {
+         "type": "image",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wD": 892,
+         "wM": 305,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/Orgaigrama-Ireauto-2000.jpg",
+          "alt": "",
+          "w": 1500,
+          "h": 1000,
+          "frame": {
+           "border": "1px solid rgb(255, 255, 255)",
+           "radius": "16px"
+          }
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "4. ODT",
+          "href": "/sites/ireauto/uploads/04-organizativa-120424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "4. PDF",
+          "href": "/sites/ireauto/uploads/04-organizativa-120424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 293,
+         "hM": 594,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "42px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "33.6px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "25.5px",
+          "textAlign": "left"
+         },
+         "html": "<h2>5) MÉRITOS ACADÉMICOS</h2><div><p>Ireauto 2000, S.L.U cuenta con un administrador y un directivo con una larga y dilatada trayectoria profesional. En concreto:</p>\n<ul>\n<li>El administrador Vicente Eulalio De La Cruz Aguiar tiene una experiencia de 39 años en el sector del automóvil, de los cuales lleva 25 años ejerciendo como administrador de la empresa.</li>\n<li>El gerente Javier De La Cruz Aguiar es técnico administrativo y comercial, además, de especialista en contabilidad. Lleva 20 años ejercicio el cargo de gerente en la empresa.</li>\n</ul>\n<p>En relación a la retribución de los administradores y directivos no existe información sobre esta obligación.</p></div>",
+         "title": "5) MÉRITOS ACADÉMICOS"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "5. ODT",
+          "href": "/sites/ireauto/uploads/05-meritos-academicos-150424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "5. PDF",
+          "href": "/sites/ireauto/uploads/05-meritos-academicos-150424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 149,
+         "hM": 268,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "42px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "33.6px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "25.5px",
+          "textAlign": "left"
+         },
+         "html": "<h2>6) CANAL DE DENUNCIAS</h2><div><p>La entidad Ireauto 2000, S.L.U no tiene obligación de disponer de canal de denuncias, según el artículo 10.1 de la Ley 2/2023, de 20 de febrero, reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción.</p></div>",
+         "title": "6) CANAL DE DENUNCIAS"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "6. ODT",
+          "href": "/sites/ireauto/uploads/6-canal-denuncias-120424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "6. PDF",
+          "href": "/sites/ireauto/uploads/6-canal-denuncias-120424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 242,
+         "hM": 497,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "42px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "33.6px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "17px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "25.5px",
+          "textAlign": "left"
+         },
+         "html": "<h2>7) ECONÓMICO-FINANCIERA</h2><div><p>Las Cuentas Anuales de la entidad IREAUTO 2000 SLU pueden consultarse en la web del Colegio de Registradores de la Propiedad y Mercantiles de España, en el siguiente enlace:<br><a style=\"color: #8fc4ef;\" href=\"https://www.registradores.org/el-colegio/registro-mercantil\">https://www.registradores.org/el-colegio/registro-mercantil</a></p>\n<p>IREAUTO 2000 SLU no está obligada a auditar sus cuentas según el apartado 2b y 2c del artículo 263 del Real Decreto Legislativo 1/2010, de 2 de julio, por el que se aprueba el testo refundido de la Ley de Sociedades de Capital.</p></div>",
+         "title": "7) ECONÓMICO-FINANCIERA"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "7. ODT",
+          "href": "/sites/ireauto/uploads/7-economico-financiera-120424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "7. PDF",
+          "href": "/sites/ireauto/uploads/7-economico-financiera-120424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 1461,
+         "hM": 2651,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "42px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "33.6px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>8) Contratos y convenios</h2><div><h5>8.1 Contratos formalizados</h5>\n<h6>Anualidad 2022</h6>\n<p>Contrato menor por servicio de mantenimiento, reparación, mecánica, electricidad, chapa, pintura, pre-ITV e ITV, por el periodo de 1 año de los vehículos municipales del Área de Obras e Infraestructuras del ayuntamiento de San Cristóbal de La Laguna por un importe de 15.943,00€ (incluido IGIC).</p>\n<p>No se reflejan datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados porque solo ha habido un contrato formalizado en el año 2022.</p>\n<p>No se han producido modificaciones ni decisiones de desistimiento y renuncia de los contratos formalizados en el año 2022.</p>\n<h6>Anualidad 2023</h6>\n<p>Contrato menor por el Servicio de mantenimiento, reparación, mecánica, electricidad, chapa, pintura, Pre- ITV e ITV, por el periodo de 01/12/2023 a 30/11/2024, de los vehículos municipales de Obras e Infraestructuras del Ayuntamiento de San Cristóbal de La Laguna por un importe de 15.943,00€ (incluido IGIC).</p>\n<p>No se reflejan datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados porque solo ha habido un contrato formalizado en el año 2023.</p>\n<p>No se han producido modificaciones ni decisiones de desistimiento y renuncia de los contratos formalizados en el año 2023.</p>\n<h6>Anualidad 2024</h6>\n<p>La Entidad no ha suscrito ningún contrato ni contrato menor en el año 2024 con la Administración Pública.</p>\n<h6>Anualidad 2025</h6>\n<p>Contrato menor por el&nbsp;Servicio de Mantenimiento Extraordinario de la flota de vehículos del parque móvil municipal de las empresas públicas del EXCMO. Ayuntamiento de Los Realejos por un importe de:</p>\n<ul>\n<li>LOTE 2: 56.074,77 euros. (<a href=\"/sites/ireauto/uploads/Contrato-Ireauto-lote-2_signed.pdf\" target=\"_blank\"><span style=\"color: #99ccff;\">PDF CONTRATO</span></a>)</li>\n<li>LOTE 3: 13.447,86 euros.&nbsp;(<a href=\"/sites/ireauto/uploads/Contrato-Ireauto-lote-3_signed.pdf\" target=\"_blank\"><span style=\"color: #99ccff;\">PDF CONTRATO</span></a>)</li>\n</ul>\n<p>Contrato menor por SERVICIOS DE MANTENIMIENTO EXTRAORDINARIO DE LA FLOTA DE VEHICULOS DEL PARQUE MOVIL MUNICIPAL DE LAS EMPRESAS PÚBLICAS MUNICIPALES DEL EXCMO. AYUNTAMIENTO DE LOS REALEJOS</p>\n<ul>\n<li style=\"text-align: left;\">LOTE 7 – ELECTROMECÁNICA), por importe de 18.691,60 euros. (<a href=\"/sites/ireauto/uploads/Contrato-Ireauto-lote-7_signed.pdf\" target=\"_blank\"><span style=\"color: #99ccff;\">PDF CONTRATO</span></a>)</li>\n</ul>\n<p>Contrato menor por CONTRATO DEL SERVICIO DE REPARACIÓN DE LA FLOTA DE BUSES, MICROBUSES Y VEHÍCULOS AUXILIARIES DE TITSA EN TALLERES EXTERNOS A LA COMPAÑÍA</p>\n<ul>\n<li style=\"text-align: left;\">LOTE 12 por importe de 75.000 euros. (<a href=\"/sites/ireauto/uploads/CONTRATO-DE-ADJUDICACION-TITSA.pdf\" target=\"_blank\"><span style=\"color: #99ccff;\">PDF CONTRATO</span></a>)</li>\n</ul>\n<p>No se reflejan datos estadísticos sobre el porcentaje en volumen presupuestario de contratos adjudicados porque solo ha habido un contrato formalizado en el año 2025.</p>\n<p>No se han producido modificaciones ni decisiones de desistimiento y renuncia de los contratos formalizados en el año 2025.</p>\n\n<h5>8.2 Convenios y Encomiendas de Gestión</h5>\n<p>La entidad no ha suscrito ningún convenio durante los años 2022 ni 2023, con la Administración Pública.</p>\n<p>La entidad no ha suscrito ningún convenio durante los años 2024 ni 2025, con la Administración Pública.</p></div>",
+         "title": "8) Contratos y convenios"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 11/11/2025</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "8. ODT",
+          "href": "/sites/ireauto/uploads/8-contratos-convenios-120424.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "8. PDF",
+          "href": "/sites/ireauto/uploads/8-contratos-convenios-120424.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 96,
+         "hM": 111,
+         "h": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "30px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "42px",
+          "textAlign": "left",
+          "fontSizeM": "24px",
+          "lineHeightM": "33.6px"
+         },
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<h2>9) Ayudas y subvenciones</h2><div><p>Subvenciones de las que ha sido beneficiaria IREAUTO 2000, S.L.U:</p></div>",
+         "title": "9) Ayudas y subvenciones"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 367,
+         "hM": 758,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>ANUALIDAD 2019</h5>\n<ul>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones por la contratación indefinida de personas con discapacidad. Importe concedido: 7.814,00€. Fecha de concesión: 22/07/2019. Entidad Financiadora: Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-1.pdf\">PDF RESOLUCIÓN 1</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones para la modernización y diversificación del Sector Industrial para el año 2019. Importe concedido: 80.606,63€. Fecha de concesión: 22/11/2019. Entidad financiadora: Ministerio de Industria, Comercio y Turismo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-2.pdf\">PDF RESOLUCIÓN 2</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Ayuda de la contratación indefinida del Programa La Caixa empleo joven. Importe concedido: 9.600,00€. fecha de concesión: 24/10/2019. Entidad financiadora: Fundación Bancaria La Caixa. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-3.pdf\">PDF RESOLUCIÓN 3</a></b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 245,
+         "hM": 452,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>ANUALIDAD 2020</h5>\n<ul>\n<li>\n<h6><b>CONVOCATORIA: Avales a financiación a empresas y autónomos concedidos por el Ministerio de Asuntos Económicos y Transformación Digital para paliar efectos del COVID19, gestionados por el ICO por cuenta del Ministerio. Artículo 29 RDL 8/2020. Importe concedido: 10.672,90€. Fecha de concesión: 21/05/2020. Entidad financiadora: Ministerio de Economía, Comercio y Empresa. Resolución no disponible</b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 497,
+         "hM": 1072,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>ANUALIDAD 2021</h5>\n<ul>\n<li>\n<h6><b>CONVOCATORIA: Proyectos itinerarios de inserción laboral PIIIL2019. Importe concedido: 9.000,00€. Fecha de concesión: 19/02/2021. Entidad financiadora: Servicio Canario de Empleo. Resolución no disponible</b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones con cargo al Programa de Incentivos a la contratación laboral de personas desempleadas de larga duración «Retorno al Empleo». Importe concedido: 6.500,00€. Fecha de concesión: 19/02/2021. Entidad Financiadora. Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-4.pdf\">PDF RESOLUCIÓN 4</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones destinadas a las personas o empresas que, después de un Expediente de Regulación Temporal de Empleo aprobado como consecuencia del COVID-19. Importe concedido: 9.000,00€. fecha de concesión: 04/03/2021. Entidad Financiadora: Servicio Canario de Empleo.  <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-5.pdf\">PDF RESOLUCIÓN 5</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Ayuda de la contratación indefinida del Programa La Caixa empleo joven. Importe concedido: 9.600,00€. Fecha de concesión: 13/04/2021. Entidad Financiadora: Fundación bancaria La Caixa. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-6.pdf\">PDF RESOLUCIÓN 6</a></b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 581,
+         "hM": 1179,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>ANUALIDAD 2022</h5>\n<ul>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones con cargo al Programa de Incentivos a la contratación laboral de personas desempleadas de larga duración «Retorno al Empleo». Importe concedido: 9.000,00€. Fecha de concesión: 23/03/2022. Entidad Financiadora: Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-7.pdf\">PDF RESOLUCIÓN 7</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Incentivos a la contratación Certifícate. Importe concedido: 8.000,00€. Fecha de concesión: 06/09/2022. Entidad Financiadora: Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-8.pdf\">PDF RESOLUCIÓN 8</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Incentivo al Empleo Joven-Incentívate. Importe concedido: 4.500,00€. Fecha de concesión: 29/09/2022. Entidad Financiadora: Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-9.pdf\">PDF RESOLUCIÓN 9</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Incentivo al Empleo Joven-Incentívate. Importe concedido: 4.000,00€. Fecha de concesión: 01/12/2022. Entidad Financiadora: Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-10.pdf\">PDF RESOLUCIÓN 10</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones de modernización y diversificación del Sector Industrial 2022. Importe concedido: 125.105,91€. Fecha de concesión: 29/11/2022. Fecha de resolución definitiva: 19/04/2023. Entidad Financiadora: Consejería de Economía, Industria, Comercio y Autónomos. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/transparencia-ireauto-resolucion-definitiva-19-04-24-11.pdf\">PDF RESOLUCIÓN 11</a></b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 176,
+         "hM": 291,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>ANUALIDAD 2023</h5>\n<ul>\n<li>\n<h6><b>CONVOCATORIA: Incentivo al Empleo Joven- Incentívate. Importe concedido: 4000€. Fecha de concesión: 10/10/2023. Entidad Financiadora: Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/Resolucion-1P-10_10_23.pdf\">PDF RESOLUCIÓN 13</a></b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 665,
+         "hM": 1447,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Quicksand",
+          "fontSize": "25px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "26px",
+          "textAlign": "left"
+         },
+         "html": "<div><h5>ANUALIDAD 2024</h5>\n<ul>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones de modernización y diversificación del Sector Industrial 2024. Importe concedido: 97.239,03Є. Fecha de concesión: <span>16/05/2024</span>. Fecha de resolución definitiva: 12/12/2024. Entidad Financiadora: Consejería de Economía, Industria, Comercio y Autónomos. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/Resol-def-13.12.24.pdf\" target=\"_blank\">PDF RESOLUCIÓN</a></b><b></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones para el fomento de la descarbonización del sector industrial. Importe concedido: 62.503,14 €. Fecha de concesión: 10/01/2024. Entidad Financiadora: Consejería de Transición Ecológica y Energía. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/Resolucion-Definitiva_EESI_P3.pdf\">PDF RESOLUCIÓN 14</a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: Subvenciones del programa “RETORNO AL EMPLEO”. Importe concedido: 8.000 €. Fecha de concesión: 04/12/2024. Entidad Financiadora: Servicio Canario de Empleo. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/Resolucion-subvencion-programa-retorno-al-empleo.pdf\">PDF RESOLUCIÓN 15</a></b></h6>\n<p><b></b></p>\n</li>\n<li>\n<h6><b>CONVOCATORIA: <span>Ayudas a pequeñas y medianas empresas para la contratación de Servicios de Asesoramiento para la Transformación Digital. Importe: 12.000€. Fecha concesión: 31/10/2024. Entidad financiadora: Ministerio para la Transformación digital y De La Función Pública.</span>&nbsp;<a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/TRANSFORMACION-DIGITAL-DE-LAS-PEQUENAS-Y-MEDIANAS-EMPRESAS-DEL-SEGMENTO-A.pdf\" target=\"_blank\">PDF RESOLUCIÓN 16</a></b></h6>\n<p><b><span></span></b></p>\n</li>\n<li>\n<h6><b>CONVOCATORIA: <span>Subvenciones para la “Renovación de la imagen de los rótulos en los establecimientos industriales. Importe: 6.780,55 €. Fecha de concesión 12/12/2024. Entidad financiadora: Cabildo Insular de Tenerife.&nbsp;</span><a href=\"/sites/ireauto/uploads/Renovacion-de-la-imagen-de-los-rotulos-en-los-establecimientos-industriales.pdf\" target=\"_blank\"><span style=\"color: #99ccff;\">PDF RESOLUCIÓN 17</span></a></b></h6>\n</li>\n<li>\n<h6><b>CONVOCATORIA: <span>Subvenciones destinadas al fomento de empleo de personas con discapacidad. Importe: 4.500€. Fecha de concesión 17/02/2025. Entidad financiadora: Servicio Canario de Empleo.&nbsp;</span><span style=\"color: #99ccff;\"><a href=\"/sites/ireauto/uploads/Resolucion-17.02.25.pdf\" target=\"_blank\" style=\"color: #99ccff;\">PDF RESOLUCIÓN 18</a></span>&nbsp;</b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 199,
+         "hM": 314,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>ANUALIDAD 2026</h5>\n<ul>\n<li>\n<h6><b><span>CONVOCATORIA «Subvenciones destinadas a la reconversión del sector industrial y al fomento de la economía circular en la isla de Tenerife 2026.» (nº de subvención 2026-000359; nº de expediente E2026001335). </span><a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/Resol-concesion-09.10.26.pdf\" target=\"_blank\">PDF RESOLUCIÓN 19</a></b><b></b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 156,
+         "hM": 225,
+         "h": {
+          "fontFamily": "Quicksand",
+          "fontSize": "22px",
+          "fontWeight": "700",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "22px",
+          "textAlign": "left"
+         },
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "html": "<div><h5>Resumen ayudas recibidas</h5>\n<ul>\n<li>\n<h6><b>Resumen subvenciones y ayudas recibidas por IREAUTO 2000 SLU durante el periodo 2019 – 2024. <a style=\"color: #8fc4ef;\" href=\"/sites/ireauto/uploads/9-ayudas-subvenciones-081124.pdf\">PDF CUADRO RESUMEN AYUDAS</a></b></h6>\n</li>\n</ul></div>"
+        },
+        {
+         "type": "promo",
+         "bg": "rgba(255, 255, 255, 0)",
+         "align": "center",
+         "color": "rgb(255, 255, 255)",
+         "hD": 44,
+         "hM": 44,
+         "p": {
+          "fontFamily": "Ubuntu",
+          "fontSize": "16px",
+          "fontWeight": "500",
+          "color": "rgb(255, 255, 255)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<div><p>Fecha de actualización: 20/10/2026</p></div>"
+        },
+        {
+         "type": "button",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "9. ODT",
+          "href": "/sites/ireauto/uploads/9-ayudas-subvenciones-111224.odt",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(0, 29, 117)",
+          "border": "rgb(0, 29, 117)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "left"
+         }
+        },
+        {
+         "type": "button",
+         "align": "start",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "button": {
+          "text": "9. PDF",
+          "href": "/sites/ireauto/uploads/9-ayudas-subvenciones-111224.pdf",
+          "bg": "rgba(0, 0, 0, 0)",
+          "color": "rgb(124, 27, 12)",
+          "border": "rgb(124, 27, 12)",
+          "borderWidth": "2px",
+          "radius": "25px",
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "letterSpacing": "normal",
+          "align": "start"
+         }
+        },
+        {
+         "type": "image",
+         "align": "left",
+         "color": "rgb(102, 102, 102)",
+         "wD": 178,
+         "wM": 107,
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "0px",
+          "textAlign": "left",
+          "textAlignM": "center"
+         },
+         "image": {
+          "src": "/sites/ireauto/uploads/cropped-Logo-Ireauto-Citroen-Tenerife-500P24.png",
+          "alt": "",
+          "w": 512,
+          "h": 512
+         }
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgba(255, 255, 255, 0.9)",
+         "padding": "0px 0px 40px",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "12px",
+          "fontWeight": "500",
+          "color": "rgba(255, 255, 255, 0.9)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p>© 2024 IREAUTO 2000, S.L.U.</p>"
+        },
+        {
+         "type": "text",
+         "align": "left",
+         "color": "rgb(239, 239, 239)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(239, 239, 239)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "left"
+         },
+         "html": "<p><i>Fecha de Revisión 11</i><i>/12/2024</i></p>"
+        },
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "ODT TRANSPARENCIA",
+          "href": "/sites/ireauto/uploads/Portal-de-Transparencia-IREAUTO-111224.odt",
+          "bg": "rgb(198, 48, 25)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "0px",
+          "radius": "25px",
+          "fontFamily": "Ubuntu",
+          "fontSize": "14px",
+          "letterSpacing": "3px",
+          "align": "center"
+         }
+        },
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "PDF TRANSPARENCIA",
+          "href": "/sites/ireauto/uploads/Portal-de-Transparencia-IREAUTO-111224.pdf",
+          "bg": "rgb(198, 48, 25)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "0px",
+          "radius": "25px",
+          "fontFamily": "Ubuntu",
+          "fontSize": "14px",
+          "letterSpacing": "3px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "width": 1080,
+     "padD": [
+      "27px",
+      "27px"
+     ],
+     "padM": [
+      "30px",
+      "30px"
+     ],
+     "cols": [
+      {
+       "frac": 1,
+       "modules": [
+        {
+         "type": "button",
+         "align": "center",
+         "color": "rgb(102, 102, 102)",
+         "p": {
+          "fontFamily": "Open Sans",
+          "fontSize": "14px",
+          "fontWeight": "500",
+          "color": "rgb(102, 102, 102)",
+          "textTransform": "none",
+          "letterSpacing": "normal",
+          "lineHeight": "23.8px",
+          "textAlign": "center"
+         },
+         "button": {
+          "text": "VOLVER A LA WEB",
+          "href": "/",
+          "bg": "rgb(51, 51, 51)",
+          "color": "rgb(255, 255, 255)",
+          "border": "rgb(255, 255, 255)",
+          "borderWidth": "1px",
+          "radius": "3px",
+          "fontFamily": "Saira Extra Condensed",
+          "fontSize": "20px",
+          "letterSpacing": "2px",
+          "align": "center"
+         }
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "anchors": [
+    "legal",
+    "legal",
+    "menu-transparencia",
+    "menu-item-1482",
+    "menu-item-1483",
+    "menu-item-1484",
+    "menu-item-1485",
+    "menu-item-2115",
+    "menu-item-2114",
+    "menu-item-1486",
+    "menu-item-1487",
+    "menu-item-1488",
+    "1",
+    "organizativa",
+    "organizativa",
+    "2",
+    "organizativa",
+    "3",
+    "organizativa",
+    "4",
+    "organizativa",
+    "5",
+    "organizativa",
+    "6",
+    "organizativa",
+    "7",
+    "organizativa",
+    "8",
+    "organizativa",
+    "9",
+    "organizativa"
+   ]
+  }
+ ]
+}
