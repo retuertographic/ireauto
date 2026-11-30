@@ -3,6 +3,7 @@
 Copia completa de [ireauto.es](https://ireauto.es) (29 rutas, incluido el Portal de Transparencia) reconstruida con Next.js, con el nuevo **sistema de recepción online del vehículo** (`/recepcion-online/`) y mejoras de versión móvil, SEO y errores.
 
 - 📄 **Informe de mejoras:** [`docs/INFORME-MEJORAS.md`](docs/INFORME-MEJORAS.md)
+- 📊 **Informe comparativo (errores frente a mejoras):** [`docs/INFORME-COMPARATIVO.md`](docs/INFORME-COMPARATIVO.md)
 - 🖼️ Capturas antes/después: [`docs/design-references/ireauto/`](docs/design-references/ireauto/)
 - 🛠️ Scripts de extracción: [`scripts/ireauto/`](scripts/ireauto/)
 

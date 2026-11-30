@@ -14,7 +14,7 @@
 | Portal de Transparencia | Sí | **Sí, completo** (9 apartados, 45 documentos PDF/ODT descargados en local) |
 | Recepción online del vehículo | No existe (solo formularios "Pedir cita" básicos) | **Widget de Taller Flow: ficha técnica por foto, IA, daños y fotos; crea el expediente en el taller** |
 | Llamadas a la acción de recepción | — | En **todas las páginas** (barra superior, menú, botón flotante, barra móvil, bloque en inicio y franja en páginas de servicio) |
-| Cabecera en móvil | 186 px, no fija | 60 px, fija, con botón "Check-in" |
+| Cabecera en móvil | 187 px, no fija | 103 px fija (barra de 60 px con botón "Check-in" + aviso de recepción online) |
 | Ancho útil del contenido en móvil | 80 % (312 px en un móvil de 390 px) | 100 % menos 20 px de margen (350 px): **un 12 % más de ancho para el texto** |
 | Enlaces rotos detectados | 8 | **0** (corregidos) |
 | Peso HTML de la portada (comprimido gzip) | 63 KB | **30 KB (−53 %)**, pregenerado como HTML estático |
@@ -119,7 +119,7 @@ En `docs/design-references/ireauto/` hay capturas antes/después en móvil (port
 | El sitemap incluye URL que redirigen a la portada (`/descarbonizar-motor-tenerife/`, `/promociones-citroen-tenerife/`) | Las dos páginas vuelven a tener contenido propio |
 | 7 páginas sin meta descripción | Se mantienen las de Yoast y se añade una descripción general de respaldo (recomendamos redactar una por página) |
 | Sin datos estructurados del negocio | JSON-LD `AutoRepair` (dirección, coordenadas, horario, teléfono) con acción `ReserveAction` hacia la recepción online |
-| 8 familias de Google Fonts con decenas de variantes, jQuery y los scripts de Divi | Fuentes servidas desde el propio dominio, solo con los pesos que se usan; HTML generado de antemano y sin jQuery |
+| 13 archivos de fuentes (474 KB), jQuery y los scripts de Divi | 11 archivos de fuentes (233 KB) servidos desde el propio dominio, solo con los pesos que se usan; HTML generado de antemano y sin jQuery; JavaScript −28 % |
 | URL de WordPress | Se conservan exactamente (con "/" final), así no se pierde posicionamiento |
 | Imágenes sin texto alternativo: 14 de 19 en la portada y 14 de 14 en Seguros | En las tarjetas se usa el título como texto alternativo; el resto queda como recomendación |
 
