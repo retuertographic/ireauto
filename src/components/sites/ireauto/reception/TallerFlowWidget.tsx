@@ -12,10 +12,9 @@ export const TALLER_FLOW = {
 const MIN_HEIGHT = 720;
 
 /**
- * Embeds the Taller Flow widget iframe directly instead of using widget-loader.js:
- * the official loader sets height = reported + 24px, and the embed page (full-viewport
- * layout) reports the iframe's own height back, so the iframe grows without end.
- * Using the reported height as-is converges to the real content height.
+ * Embeds the Taller Flow widget iframe directly (equivalent to widget-loader.js, which
+ * since 30/11/2026 also resizes correctly) so the page controls the iframe permissions
+ * (camera for photos) and only listens to messages from its own iframe.
  */
 export function TallerFlowWidget() {
   const ref = useRef<HTMLIFrameElement>(null);
