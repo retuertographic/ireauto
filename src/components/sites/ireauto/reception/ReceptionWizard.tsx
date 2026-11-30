@@ -6,7 +6,7 @@ import {
   BUDGET, CONTACT_PREF, DROP_OFF, EMPTY, FUELS, SERVICES, SLOTS, VEHICLE_TYPES, WARNING_LIGHTS,
   labelOf, normalizePlate, summaryLines, validateStep, type Errors, type ReceptionData,
 } from "@/lib/ireauto/reception";
-import { SITE } from "@/lib/ireauto/site";
+import { IS_STATIC, SITE, bp } from "@/lib/ireauto/site";
 import { SignaturePad } from "./SignaturePad";
 
 const STEP_TITLES = ["Vehículo", "Servicio", "Cita y entrega", "Tus datos", "Confirmar"];
@@ -157,6 +157,16 @@ export function ReceptionWizard({ initialService }: { initialService?: string })
     if (Object.values(e).some(Boolean)) return;
     setSending(true);
     setFail("");
+    if (IS_STATIC) {
+      // Demo build without server: the summary is sent by the customer via WhatsApp / email from the confirmation screen.
+      const now = new Date();
+      const ref = `IRE-${String(now.getFullYear()).slice(2)}${String(now.getMonth() + 1).padStart(2, "0")}${String(now.getDate()).padStart(2, "0")}-${Math.random().toString(36).slice(2, 6).toUpperCase()}`;
+      setDone({ ref });
+      setSending(false);
+      try { localStorage.removeItem(DRAFT_KEY); } catch { /* ignore */ }
+      scrollTop();
+      return;
+    }
     try {
       const res = await fetch("/api/recepcion", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...d, plate: normalizePlate(d.plate) }) });
       const json = (await res.json().catch(() => ({}))) as { ref?: string; error?: string };
@@ -179,6 +189,12 @@ export function ReceptionWizard({ initialService }: { initialService?: string })
         <div className="rx-done-icon" aria-hidden>✓</div>
         <h2>¡Recepción registrada!</h2>
         <p className="rx-ref">Referencia <strong>{done.ref}</strong></p>
+        {IS_STATIC && (
+          <p className="rx-fail">
+            Versión de demostración: pulsa <strong>«Enviar resumen por WhatsApp»</strong> o{" "}
+            <a href={`mailto:${SITE.emailRecepcion}?subject=${encodeURIComponent(`Recepción online ${done.ref}`)}&body=${encodeURIComponent(summaryLines(d, done.ref).join("\n"))}`}>envíalo por email</a> para que llegue al taller.
+          </p>
+        )}
         <p>
           Hemos recibido los datos de tu <strong>{d.brand} {d.model}</strong> ({normalizePlate(d.plate)}). Recepción te confirmará la cita por{" "}
           <strong>{d.contactPref === "WhatsApp" ? "WhatsApp" : d.contactPref.toLowerCase()}</strong> para el <strong>{new Date(d.date + "T12:00:00").toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long" })}</strong>, franja: {d.slot.toLowerCase()}.
@@ -343,7 +359,7 @@ export function ReceptionWizard({ initialService }: { initialService?: string })
               </label>
               <label className={errors.privacy ? "rx-invalid" : undefined}>
                 <input type="checkbox" checked={d.privacy} onChange={(e) => set("privacy", e.target.checked)} />
-                <span>He leído y acepto la <a href="/politica-de-privacidad/" target="_blank">política de privacidad</a>. Mis datos se usarán solo para gestionar esta recepción. *</span>
+                <span>He leído y acepto la <a href={bp("/politica-de-privacidad/")} target="_blank">política de privacidad</a>. Mis datos se usarán solo para gestionar esta recepción. *</span>
               </label>
               {errors.privacy && <span className="rx-error" role="alert">{errors.privacy}</span>}
               <label>

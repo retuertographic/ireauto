@@ -1,5 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
-import { RECEPTION_PATH, UP } from "@/lib/ireauto/site";
+import { RECEPTION_URL, UP } from "@/lib/ireauto/site";
 
 export const STEPS = [
   { n: "01", title: "Registra tu vehículo", text: "Matrícula, kilómetros y lo que le pasa. Puedes adjuntar fotos del testigo o del daño. Menos de 3 minutos." },
@@ -22,8 +22,8 @@ export function ReceptionHomeBlock() {
               entregas las llaves y listo.
             </p>
             <div className="ire-rx-actions">
-              <a href={RECEPTION_PATH} className="dv-btn dv-btn-solid">Iniciar recepción online</a>
-              <a href={`${RECEPTION_PATH}#como-funciona`} className="dv-btn ire-btn-ghost">Cómo funciona</a>
+              <a href={RECEPTION_URL} className="dv-btn dv-btn-solid">Iniciar recepción online</a>
+              <a href={`${RECEPTION_URL}#como-funciona`} className="dv-btn ire-btn-ghost">Cómo funciona</a>
             </div>
           </div>
           <img src={UP("Nuevo-Laboratorio-Diesel-en-Santa-Cruz-de-Tenerife-tag.png")} alt="" className="ire-rx-tag" width={220} height={220} loading="lazy" />
@@ -51,7 +51,7 @@ export function ReceptionBand() {
           <h2>¿Traes tu vehículo al taller?</h2>
           <p>Haz la recepción online en 3 minutos y entrégalo sin esperas. Te confirmamos la cita por WhatsApp.</p>
         </div>
-        <a href={RECEPTION_PATH} className="dv-btn">Recepción online</a>
+        <a href={RECEPTION_URL} className="dv-btn">Recepción online</a>
       </div>
     </section>
   );

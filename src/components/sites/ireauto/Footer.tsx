@@ -1,6 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
-import { RECEPTION_PATH, SITE, UP } from "@/lib/ireauto/site";
+import { RECEPTION_PATH, SITE, UP, bp } from "@/lib/ireauto/site";
 
 type L = { label: string; href: string; badge?: boolean };
 
@@ -10,7 +10,7 @@ const Col = ({ title, links, small }: { title: string; links: L[]; small?: boole
     <ul className={small ? "ire-fsmall" : undefined}>
       {links.map((l) => (
         <li key={l.label}>
-          <a href={l.href} {...(l.href.startsWith("http") || l.href.endsWith(".pdf") || l.href.endsWith(".png") ? { target: "_blank", rel: "noopener" } : {})}>{l.label}</a>
+          <a href={bp(l.href)} {...(l.href.startsWith("http") || l.href.endsWith(".pdf") || l.href.endsWith(".png") ? { target: "_blank", rel: "noopener" } : {})}>{l.label}</a>
           {l.badge && <span className="ire-new">NUEVO</span>}
         </li>
       ))}
@@ -71,7 +71,7 @@ export function Footer() {
           <div className="ire-fcol ire-ftransp">
             <h4>Transparencia</h4>
             <ul className="ire-fsmall ire-flinks">
-              {TRANSPARENCIA.map((l) => <li key={l.label}><a href={l.href} target={l.href.startsWith("/sites") ? "_blank" : undefined} rel="noopener">{l.label}</a></li>)}
+              {TRANSPARENCIA.map((l) => <li key={l.label}><a href={bp(l.href)} target={l.href.includes("/sites/") ? "_blank" : undefined} rel="noopener">{l.label}</a></li>)}
             </ul>
             <Link href="/portal-de-transparencia/" className="ire-transp-btn">Portal de Transparencia</Link>
           </div>

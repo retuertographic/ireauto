@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import type { PageContent } from "./types";
+import { BASE } from "./site";
 
 const DIR = path.join(process.cwd(), "src", "content", "ireauto");
 
@@ -15,7 +16,12 @@ export function listSlugs(): string[] {
 export function getPage(slug: string): PageContent | null {
   const file = path.join(DIR, `${slug}.json`);
   if (!/^[a-z0-9-]+$/.test(slug) || !fs.existsSync(file)) return null;
-  return JSON.parse(fs.readFileSync(file, "utf8")) as PageContent;
+  let raw = fs.readFileSync(file, "utf8");
+  if (BASE) {
+    // prefix root-relative URLs in JSON values ("/x") and inside HTML/CSS strings (\"/x, &quot;/x)
+    raw = raw.replace(/(":\s*")\/(?!\/)/g, `$1${BASE}/`).replace(/(\\")\/(?!\/)/g, `$1${BASE}/`).replace(/(&quot;)\/(?!\/)/g, `$1${BASE}/`);
+  }
+  return JSON.parse(raw) as PageContent;
 }
 
 /** Category archive titles (the live archive template renders no heading). */

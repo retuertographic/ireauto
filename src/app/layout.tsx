@@ -7,7 +7,7 @@ import { Header } from "@/components/sites/ireauto/Header";
 import { Footer } from "@/components/sites/ireauto/Footer";
 import { FloatingActions } from "@/components/sites/ireauto/FloatingActions";
 import { CookieBar } from "@/components/sites/ireauto/CookieBar";
-import { SITE } from "@/lib/ireauto/site";
+import { SITE, UP } from "@/lib/ireauto/site";
 
 const ubuntu = Ubuntu({ variable: "--font-ubuntu", subsets: ["latin", "latin-ext"], weight: ["300", "400", "500", "700"], display: "swap" });
 const lato = Lato({ variable: "--font-lato", subsets: ["latin", "latin-ext"], weight: ["300", "400", "700", "900"], style: ["normal", "italic"], display: "swap" });
@@ -24,10 +24,10 @@ export const metadata: Metadata = {
     "Taller multimarca en Santa Cruz de Tenerife con laboratorio diésel, coches de ocasión y recepción online del vehículo: registra tu coche antes de llegar y entrégalo sin esperas.",
   icons: {
     icon: [
-      { url: "/sites/ireauto/uploads/cropped-Logo-Ireauto-Citroen-Tenerife-500P24-32x32.png", sizes: "32x32" },
-      { url: "/sites/ireauto/uploads/cropped-Logo-Ireauto-Citroen-Tenerife-500P24-192x192.png", sizes: "192x192" },
+      { url: UP("cropped-Logo-Ireauto-Citroen-Tenerife-500P24-32x32.png"), sizes: "32x32" },
+      { url: UP("cropped-Logo-Ireauto-Citroen-Tenerife-500P24-192x192.png"), sizes: "192x192" },
     ],
-    apple: "/sites/ireauto/uploads/cropped-Logo-Ireauto-Citroen-Tenerife-500P24-180x180.png",
+    apple: UP("cropped-Logo-Ireauto-Citroen-Tenerife-500P24-180x180.png"),
   },
   openGraph: { locale: "es_ES", siteName: "Ireauto 2000", type: "website" },
 };

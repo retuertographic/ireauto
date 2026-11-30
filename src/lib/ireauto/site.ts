@@ -20,7 +20,17 @@ export const SITE = {
   youtube: "https://youtu.be/J48W7TLMzHU",
 };
 
+/** Base path when the site is served from a sub-folder (GitHub Pages: "/ireauto"). Empty in production on ireauto.es. */
+export const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+/** Prefix a root-relative URL with the base path (for plain <a>/<img>; next/link already does it). */
+export const bp = (href: string) => (BASE && href.startsWith("/") && !href.startsWith("//") && !href.startsWith(BASE + "/") ? BASE + href : href);
+
+/** True on the static GitHub Pages build, where there is no server for /api routes. */
+export const IS_STATIC = process.env.NEXT_PUBLIC_STATIC_EXPORT === "1";
+
 export const RECEPTION_PATH = "/recepcion-online/";
+export const RECEPTION_URL = bp(RECEPTION_PATH);
 
 export const NAV = [
   { label: "INICIO", href: "/" },
@@ -31,4 +41,4 @@ export const NAV = [
   { label: "BLOG", href: "/blog/" },
 ];
 
-export const UP = (f: string) => `/sites/ireauto/uploads/${f}`;
+export const UP = (f: string) => `${BASE}/sites/ireauto/uploads/${f}`;

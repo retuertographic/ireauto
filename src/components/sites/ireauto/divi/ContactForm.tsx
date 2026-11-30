@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useState, type CSSProperties, type FormEvent } from "react";
 import type { FormField } from "@/lib/ireauto/types";
-import { RECEPTION_PATH } from "@/lib/ireauto/site";
+import { IS_STATIC, RECEPTION_URL, SITE } from "@/lib/ireauto/site";
 
 type Status = "idle" | "sending" | "ok" | "error";
 
@@ -13,6 +13,13 @@ export function ContactForm({ title, fields, submit, className, style }: { title
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const data = Object.fromEntries(new FormData(e.currentTarget).entries());
+    if (IS_STATIC) {
+      // Demo build without server: hand the message to the user's email app.
+      const body = Object.entries(data).filter(([k]) => k !== "privacidad").map(([k, v]) => `${k}: ${String(v)}`).join("\n");
+      location.href = `mailto:${SITE.emailRecepcion}?subject=${encodeURIComponent(title || "Contacto web")}&body=${encodeURIComponent(body)}`;
+      setStatus("ok");
+      return;
+    }
     setStatus("sending");
     try {
       const res = await fetch("/api/contacto", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ ...data, page: location.pathname, form: title }) });
@@ -27,7 +34,7 @@ export function ContactForm({ title, fields, submit, className, style }: { title
     <div className={`${className ?? ""} dv-form`} style={style}>
       {title && <h2 className="dv-form-title">{title}</h2>}
       <p className="dv-form-tip">
-        ¿Vienes al taller? <a href={RECEPTION_PATH}>Haz la recepción online de tu vehículo</a> y ahórrate la espera en el mostrador.
+        ¿Vienes al taller? <a href={RECEPTION_URL}>Haz la recepción online de tu vehículo</a> y ahórrate la espera en el mostrador.
       </p>
       <form onSubmit={onSubmit} className="dv-form-grid">
         {fields.filter((f) => f.type !== "hidden").map((f, i) => {

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { usePathname } from "next/navigation";
-import { RECEPTION_PATH, SITE } from "@/lib/ireauto/site";
+import { RECEPTION_PATH, RECEPTION_URL, SITE } from "@/lib/ireauto/site";
 
 const WaIcon = ({ size = 26 }: { size?: number }) => (
   <svg viewBox="0 0 32 32" width={size} height={size} aria-hidden>
@@ -20,7 +20,7 @@ export function FloatingActions() {
       {/* Desktop: floating reception pill + WhatsApp */}
       <div className="ire-float">
         {!onReception && (
-          <a href={RECEPTION_PATH} className="ire-float-reception">
+          <a href={RECEPTION_URL} className="ire-float-reception">
             <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden><path fill="currentColor" d="M5 11l1.5-4.5h11L19 11m-1.5 5a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m-11 0a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3M18.9 6c-.2-.6-.8-1-1.4-1h-11c-.7 0-1.2.4-1.4 1L3 12v8a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1h12v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-8l-2.1-6Z" /></svg>
             Recepción online
           </a>
@@ -44,7 +44,7 @@ export function FloatingActions() {
 
       {/* Mobile: persistent bottom action bar — reception always one tap away */}
       <nav className="ire-mbar" aria-label="Acciones rápidas">
-        <a href={RECEPTION_PATH} className="ire-mbar-main" aria-current={onReception ? "page" : undefined}>
+        <a href={RECEPTION_URL} className="ire-mbar-main" aria-current={onReception ? "page" : undefined}>
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden><path fill="currentColor" d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4L9 16.2Z" /></svg>
           Check-in online
         </a>
