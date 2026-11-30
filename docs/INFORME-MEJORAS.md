@@ -12,7 +12,7 @@
 | --- | --- | --- |
 | Páginas copiadas | 27 URL públicas + 2 páginas que ya no se muestran | **29 rutas + página nueva `/recepcion-online/`** |
 | Portal de Transparencia | Sí | **Sí, completo** (9 apartados, 45 documentos PDF/ODT descargados en local) |
-| Recepción online del vehículo | No existe (solo formularios "Pedir cita" básicos) | **Asistente de 5 pasos con fotos, firma y referencia** |
+| Recepción online del vehículo | No existe (solo formularios "Pedir cita" básicos) | **Widget de Taller Flow: ficha técnica por foto, IA, daños y fotos; crea el expediente en el taller** |
 | Llamadas a la acción de recepción | — | En **todas las páginas** (barra superior, menú, botón flotante, barra móvil, bloque en inicio y franja en páginas de servicio) |
 | Cabecera en móvil | 186 px, no fija | 60 px, fija, con botón "Check-in" |
 | Ancho útil del contenido en móvil | 80 % (312 px en un móvil de 390 px) | 100 % menos 20 px de margen (350 px): **un 12 % más de ancho para el texto** |
@@ -25,7 +25,7 @@ El diseño original se mantiene: colores (rojo #C10F1B, pizarra #333B44, azul no
 
 ## 2. Sistema de recepción online del vehículo
 
-> **Nota sobre las referencias:** el cliente pidió basarse en el sistema de *Green Card Service Tenerife* y de *Concepto Mecánica*. No conseguimos localizar ninguna de las dos webs: las búsquedas no dieron resultados y los dominios probables no responden. Por eso el sistema reúne las prácticas habituales de recepción y cita online en talleres (formularios de cita de talleres canarios, pre-check-in de concesionarios). **Si el cliente nos da las URL exactas, adaptaremos campos y textos para igualarlos.**
+> **Sistema utilizado:** la recepción online funciona con **Taller Flow** (app.tallerdechapaypintura.com), la misma plataforma que utiliza *Green Car Service Tenerife*. Se ha dado de alta la empresa IREAUTO 2000 (código `ireauto`) con un widget de recepción configurado igual que el de Green Car Service.
 
 ### 2.1 Dónde se destaca (protagonismo "en todo momento")
 1. **Barra roja superior** en todas las páginas: "NUEVO · Recepción online del vehículo… → Hacer check-in".
@@ -40,25 +40,32 @@ El diseño original se mantiene: colores (rojo #C10F1B, pizarra #333B44, azul no
 ### 2.2 La página `/recepcion-online/`
 - Cabecera con foto del taller: "Recepción online de tu vehículo" (3 minutos · turismos, furgonetas e industriales · confirmación por WhatsApp).
 - **Cómo funciona** en 4 pasos: Registra tu vehículo → Te confirmamos la cita → Deja el coche y las llaves → Presupuesto y aviso.
-- **Asistente en 5 pasos**, con barra de progreso:
-  1. **Vehículo:** matrícula (estilo placa europea, admite formatos actuales y provinciales como TF), tipo (turismo, furgoneta, industrial, autobús), marca, modelo, km, año, combustible y bastidor (opcional, para pedir recambios).
-  2. **Servicio:** 17 servicios reales del taller (incluidos Laboratorio diésel, tacógrafo, limpieza con ozono y descarbonización), descripción de síntomas, testigos encendidos en el cuadro y **hasta 5 fotos** (se comprimen en el móvil antes de enviarlas).
-  3. **Cita y entrega:** día preferido (solo de lunes a viernes, a partir de mañana) y franja según el horario del taller; modo de entrega (dejar el vehículo, esperar en el taller o **vehículo de sustitución con AIVALU**); presupuesto ("avisadme antes" o autorizar hasta 300 € / 600 €).
-  4. **Datos del cliente:** nombre, teléfono/WhatsApp, email, NIF/CIF para la factura, empresa o flota, medio de contacto preferido y código promocional (p. ej. BATERIA25).
-  5. **Confirmar:** resumen editable, observaciones, **firma de conformidad** (con el dedo o el ratón), autorización de la orden de trabajo, privacidad (RGPD) y consentimiento comercial opcional.
-- **Al terminar:** referencia única (p. ej. `IRE-261130-JJ79`), instrucciones para el día de la entrega y botones **Enviar resumen por WhatsApp**, **Añadir al calendario** (.ics) e **Imprimir**.
-- **Borrador automático:** si el cliente sale a medias, lo recupera al volver (sin fotos ni firma, por privacidad).
-- Validación en cada paso con mensajes claros, accesible con teclado y lector de pantalla.
+- **Formulario de Taller Flow** integrado en la página, con la marca de IREAUTO (logotipo y rojo corporativo):
+  - **Cliente:** nombre, apellidos, teléfono, email, DNI y dirección.
+  - **Vehículo:** matrícula, marca, modelo, bastidor, kilómetros y combustible. Los datos se pueden rellenar **fotografiando la ficha técnica**.
+  - **Motivo y observaciones**, con **asistente de IA** que ayuda a describir la avería.
+  - **Esquema de daños** del vehículo y **hasta 10 fotos o archivos**.
+  - Obligatorios: nombre, teléfono, matrícula y motivo.
+- Lateral con ventajas y contacto directo (teléfono, WhatsApp del Lab Diésel, email y horario).
 - Preguntas frecuentes con datos estructurados (FAQPage) para Google.
 
 ### 2.3 A dónde llegan las solicitudes
-La ruta `/api/recepcion` valida los datos en el servidor, genera la referencia y:
-- guarda cada solicitud en un registro (`recepcion.jsonl`);
-- si se configura la variable `RECEPCION_WEBHOOK_URL`, la reenvía a Make, Zapier o n8n. Desde ahí puede llegar por email a recepcion@ireauto.com, a una hoja de cálculo, al CRM o al programa de gestión del taller.
+Cada solicitud entra directamente en **Taller Flow**, dentro de la empresa IREAUTO 2000:
+- crea (o reutiliza) la **ficha del cliente** y la del **vehículo** por matrícula;
+- abre un **expediente** en estado «orden abierta», con daños, fotos y la firma si se adjunta;
+- desde Taller Flow el equipo gestiona el expediente: estados, comentarios, documentos, firma remota con SMS y portal del cliente.
 
-Los formularios de contacto y "Pedir cita" que ya existían en la web funcionan igual, a través de `/api/contacto`.
+Datos del widget:
+- URL pública: `https://app.tallerdechapaypintura.com/embed/ireauto-recepcion`
+- Código para cualquier web:
+  ```html
+  <div data-taller-widget="ireauto-recepcion"></div>
+  <script src="https://app.tallerdechapaypintura.com/widget-loader.js" async></script>
+  ```
 
-**Pendiente de decidir con el cliente:** el destino final de los avisos (email o programa de gestión) y si el taller tiene buzón de llaves para entregas fuera de horario. Si lo tiene, se añadiría como cuarta opción de entrega.
+Los formularios de contacto y "Pedir cita" que ya existían en la web siguen funcionando a través de `/api/contacto`.
+
+**Pendiente:** crear las cuentas del personal de recepción de IREAUTO en Taller Flow (`https://app.tallerdechapaypintura.com/e/ireauto/registro`) y hacer una solicitud de prueba.
 
 ---
 
@@ -152,7 +159,7 @@ Los enlaces externos se mantienen: IREAUTO Ocasión (ocasion.ireauto.es), AIVALU
 ---
 
 ## 7. Recomendaciones pendientes (requieren decisión o contenido del cliente)
-1. Decidir a dónde llegan las recepciones online (email, Google Sheets o programa de gestión) y configurar `RECEPCION_WEBHOOK_URL`.
+1. Crear en Taller Flow los usuarios del personal de IREAUTO y, si se quiere, limitar el widget a ireauto.es (sección Widgets).
 2. Unificar el horario: la web actual da tres distintos (07:00–17:00; 07:30–16:30; viernes hasta 16:00). La nueva versión usa *L–J 07:30–16:30 · V 07:30–16:00*, el que más se repite.
 3. Redactar la página de "Términos y Condiciones" (o aviso legal) y recrear la de "Bola de remolque".
 4. Revisar las promociones caducadas: "Promo batería válida hasta el 31/12/2025", la página de Promociones Citroën y la entrada "El mejor SUV de 2019".
@@ -169,4 +176,4 @@ npm run dev        # desarrollo en http://localhost:3000
 npm run check      # lint + tipos + compilación de producción
 npm run build && npm start
 ```
-Variables opcionales: `RECEPCION_WEBHOOK_URL` (reenvío de solicitudes) y `RECEPCION_STORE_DIR` (carpeta del registro).
+Variables opcionales para los formularios de contacto: `RECEPCION_WEBHOOK_URL` (reenvío a Make/Zapier/n8n) y `RECEPCION_STORE_DIR` (carpeta del registro).

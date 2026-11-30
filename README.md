@@ -12,13 +12,13 @@ npm run dev     # http://localhost:3000
 npm run check   # lint + typecheck + build
 ```
 
-Variables opcionales: `RECEPCION_WEBHOOK_URL` (reenvía cada recepción/contacto a Make, Zapier o n8n → email, hoja de cálculo o CRM) y `RECEPCION_STORE_DIR` (carpeta del registro JSONL).
+La recepción online usa el widget de **Taller Flow** (`ireauto-recepcion`). Variables opcionales para los formularios de contacto: `RECEPCION_WEBHOOK_URL` (reenvía cada contacto a Make, Zapier o n8n → email, hoja de cálculo o CRM) y `RECEPCION_STORE_DIR` (carpeta del registro JSONL).
 
 | Carpeta | Contenido |
 | --- | --- |
 | `src/content/ireauto/*.json` | Contenido de cada página (editable) |
 | `src/components/sites/ireauto/` | Cabecera, pie, renderizador de secciones Divi y recepción online |
-| `src/app/` | Rutas (`/`, `/[slug]/`, `/recepcion-online/`, `/api/recepcion`, `/api/contacto`) |
+| `src/app/` | Rutas (`/`, `/[slug]/`, `/recepcion-online/`, `/api/contacto`) |
 | `public/sites/ireauto/uploads/` | Imágenes y documentos copiados de `wp-content/uploads` |
 
 ---

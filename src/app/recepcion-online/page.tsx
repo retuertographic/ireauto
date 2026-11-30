@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ReceptionWizard } from "@/components/sites/ireauto/reception/ReceptionWizard";
+import { TallerFlowWidget } from "@/components/sites/ireauto/reception/TallerFlowWidget";
 import { STEPS } from "@/components/sites/ireauto/reception/ReceptionPromo";
 import { SITE, UP } from "@/lib/ireauto/site";
 
@@ -13,14 +13,14 @@ export const metadata: Metadata = {
 const BENEFITS = [
   { t: "Sin colas en el mostrador", d: "La orden de trabajo está preparada antes de que llegues." },
   { t: "Diagnóstico más rápido", d: "Con tu descripción y fotos el técnico sabe por dónde empezar." },
-  { t: "Tú decides el presupuesto", d: "No reparamos nada sin tu aprobación (o el límite que fijes)." },
+  { t: "Tú decides el presupuesto", d: "No reparamos nada sin tu aprobación." },
   { t: "Te avisamos por WhatsApp", d: "Confirmación de cita, presupuesto y aviso de vehículo listo." },
 ];
 
 const FAQ = [
   { q: "¿La recepción online es una cita confirmada?", a: "Es una solicitud prioritaria: el equipo de recepción revisa la carga del taller y te confirma día y hora por el medio que elijas. Si el día elegido no está disponible, te proponemos el más cercano." },
   { q: "¿Qué vehículos puedo registrar?", a: "Turismos de cualquier marca, furgonetas y vehículos industriales (camiones y autobuses). Para el Laboratorio Diésel puedes indicar el servicio “Laboratorio diésel / inyectores”." },
-  { q: "¿Cuánto tarda?", a: "Unos 3 minutos. Si dejas el formulario a medias, guardamos el borrador en tu navegador para que puedas continuar." },
+  { q: "¿Cuánto tarda?", a: "Unos 3 minutos. Si tienes a mano la ficha técnica, puedes fotografiarla y el formulario rellena los datos del vehículo por ti." },
   { q: "¿Tengo que pagar algo por adelantado?", a: "No. Solo te pedimos los datos para preparar la orden de trabajo. Recibirás el presupuesto antes de cualquier reparación." },
   { q: "¿Y si prefiero llamar?", a: `Por supuesto: taller ${SITE.phoneTaller.label}, o por WhatsApp. El horario del taller es ${SITE.hours.toLowerCase()}.` },
 ];
@@ -53,7 +53,7 @@ export default function ReceptionPage() {
 
       <section className="rx-main" id="formulario" aria-label="Formulario de recepción online">
         <div className="rx-layout">
-          <ReceptionWizard />
+          <TallerFlowWidget />
           <aside className="rx-aside">
             <div className="rx-aside-card">
               <h3>Ventajas</h3>
