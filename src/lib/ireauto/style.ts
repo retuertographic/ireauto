@@ -25,7 +25,7 @@ const FONT_VARS: Record<string, string> = {
   Montserrat: "var(--font-montserrat), Helvetica, Arial, sans-serif",
   Rubik: "var(--font-rubik), Helvetica, Arial, sans-serif",
   "Open Sans": "var(--font-open-sans), Helvetica, Arial, sans-serif",
-  "Roboto Slab": "var(--font-roboto-slab), Georgia, serif",
+  "Roboto Slab": "Georgia, serif",
   Roboto: "var(--font-roboto), Helvetica, Arial, sans-serif",
   Oswald: "var(--font-oswald), Helvetica, Arial, sans-serif",
   Merriweather: "var(--font-merriweather), Georgia, \"Times New Roman\", serif",

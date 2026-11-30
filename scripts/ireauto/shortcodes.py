@@ -27,6 +27,8 @@ def up(u):
 def link(u):
     if not u:
         return u
+    if u == 'tel:+922826427':
+        return 'tel:+34922826427'
     u = up(u)
     m = re.match(r'https?://ireauto\.es(/.*)?$', u)
     return (m.group(1) or '/') if m else u

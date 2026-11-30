@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Lato, Merriweather, Montserrat, Open_Sans, Oswald, Roboto, Roboto_Slab, Rubik, Teko, Ubuntu } from "next/font/google";
+import { Lato, Merriweather, Montserrat, Open_Sans, Oswald, Roboto, Rubik, Teko, Ubuntu } from "next/font/google";
 import "./globals.css";
 import "./ireauto.css";
 import "./ireauto-chrome.css";
@@ -9,16 +9,17 @@ import { FloatingActions } from "@/components/sites/ireauto/FloatingActions";
 import { CookieBar } from "@/components/sites/ireauto/CookieBar";
 import { SITE, UP } from "@/lib/ireauto/site";
 
-const ubuntu = Ubuntu({ variable: "--font-ubuntu", subsets: ["latin", "latin-ext"], weight: ["300", "400", "500", "700"], display: "swap" });
-const lato = Lato({ variable: "--font-lato", subsets: ["latin", "latin-ext"], weight: ["300", "400", "700", "900"], style: ["normal", "italic"], display: "swap" });
-const teko = Teko({ variable: "--font-teko", subsets: ["latin", "latin-ext"], weight: ["400", "500", "600"], display: "swap" });
-const montserrat = Montserrat({ variable: "--font-montserrat", subsets: ["latin", "latin-ext"], weight: ["400", "500", "600", "700"], display: "swap" });
-const rubik = Rubik({ variable: "--font-rubik", subsets: ["latin", "latin-ext"], weight: ["400", "500", "700"], display: "swap" });
-const openSans = Open_Sans({ variable: "--font-open-sans", subsets: ["latin", "latin-ext"], weight: ["300", "400", "500", "600", "700"], display: "swap" });
-const oswald = Oswald({ variable: "--font-oswald", subsets: ["latin", "latin-ext"], weight: ["400", "500"], display: "swap" });
-const merriweather = Merriweather({ variable: "--font-merriweather", subsets: ["latin", "latin-ext"], weight: ["400", "700"], display: "swap" });
-const roboto = Roboto({ variable: "--font-roboto", subsets: ["latin", "latin-ext"], weight: ["300", "400", "500"], display: "swap" });
-const robotoSlab = Roboto_Slab({ variable: "--font-roboto-slab", subsets: ["latin", "latin-ext"], weight: ["400", "700"], display: "swap" });
+// Only the "latin" subset (Spanish needs no latin-ext) and only the weights the content uses.
+// Variable families load as a single file; secondary families are not preloaded.
+const ubuntu = Ubuntu({ variable: "--font-ubuntu", subsets: ["latin"], weight: ["300", "500", "700"], display: "swap" });
+const lato = Lato({ variable: "--font-lato", subsets: ["latin"], weight: ["400", "700"], style: ["normal", "italic"], display: "swap" });
+const teko = Teko({ variable: "--font-teko", subsets: ["latin"], display: "swap" });
+const openSans = Open_Sans({ variable: "--font-open-sans", subsets: ["latin"], display: "swap" });
+const montserrat = Montserrat({ variable: "--font-montserrat", subsets: ["latin"], display: "swap", preload: false });
+const rubik = Rubik({ variable: "--font-rubik", subsets: ["latin"], display: "swap", preload: false });
+const oswald = Oswald({ variable: "--font-oswald", subsets: ["latin"], display: "swap", preload: false });
+const merriweather = Merriweather({ variable: "--font-merriweather", subsets: ["latin"], weight: ["400", "700"], display: "swap", preload: false });
+const roboto = Roboto({ variable: "--font-roboto", subsets: ["latin"], weight: ["300"], display: "swap", preload: false });
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -56,7 +57,7 @@ const jsonLd = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="es" className={[ubuntu, lato, teko, montserrat, rubik, openSans, robotoSlab, oswald, merriweather, roboto].map((f) => f.variable).join(" ")}>
+    <html lang="es" className={[ubuntu, lato, teko, montserrat, rubik, openSans, oswald, merriweather, roboto].map((f) => f.variable).join(" ")}>
       <body>
         <a href="#contenido" className="ire-skip">Saltar al contenido</a>
         <Header />

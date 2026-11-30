@@ -137,7 +137,7 @@
        "image": null,
        "button": {
         "text": "CONSEGUIR PROMO",
-        "href": "/promo-cambio-de-aceite-y-filtro-tenerife/",
+        "href": "/#promociones-taller",
         "bg": "rgb(193, 15, 27)",
         "color": "rgb(255, 255, 255)",
         "border": "rgb(193, 15, 27)",
@@ -148,7 +148,7 @@
         "letterSpacing": "5px",
         "align": "center"
        },
-       "href": "/promo-cambio-de-aceite-y-filtro-tenerife/"
+       "href": "/#promociones-taller"
       }
      ]
     }

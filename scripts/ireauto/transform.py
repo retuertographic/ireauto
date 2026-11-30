@@ -26,6 +26,12 @@ LINK_FIXES = {
     'tel:34235064': 'tel:+34922235064',
     'tel:+3492210599': 'tel:+34922100599',
     'https://ireauto.es/#tallerire': '/#tallerire',
+    # pages that 301-redirect to the home page on the live site
+    'https://ireauto.es/aire-acondicionado-coche-tenerife/': '/taller-multimarca-tenerife/#aire-acondicionado',
+    'https://ireauto.es/descarbonizacion-motor-promo-taller-ireauto-tenerife/': '/reparacion-inyectores-diesel-tenerife/#descarbonizacion-motor',
+    'https://ireauto.es/promo-cambio-de-aceite-y-filtro-tenerife/': '/#promociones-taller',
+    'https://ireauto.es/author/ireauto/': '/blog/',
+    'tel:+922826427': 'tel:+34922826427',
 }
 missing_assets = set()
 

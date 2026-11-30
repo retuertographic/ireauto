@@ -283,7 +283,7 @@ hr.dv-divider { border: 0; border-top: 1px solid rgba(0,0,0,.12); margin: 10px 0
 .dv-check { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; }
 .dv-check input { margin-top: 4px; accent-color: var(--ire-red); }
 .dv-check a { color: inherit; text-decoration: underline; }
-.dv-legal-note { font-size: 11px; line-height: 1.5; opacity: .8; }
+.dv-legal-note { font-size: 12px; line-height: 1.5; opacity: .8; }
 .dv-form-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px; justify-content: flex-end; }
 .dv-form-status { font-size: 14px; font-weight: 600; }
 @media (max-width: 767px) { .dv-form-grid { grid-template-columns: 1fr; } .dv-form-actions { justify-content: stretch; } .dv-form-actions .dv-btn { width: 100%; } }
