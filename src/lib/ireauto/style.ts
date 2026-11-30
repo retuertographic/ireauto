@@ -26,7 +26,9 @@ const FONT_VARS: Record<string, string> = {
   Rubik: "var(--font-rubik), Helvetica, Arial, sans-serif",
   "Open Sans": "var(--font-open-sans), Helvetica, Arial, sans-serif",
   "Roboto Slab": "var(--font-roboto-slab), Georgia, serif",
-  Roboto: "var(--font-open-sans), Helvetica, Arial, sans-serif",
+  Roboto: "var(--font-roboto), Helvetica, Arial, sans-serif",
+  Oswald: "var(--font-oswald), Helvetica, Arial, sans-serif",
+  Merriweather: "var(--font-merriweather), Georgia, \"Times New Roman\", serif",
   Nunito: "var(--font-open-sans), Helvetica, Arial, sans-serif",
 };
 
@@ -44,7 +46,7 @@ function headingSizeM(t: Typo) {
   return m !== null && m > 40 ? "40px" : (t.fontSizeM ?? t.fontSize);
 }
 
-export function typoVars(prefix: "h" | "p", t?: Typo | null): Record<string, string> {
+export function typoVars(prefix: string, t?: Typo | null): Record<string, string> {
   if (!t) return {};
   const v: Record<string, string | undefined> = {
     [`--${prefix}-ff`]: font(t.fontFamily),

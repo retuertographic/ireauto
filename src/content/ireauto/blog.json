@@ -167,18 +167,31 @@
           {
            "title": "Consejos Adblue Taller Diesel Tenerife",
            "href": "/consejos-adblue-taller-diesel-tenerife/",
-           "image": null,
-           "excerpt": "¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la...",
-           "meta": ""
+           "excerpt": "¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la..."
           },
           {
            "title": "¿Cómo pasar un vehículo de Mixto a Turismo?",
            "href": "/pasar-vehiculo-mixto-a-turismo-tenerife/",
-           "image": null,
-           "excerpt": "Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero...",
-           "meta": ""
+           "excerpt": "Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero..."
           }
-         ]
+         ],
+         "postsStyle": {
+          "layout": "list",
+          "gap": "60px",
+          "title": {
+           "fontFamily": "Ubuntu",
+           "fontSize": "18px",
+           "fontWeight": "700",
+           "color": "rgb(51, 51, 51)",
+           "fontSizeM": "16px"
+          },
+          "excerpt": {
+           "fontFamily": "Roboto",
+           "fontSize": "14px",
+           "fontWeight": "300",
+           "color": "rgb(28, 27, 26)"
+          }
+         }
         }
        ]
       },
@@ -218,13 +231,43 @@
            "image": {
             "src": "/sites/ireauto/uploads/Descarbonizar-motor-Tenerife-980x551.jpg",
             "alt": "Descarbonizar el motor de tu coche en Tenerife",
-            "w": 1080,
-            "h": 607
+            "w": 980,
+            "h": 551
            },
-           "excerpt": "¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar... leer más",
-           "meta": "Consejos Taller"
+           "metaHtml": "<a href=\"/consejos-taller/\" rel=\"tag\">Consejos Taller</a>",
+           "excerpt": "¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar...",
+           "more": "leer más"
           }
-         ]
+         ],
+         "postsStyle": {
+          "layout": "featured",
+          "title": {
+           "fontFamily": "Open Sans",
+           "fontSize": "40px",
+           "fontWeight": "500",
+           "color": "rgb(51, 51, 51)",
+           "textTransform": "uppercase",
+           "fontSizeM": "20px"
+          },
+          "meta": {
+           "fontFamily": "Merriweather",
+           "fontSize": "16px",
+           "fontWeight": "500",
+           "color": "rgb(233, 69, 88)"
+          },
+          "excerpt": {
+           "fontFamily": "Roboto",
+           "fontSize": "16px",
+           "fontWeight": "300",
+           "color": "rgb(28, 27, 26)"
+          },
+          "more": {
+           "fontFamily": "Roboto",
+           "fontSize": "16px",
+           "fontWeight": "300",
+           "color": "rgb(193, 15, 27)"
+          }
+         }
         }
        ]
       }
@@ -263,32 +306,71 @@
        "frac": 1,
        "modules": [
         {
-         "type": "et_pb_blog_grid_wrapper",
-         "align": "start",
-         "color": "rgb(102, 102, 102)",
-         "h": {
-          "fontFamily": "Open Sans",
-          "fontSize": "20px",
-          "fontWeight": "500",
-          "color": "rgb(51, 51, 51)",
-          "textTransform": "none",
-          "letterSpacing": "normal",
-          "lineHeight": "24px",
-          "textAlign": "left",
-          "fontSizeM": "16px",
-          "lineHeightM": "19.2px"
-         },
-         "p": {
-          "fontFamily": "Merriweather",
-          "fontSize": "14px",
-          "fontWeight": "500",
-          "color": "rgb(233, 69, 88)",
-          "textTransform": "none",
-          "letterSpacing": "normal",
-          "lineHeight": "25.2px",
-          "textAlign": "left"
-         },
-         "html": "<div>\n\t\t\t\t\t<div>\n\t\t\t\t\t\t<div><div><article>\n\t\t\t\t<div><a href=\"/consejos-adblue-taller-diesel-tenerife/\"><img src=\"/sites/ireauto/uploads/consejos-taller-deposito-adblue-vehiculos-diesel-tenerife-400x250.jpg\" alt=\"Consejos Adblue Taller Diesel Tenerife\" width=\"400\" height=\"250\"></a></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"/consejos-adblue-taller-diesel-tenerife/\">Consejos Adblue Taller Diesel Tenerife</a>\n\t\t\t\t\t\t\t\t\t\t\t</h2>\n\t\t\t\t\t<p><a href=\"/consejos-taller/\">Consejos Taller</a></p><div><div><p>¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la eficiencia y reducir las emisiones contaminantes de los...</p>\n</div></div>\n\t\t\t</article></div><div><article>\n\t\t\t\t<div><a href=\"/pasar-vehiculo-mixto-a-turismo-tenerife/\"><img src=\"/sites/ireauto/uploads/Cambio-Citroen-Berlingo-de-vehiculo-mixto-a-turismo-en-Tenerife-400x250.jpg\" alt=\"¿Cómo pasar un vehículo de Mixto a Turismo?\" width=\"400\" height=\"250\"></a></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"/pasar-vehiculo-mixto-a-turismo-tenerife/\">¿Cómo pasar un vehículo de Mixto a Turismo?</a>\n\t\t\t\t\t\t\t\t\t\t\t</h2>\n\t\t\t\t\t<p><a href=\"/citroen-tenerife/\">Citroën Tenerife</a>, <a href=\"/consejos-taller/\">Consejos Taller</a></p><div><div><p>Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero después te puedes encontrar con imprevistos, excesivas...</p>\n</div></div>\n\t\t\t</article></div><div><article>\n\t\t\t\t<div><a href=\"/descarbonizar-motor-tenerife/\"><img src=\"/sites/ireauto/uploads/Descarbonizar-motor-Tenerife-400x250.jpg\" alt=\"Descarbonizar el motor de tu coche en Tenerife\" width=\"400\" height=\"250\"></a></div>\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t<h2>\n\t\t\t\t\t\t\t\t\t\t\t\t\t<a href=\"/descarbonizar-motor-tenerife/\">Descarbonizar el motor de tu coche en Tenerife</a>\n\t\t\t\t\t\t\t\t\t\t\t</h2>\n\t\t\t\t\t<p><a href=\"/consejos-taller/\">Consejos Taller</a></p><div><div><p>¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar...</p>\n</div></div>\n\t\t\t</article></div></div>\n\t\t\t\t\t</div>\n\t\t\t\t\t</div>"
+         "type": "posts",
+         "posts": [
+          {
+           "title": "Consejos Adblue Taller Diesel Tenerife",
+           "href": "/consejos-adblue-taller-diesel-tenerife/",
+           "image": {
+            "src": "/sites/ireauto/uploads/consejos-taller-deposito-adblue-vehiculos-diesel-tenerife-400x250.jpg",
+            "alt": "Consejos Adblue Taller Diesel Tenerife",
+            "w": 400,
+            "h": 250
+           },
+           "metaHtml": "<a href=\"/consejos-taller/\" rel=\"tag\">Consejos Taller</a>",
+           "excerpt": "¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la eficiencia y reducir las emisiones contaminantes de los..."
+          },
+          {
+           "title": "¿Cómo pasar un vehículo de Mixto a Turismo?",
+           "href": "/pasar-vehiculo-mixto-a-turismo-tenerife/",
+           "image": {
+            "src": "/sites/ireauto/uploads/Cambio-Citroen-Berlingo-de-vehiculo-mixto-a-turismo-en-Tenerife-400x250.jpg",
+            "alt": "¿Cómo pasar un vehículo de Mixto a Turismo?",
+            "w": 400,
+            "h": 250
+           },
+           "metaHtml": "<a href=\"/citroen-tenerife/\" rel=\"tag\">Citroën Tenerife</a>, <a href=\"/consejos-taller/\" rel=\"tag\">Consejos Taller</a>",
+           "excerpt": "Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero después te puedes encontrar con imprevistos, excesivas..."
+          },
+          {
+           "title": "Descarbonizar el motor de tu coche en Tenerife",
+           "href": "/descarbonizar-motor-tenerife/",
+           "image": {
+            "src": "/sites/ireauto/uploads/Descarbonizar-motor-Tenerife-400x250.jpg",
+            "alt": "Descarbonizar el motor de tu coche en Tenerife",
+            "w": 400,
+            "h": 250
+           },
+           "metaHtml": "<a href=\"/consejos-taller/\" rel=\"tag\">Consejos Taller</a>",
+           "excerpt": "¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar..."
+          }
+         ],
+         "postsStyle": {
+          "layout": "grid",
+          "columns": 3,
+          "gap": "30px",
+          "articlePadding": "19px",
+          "title": {
+           "fontFamily": "Oswald",
+           "fontSize": "20px",
+           "fontWeight": "500",
+           "color": "rgb(255, 255, 255)",
+           "textTransform": "uppercase",
+           "fontSizeM": "18px"
+          },
+          "meta": {
+           "fontFamily": "Merriweather",
+           "fontSize": "14px",
+           "fontWeight": "500",
+           "color": "rgb(233, 69, 88)"
+          },
+          "excerpt": {
+           "fontFamily": "Open Sans",
+           "fontSize": "14px",
+           "fontWeight": "600",
+           "color": "rgba(255, 255, 255, 0.6)"
+          }
+         }
         }
        ]
       }
@@ -329,11 +411,7 @@
           "fontFamily": "Merriweather",
           "fontSize": "13px",
           "fontWeight": "400",
-          "color": "rgb(233, 69, 88)",
-          "textTransform": "none",
-          "letterSpacing": "normal",
-          "lineHeight": "24px",
-          "textAlign": "center"
+          "color": "rgb(233, 69, 88)"
          },
          "height": 589,
          "heightM": 558,
@@ -354,7 +432,8 @@
             "lineHeight": "55.2px",
             "textTransform": "uppercase",
             "letterSpacing": "normal",
-            "textAlign": "center"
+            "textAlign": "center",
+            "fontSizeM": "26px"
            },
            "html": "<p>por <span><a href=\"/author/ireauto/\" title=\"Mensajes de Ireauto\">Ireauto</a></span> | <span>14 agosto 2023</span> | <a href=\"/consejos-taller/\">Consejos Taller</a> | 0 Comentario</p><div>¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la eficiencia y reducir las emisiones contaminantes de los...</div>",
            "image": null,
@@ -389,7 +468,8 @@
             "lineHeight": "55.2px",
             "textTransform": "uppercase",
             "letterSpacing": "normal",
-            "textAlign": "center"
+            "textAlign": "center",
+            "fontSizeM": "26px"
            },
            "html": "<p>por <span><a href=\"/author/ireauto/\" title=\"Mensajes de Ireauto\">Ireauto</a></span> | <span>9 julio 2020</span> | <a href=\"/citroen-tenerife/\">Citroën Tenerife</a>, <a href=\"/consejos-taller/\">Consejos Taller</a> | 0 Comentario</p><div>Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero después te puedes encontrar con imprevistos, excesivas...</div>",
            "image": null,
@@ -424,7 +504,8 @@
             "lineHeight": "55.2px",
             "textTransform": "uppercase",
             "letterSpacing": "normal",
-            "textAlign": "center"
+            "textAlign": "center",
+            "fontSizeM": "26px"
            },
            "html": "<p>por <span><a href=\"/author/ireauto/\" title=\"Mensajes de Ireauto\">Ireauto</a></span> | <span>11 marzo 2020</span> | <a href=\"/consejos-taller/\">Consejos Taller</a> | 0 Comentario</p><div>¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un día lo elegiste entre decenas de opciones. Quieres llevar...</div>",
            "image": null,
@@ -443,7 +524,8 @@
            },
            "href": "/descarbonizar-motor-tenerife/"
           }
-         ]
+         ],
+         "slideOverlay": "rgba(27, 29, 32, 0.82)"
         }
        ]
       },
@@ -480,25 +562,37 @@
           {
            "title": "Consejos Adblue Taller Diesel Tenerife",
            "href": "/consejos-adblue-taller-diesel-tenerife/",
-           "image": null,
-           "excerpt": "¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar...",
-           "meta": ""
+           "excerpt": "¿Qué es el AdBlue? El AdBlue es un aditivo introducido a partir de 2014 buscando mejorar la..."
           },
           {
            "title": "¿Cómo pasar un vehículo de Mixto a Turismo?",
            "href": "/pasar-vehiculo-mixto-a-turismo-tenerife/",
-           "image": null,
-           "excerpt": "Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra....",
-           "meta": ""
+           "excerpt": "Matricular un vehículo como Mixto puede tener ventajas en el mismo momento de la compra. Pero..."
           },
           {
            "title": "Descarbonizar el motor de tu coche en Tenerife",
            "href": "/descarbonizar-motor-tenerife/",
-           "image": null,
-           "excerpt": "¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un...",
-           "meta": ""
+           "excerpt": "¿Por qué deberías descarbonizar el motor de tu coche? Seguro que tu coche te encanta, un..."
           }
-         ]
+         ],
+         "postsStyle": {
+          "layout": "list",
+          "gap": "40px",
+          "title": {
+           "fontFamily": "Oswald",
+           "fontSize": "20px",
+           "fontWeight": "500",
+           "color": "rgb(255, 255, 255)",
+           "textTransform": "uppercase",
+           "fontSizeM": "18px"
+          },
+          "excerpt": {
+           "fontFamily": "Open Sans",
+           "fontSize": "14px",
+           "fontWeight": "600",
+           "color": "rgba(255, 255, 255, 0.6)"
+          }
+         }
         }
        ]
       }
@@ -602,7 +696,8 @@
           "fontSize": "18px",
           "letterSpacing": "4px",
           "align": "center"
-         }
+         },
+         "hideD": true
         },
         {
          "type": "button",
@@ -630,11 +725,13 @@
           "fontSize": "18px",
           "letterSpacing": "4px",
           "align": "center"
-         }
+         },
+         "hideM": true
         }
        ]
       }
-     ]
+     ],
+     "border": "1px solid rgb(27, 29, 32)"
     },
     {
      "width": 800,
@@ -684,7 +781,8 @@
           "h": 600
          }
         }
-       ]
+       ],
+       "bg": "rgb(255, 255, 255)"
       },
       {
        "frac": 0.313,
@@ -723,7 +821,8 @@
           "h": 600
          }
         }
-       ]
+       ],
+       "bg": "rgb(255, 255, 255)"
       },
       {
        "frac": 0.313,
@@ -764,7 +863,8 @@
           "h": 384
          }
         }
-       ]
+       ],
+       "bg": "rgb(255, 255, 255)"
       }
      ]
     }

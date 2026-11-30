@@ -67,6 +67,24 @@ export interface Post {
   image?: Img | null;
   excerpt?: string;
   meta?: string;
+  /** Category links as HTML (Divi "post-meta"). */
+  metaHtml?: string;
+  /** "leer más" link text, when the module shows it. */
+  more?: string;
+}
+
+/** Visual settings of a Divi blog module, measured on the live site. */
+export interface PostsStyle {
+  layout: "list" | "featured" | "grid";
+  title?: Typo;
+  meta?: Typo;
+  excerpt?: Typo;
+  more?: Typo;
+  /** Space between articles (list/featured) or grid gap. */
+  gap?: string;
+  /** Padding inside each article (grid). */
+  articlePadding?: string;
+  columns?: number;
 }
 
 export interface Module {
@@ -112,6 +130,9 @@ export interface Module {
   images?: Img[];
   fields?: FormField[];
   posts?: Post[];
+  postsStyle?: PostsStyle;
+  /** Slider: colour layer over each slide's background image. */
+  slideOverlay?: string;
   cols?: { frac: number; modules: Module[] }[];
 }
 
@@ -136,6 +157,7 @@ export interface Row {
   padD?: string[];
   padM?: string[];
   padX?: string[];
+  border?: string;
   offset?: "left" | "right";
   bg?: string;
   bgImage?: Bg;

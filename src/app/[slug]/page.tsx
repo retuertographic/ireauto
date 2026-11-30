@@ -39,7 +39,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
       {page.archive && (
         <div className="ire-post">
           <h1 className="ire-post-title">{ARCHIVE_TITLES[slug] ?? page.title}</h1>
-          <div className="dv-posts">
+          <div className="dv-posts-cards">
             {page.archive.posts.map((p) => (
               <article key={p.href} className="dv-post-card">
                 {p.image?.src && <a href={p.href}><img src={p.image.src} alt={p.image.alt || p.title} loading="lazy" /></a>}

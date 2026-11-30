@@ -115,24 +115,54 @@ function ModuleView({ m }: { m: Module }) {
       );
     }
     case "slider":
-      return <DiviSlider className={cls} slides={m.slides || []} height={fluid(m.height, m.heightM)} />;
+      return <DiviSlider className={cls} slides={m.slides || []} height={fluid(m.height, m.heightM)} overlay={m.slideOverlay} text={m.p} />;
     case "gallery":
       return <DiviGallery className={cls} images={m.images || []} />;
     case "form":
       return <ContactForm className={cls} style={box} title={m.title} fields={m.fields || []} submit={typeof m.button === "string" ? m.button : "Enviar"} />;
-    case "posts":
+    case "posts": {
+      const ps = m.postsStyle;
+      if (!ps) {
+        return (
+          <div className={cx(cls, "dv-posts-cards")}>
+            {(m.posts || []).map((p) => (
+              <article key={p.href} className="dv-post-card">
+                {p.image?.src && <a href={p.href}><img src={p.image.src} alt={p.image.alt || p.title} loading="lazy" /></a>}
+                <h2><a href={p.href}>{p.title}</a></h2>
+                {p.meta && <p className="dv-post-meta">{p.meta}</p>}
+                {p.excerpt && p.excerpt !== p.meta && <p>{p.excerpt.replace(p.meta || "", "").trim()}</p>}
+              </article>
+            ))}
+          </div>
+        );
+      }
+      const pv = cssVars({
+        ...typoVars("pt", ps.title),
+        ...typoVars("pm", ps.meta),
+        ...typoVars("pe", ps.excerpt),
+        ...typoVars("pr", ps.more),
+        "--p-gap": ps.gap,
+        "--p-apad": ps.articlePadding,
+        "--p-cols": ps.columns ? String(ps.columns) : undefined,
+      });
       return (
-        <div className={cx(cls, "dv-posts")}>
+        <div className={cx(cls, "dv-blog", `dv-blog-${ps.layout}`)} style={pv}>
           {(m.posts || []).map((p) => (
-            <article key={p.href} className="dv-post-card">
-              {p.image?.src && <a href={p.href}><img src={p.image.src} alt={p.image.alt || p.title} loading="lazy" /></a>}
-              <h2><a href={p.href}>{p.title}</a></h2>
-              {p.meta && <p className="dv-post-meta">{p.meta}</p>}
-              {p.excerpt && p.excerpt !== p.meta && <p>{p.excerpt.replace(p.meta || "", "").trim()}</p>}
+            <article key={p.href} className="dv-blog-post">
+              {p.image?.src && (
+                <a href={p.href} className="dv-blog-img">
+                  <img src={p.image.src} alt={p.image.alt || p.title} width={p.image.w || undefined} height={p.image.h || undefined} loading="lazy" />
+                </a>
+              )}
+              <h2 className="dv-blog-title"><a href={p.href}>{p.title}</a></h2>
+              {p.metaHtml && <p className="dv-blog-meta" dangerouslySetInnerHTML={{ __html: p.metaHtml }} />}
+              {p.excerpt && <div className="dv-blog-excerpt"><p>{p.excerpt}</p></div>}
+              {p.more && <a href={p.href} className="dv-blog-more">{p.more}</a>}
             </article>
           ))}
         </div>
       );
+    }
     case "inner":
       return (
         <div className={cx("dv-inner", vis(m))}>
@@ -164,7 +194,7 @@ function RowView({ r }: { r: Row }) {
   return (
     <div
       className={cx("dv-row", full ? "dv-row-full" : "dv-row-boxed", vis(r), `dv-cols-${Math.min(n, 4)}`, r.offset && `dv-row-offset-${r.offset}`)}
-      style={{ ...bgStyle(r.bg, r.bgImage), ...padY(r.padD, r.padM), "--row-max": `${full ? 1440 : Math.max(r.width, 1080)}px`, "--pl": r.padX?.[0], "--pr": r.padX?.[1] } as CSSProperties}
+      style={{ ...bgStyle(r.bg, r.bgImage), ...padY(r.padD, r.padM), border: r.border, "--row-max": `${full ? 1440 : r.width}px`, "--pl": r.padX?.[0], "--pr": r.padX?.[1] } as CSSProperties}
     >
       {r.cols.map((c, i) => <ColumnView key={i} c={c} />)}
     </div>

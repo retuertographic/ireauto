@@ -2,10 +2,10 @@
 
 /* eslint-disable @next/next/no-img-element */
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { Slide } from "@/lib/ireauto/types";
-import { fluid, typoVars } from "@/lib/ireauto/style";
+import type { Slide, Typo } from "@/lib/ireauto/types";
+import { font, fluid, typoVars } from "@/lib/ireauto/style";
 
-export function DiviSlider({ slides, height, className }: { slides: Slide[]; height?: string; className?: string }) {
+export function DiviSlider({ slides, height, className, overlay, text }: { slides: Slide[]; height?: string; className?: string; overlay?: string; text?: Typo }) {
   const [i, setI] = useState(0);
   const paused = useRef(false);
   const n = slides.length;
@@ -48,15 +48,32 @@ export function DiviSlider({ slides, height, className }: { slides: Slide[]; hei
             backgroundPosition: s.bgImage?.pos || "center",
             ...(typoVars("h", s.titleTypo) as object),
             ["--slide-fs" as string]: fluid(s.titleTypo?.fontSize, s.titleTypo?.fontSizeM),
+            ["--slide-ta" as string]: s.titleTypo?.textAlign,
+            ...(typoVars("p", text) as object),
           }}
         >
+          {overlay && <span className="dv-slide-overlay" style={{ background: overlay }} aria-hidden />}
           <div className="dv-slide-inner">
             {s.image?.src && <img className="dv-slide-image" src={s.image.src} alt={s.image.alt || ""} />}
             <div className="dv-slide-desc">
               {s.title && <h2 className="dv-slide-title">{s.href ? <a href={s.href}>{s.title}</a> : s.title}</h2>}
               {s.html && <div className="dv-rich dv-slide-content" dangerouslySetInnerHTML={{ __html: s.html }} />}
               {s.button?.text && (
-                <a className="dv-btn dv-slide-btn" href={s.button.href || "#"} style={{ ["--b-bg" as string]: s.button.bg, ["--b-c" as string]: s.button.color, ["--b-bc" as string]: s.button.border }} tabIndex={k === i ? 0 : -1}>
+                <a
+                  className={`dv-btn dv-slide-btn${s.button.fontFamily && s.button.fontFamily !== "Teko" ? " dv-btn-plain" : ""}`}
+                  href={s.button.href || "#"}
+                  style={{
+                    ["--b-bg" as string]: s.button.bg,
+                    ["--b-c" as string]: s.button.color,
+                    ["--b-bc" as string]: s.button.border,
+                    ["--b-bw" as string]: s.button.borderWidth,
+                    ["--b-r" as string]: s.button.radius,
+                    ["--b-ff" as string]: font(s.button.fontFamily),
+                    ["--b-fs" as string]: s.button.fontSize,
+                    ["--b-ls" as string]: s.button.letterSpacing === "normal" ? "0" : s.button.letterSpacing,
+                  }}
+                  tabIndex={k === i ? 0 : -1}
+                >
                   {s.button.text}
                 </a>
               )}
