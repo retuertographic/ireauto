@@ -35,7 +35,7 @@ export function Footer() {
     <footer className="ire-footer">
       <div className="ire-footer-grid">
         <div className="ire-fcol ire-fbrand">
-          <img src={UP("Logo-Ireauto-Citroen-Tenerife-500P24.png")} alt="IREAUTO 2000" width={116} height={116} />
+          <img src={UP("Logo-Ireauto-Citroen-Tenerife-500P24.webp")} alt="IREAUTO 2000" width={116} height={116} loading="lazy" />
           <h4>{SITE.legalName}</h4>
           <a href={SITE.mapsUrl} target="_blank" rel="noopener" className="ire-address">
             <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden><path fill="#d0222c" d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z" /></svg>
@@ -54,7 +54,7 @@ export function Footer() {
       <hr className="ire-fsep" />
       <div className="ire-footer-grid">
         <div className="ire-fcol ire-fbrand">
-          <img src={UP("piston1.png")} alt="Taller multimarca en Tenerife" width={100} height={100} className="ire-fpiston" />
+          <img src={UP("piston1.webp")} alt="Taller multimarca en Tenerife" width={100} height={100} className="ire-fpiston" loading="lazy" />
           <p className="ire-fmuted">Taller Multimarca Tenerife</p>
         </div>
         <div className="ire-fcol">

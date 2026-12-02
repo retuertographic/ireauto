@@ -10,11 +10,12 @@ import { CookieBar } from "@/components/sites/ireauto/CookieBar";
 import { SITE, UP } from "@/lib/ireauto/site";
 
 // Only the "latin" subset (Spanish needs no latin-ext) and only the weights the content uses.
-// Variable families load as a single file; secondary families are not preloaded.
-const ubuntu = Ubuntu({ variable: "--font-ubuntu", subsets: ["latin"], weight: ["300", "500", "700"], display: "swap" });
-const lato = Lato({ variable: "--font-lato", subsets: ["latin"], weight: ["400", "700"], style: ["normal", "italic"], display: "swap" });
-const teko = Teko({ variable: "--font-teko", subsets: ["latin"], display: "swap" });
-const openSans = Open_Sans({ variable: "--font-open-sans", subsets: ["latin"], display: "swap" });
+// Variable families load as a single file. Nothing is preloaded: on slow phones preloading every
+// family competed with the main image; each font now loads only when visible text uses it.
+const ubuntu = Ubuntu({ variable: "--font-ubuntu", subsets: ["latin"], weight: ["300", "500", "700"], display: "swap", preload: false });
+const lato = Lato({ variable: "--font-lato", subsets: ["latin"], weight: ["400", "700"], style: ["normal", "italic"], display: "swap", preload: false });
+const teko = Teko({ variable: "--font-teko", subsets: ["latin"], display: "swap", preload: false });
+const openSans = Open_Sans({ variable: "--font-open-sans", subsets: ["latin"], display: "swap", preload: false });
 const montserrat = Montserrat({ variable: "--font-montserrat", subsets: ["latin"], display: "swap", preload: false });
 const rubik = Rubik({ variable: "--font-rubik", subsets: ["latin"], display: "swap", preload: false });
 const oswald = Oswald({ variable: "--font-oswald", subsets: ["latin"], display: "swap", preload: false });

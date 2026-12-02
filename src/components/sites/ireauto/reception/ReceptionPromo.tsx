@@ -26,7 +26,7 @@ export function ReceptionHomeBlock() {
               <a href={`${RECEPTION_URL}#como-funciona`} className="dv-btn ire-btn-ghost">Cómo funciona</a>
             </div>
           </div>
-          <img src={UP("Nuevo-Laboratorio-Diesel-en-Santa-Cruz-de-Tenerife-tag.png")} alt="" className="ire-rx-tag" width={220} height={220} loading="lazy" />
+          <img src={UP("Nuevo-Laboratorio-Diesel-en-Santa-Cruz-de-Tenerife-tag.webp")} alt="" className="ire-rx-tag" width={220} height={220} loading="lazy" />
         </div>
         <ol className="ire-rx-steps">
           {STEPS.map((s) => (

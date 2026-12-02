@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element -- content images are copied 1:1 from the source CMS with intrinsic sizes */
 import type { CSSProperties, ReactNode } from "react";
+import { preload } from "react-dom";
 import type { Btn, Column, Img, Module, PageContent, Row, Section } from "@/lib/ireauto/types";
 import { bgStyle, cssVars, fluid, font, padY, typoVars } from "@/lib/ireauto/style";
 import { DiviSlider } from "./Slider";
@@ -39,7 +40,8 @@ export function DiviButton({ b, className }: { b: Btn; className?: string }) {
   );
 }
 
-function ModuleView({ m }: { m: Module }) {
+function ModuleView({ m, prio = false }: { m: Module; prio?: boolean }) {
+  const load = prio ? ({ loading: "eager", fetchPriority: "high" } as const) : ({ loading: "lazy" } as const);
   const vars = { ...typoVars("h", m.h), ...typoVars("p", m.p) };
   const box: CSSProperties = {
     ...bgStyle(m.bg, m.bgImage),
@@ -62,7 +64,7 @@ function ModuleView({ m }: { m: Module }) {
       return <Rich html={m.html} className={cls} style={box} />;
     case "image": {
       if (!m.image?.src) return null;
-      const im = <img src={m.image.src} srcSet={m.image.srcM ? `${m.image.srcM} 800w, ${m.image.src} 1920w` : undefined} sizes={m.image.srcM ? "(max-width: 767px) 100vw, 60vw" : undefined} alt={m.image.alt || ""} width={m.image.w || undefined} height={m.image.h || undefined} loading="lazy" decoding="async" style={frameStyle(m.image.frame)} />;
+      const im = <img src={m.image.src} srcSet={m.image.srcM ? `${m.image.srcM} 800w, ${m.image.src} 1920w` : undefined} sizes={m.image.srcM ? "(max-width: 767px) 100vw, 60vw" : undefined} alt={m.image.alt || ""} width={m.image.w || undefined} height={m.image.h || undefined} {...load} decoding="async" style={frameStyle(m.image.frame)} />;
       const iw = m.wD && m.wD < 1400 ? fluid(m.wD, m.wM && m.wM > 0 ? Math.min(m.wM, 360) : m.wD) : undefined;
       return <div className={cls} style={{ ...box, ...cssVars({ "--iw": iw }) }}>{m.href ? <a href={m.href}>{im}</a> : im}</div>;
     }
@@ -80,7 +82,7 @@ function ModuleView({ m }: { m: Module }) {
         </div>
       );
     case "blurb": {
-      const imgEl = m.image?.src ? <img src={m.image.src} srcSet={m.image.srcM ? `${m.image.srcM} 800w, ${m.image.src} 1920w` : undefined} sizes={m.image.srcM ? "(max-width: 767px) 100vw, 33vw" : undefined} alt={m.image.alt || m.title || ""} loading="lazy" decoding="async" width={m.image.w || undefined} height={m.image.h || undefined} style={frameStyle(m.image.frame)} /> : null;
+      const imgEl = m.image?.src ? <img src={m.image.src} srcSet={m.image.srcM ? `${m.image.srcM} 800w, ${m.image.src} 1920w` : undefined} sizes={m.image.srcM ? "(max-width: 767px) 100vw, 33vw" : undefined} alt={m.image.alt || m.title || ""} {...load} decoding="async" width={m.image.w || undefined} height={m.image.h || undefined} style={frameStyle(m.image.frame)} /> : null;
       return (
         <div className={cx(cls, m.imgPos === "left" && "dv-blurb-left")} style={box}>
           {imgEl && <div className="dv-blurb-img">{m.href ? <a href={m.href}>{imgEl}</a> : imgEl}</div>}
@@ -114,8 +116,14 @@ function ModuleView({ m }: { m: Module }) {
         </div>
       );
     }
-    case "slider":
+    case "slider": {
+      // Preload the first slide's background (usually the page's LCP image) for the device that shows this slider.
+      const first = m.slides?.[0]?.bgImage;
+      const media = m.hideD ? "(max-width: 980px)" : m.hideM ? "(min-width: 981px)" : undefined;
+      const href = prio && first ? ((m.hideD ? first.cssM ?? first.css : first.css).match(/url\("([^"]+)"\)/)?.[1]) : undefined;
+      if (href) preload(href, { as: "image", fetchPriority: "high", ...(media ? { media } : {}) });
       return <DiviSlider className={cls} slides={m.slides || []} height={fluid(m.height, m.heightM)} overlay={m.slideOverlay} text={m.p} />;
+    }
     case "gallery":
       return <DiviGallery className={cls} images={m.images || []} />;
     case "form":
@@ -151,7 +159,7 @@ function ModuleView({ m }: { m: Module }) {
             <article key={p.href} className="dv-blog-post">
               {p.image?.src && (
                 <a href={p.href} className="dv-blog-img">
-                  <img src={p.image.src} srcSet={p.image.srcM ? `${p.image.srcM} 800w, ${p.image.src} 1920w` : undefined} sizes={p.image.srcM ? "(max-width: 767px) 100vw, 50vw" : undefined} alt={p.image.alt || p.title} width={p.image.w || undefined} height={p.image.h || undefined} loading="lazy" />
+                  <img src={p.image.src} srcSet={p.image.srcM ? `${p.image.srcM} 800w, ${p.image.src} 1920w` : undefined} sizes={p.image.srcM ? "(max-width: 767px) 100vw, 50vw" : undefined} alt={p.image.alt || p.title} width={p.image.w || undefined} height={p.image.h || undefined} {...load} />
                 </a>
               )}
               <h2 className="dv-blog-title"><a href={p.href}>{p.title}</a></h2>
@@ -168,7 +176,7 @@ function ModuleView({ m }: { m: Module }) {
         <div className={cx("dv-inner", vis(m))}>
           {(m.cols || []).map((c, i) => (
             <div key={i} className="dv-col" style={{ "--frac": c.frac } as CSSProperties}>
-              {c.modules.map((x, j) => <ModuleView key={j} m={x} />)}
+              {c.modules.map((x, j) => <ModuleView key={j} m={x} prio={prio} />)}
             </div>
           ))}
         </div>
@@ -180,15 +188,15 @@ function ModuleView({ m }: { m: Module }) {
   }
 }
 
-function ColumnView({ c }: { c: Column }) {
+function ColumnView({ c, prio }: { c: Column; prio?: boolean }) {
   return (
     <div className={cx("dv-col", vis(c), c.bg && "dv-has-bg")} style={{ ...bgStyle(c.bg, c.bgImage), "--cp": c.padding, "--cpm": c.paddingM, border: c.border, boxShadow: c.shadow, justifyContent: c.justify, "--frac": c.frac } as CSSProperties}>
-      {c.modules.map((m, i) => <ModuleView key={i} m={m} />)}
+      {c.modules.map((m, i) => <ModuleView key={i} m={m} prio={prio} />)}
     </div>
   );
 }
 
-function RowView({ r }: { r: Row }) {
+function RowView({ r, prio }: { r: Row; prio?: boolean }) {
   const full = r.width >= 1400;
   const n = r.cols.filter((c) => !c.hideD).length;
   return (
@@ -196,21 +204,21 @@ function RowView({ r }: { r: Row }) {
       className={cx("dv-row", full ? "dv-row-full" : "dv-row-boxed", vis(r), `dv-cols-${Math.min(n, 4)}`, r.offset && `dv-row-offset-${r.offset}`)}
       style={{ ...bgStyle(r.bg, r.bgImage), ...padY(r.padD, r.padM), border: r.border, "--row-max": `${full ? 1440 : r.width}px`, "--pl": r.padX?.[0], "--pr": r.padX?.[1] } as CSSProperties}
     >
-      {r.cols.map((c, i) => <ColumnView key={i} c={c} />)}
+      {r.cols.map((c, i) => <ColumnView key={i} c={c} prio={prio} />)}
     </div>
   );
 }
 
 const validId = (id: string) => /^[a-z0-9][\w-]*$/i.test(id) && !/^(menu-item|_wpnonce|post-\d|legal$|organizativa$)/.test(id);
 
-export function SectionView({ s, seen }: { s: Section; seen: Set<string> }) {
+export function SectionView({ s, seen, prio = false }: { s: Section; seen: Set<string>; prio?: boolean }) {
   const ids = (s.anchors || []).filter((id) => validId(id) && !seen.has(id) && (seen.add(id), true));
   const [first, ...rest] = ids;
   return (
     <section id={first} className={cx("dv-section", s.fullwidth && "dv-fullwidth", vis(s))} style={{ ...bgStyle(s.bg, s.bgImage), ...padY(s.padD, s.padM) }}>
       {rest.map((id) => <span key={id} id={id} className="dv-anchor" />)}
-      {s.modules?.map((m, i) => <ModuleView key={i} m={m} />)}
-      {s.rows.map((r, i) => <RowView key={i} r={r} />)}
+      {s.modules?.map((m, i) => <ModuleView key={i} m={m} prio={prio} />)}
+      {s.rows.map((r, i) => <RowView key={i} r={r} prio={prio} />)}
     </section>
   );
 }
@@ -223,7 +231,7 @@ export function DiviPage({ page, inject }: { page: PageContent; inject?: Record<
       {inject?.[-1]}
       {page.sections.map((s, i) => (
         <div key={i} className="contents">
-          <SectionView s={s} seen={seen} />
+          <SectionView s={s} seen={seen} prio={i < 2} />
           {inject?.[i]}
         </div>
       ))}

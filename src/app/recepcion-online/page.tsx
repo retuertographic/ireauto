@@ -28,7 +28,7 @@ const FAQ = [
 export default function ReceptionPage() {
   return (
     <>
-      <section className="rx-hero" style={{ backgroundImage: `linear-gradient(110deg, rgba(23,23,40,.92) 0%, rgba(51,59,68,.82) 55%, rgba(193,15,27,.55) 100%), url("${UP("Taller-de-confianza-en-Tenerife-Ireauto-2000-home.jpg")}")` }}>
+      <section className="rx-hero" style={{ backgroundImage: `linear-gradient(110deg, rgba(23,23,40,.92) 0%, rgba(51,59,68,.82) 55%, rgba(193,15,27,.55) 100%), url("${UP("Taller-de-confianza-en-Tenerife-Ireauto-2000-home.webp")}")` }}>
         <div className="rx-hero-inner">
           <p className="ire-rx-kicker">Taller IREAUTO 2000 · Santa Cruz de Tenerife</p>
           <h1>Recepción online<br />de tu vehículo</h1>

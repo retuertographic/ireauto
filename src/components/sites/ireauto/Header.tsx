@@ -42,18 +42,18 @@ export function Header() {
       <div className="ire-brandbar">
         <div className="ire-brandbar-side" />
         <Link href="/" className="ire-logo" aria-label="IREAUTO 2000 — inicio">
-          <img src={UP("Logo-Ireauto-Citroen-Tenerife-500P24.png")} alt="IREAUTO 2000" width={96} height={96} />
+          <img src={UP("Logo-Ireauto-Citroen-Tenerife-500P24.webp")} alt="IREAUTO 2000" width={96} height={96} loading="lazy" />
         </Link>
         <Link href="/taller-multimarca-tenerife/" className="ire-piston" aria-label="Taller multimarca en Tenerife">
-          <img src={UP("piston1.png")} alt="Taller multimarca en Tenerife" width={81} height={81} />
+          <img src={UP("piston1.webp")} alt="Taller multimarca en Tenerife" width={81} height={81} loading="lazy" />
         </Link>
       </div>
       <div className="ire-navbar">
         <Link href="/" className="ire-wordmark">
-          <img src={UP("Logo-Ireauto-Citroen-Tenerife-600X80P.png")} alt="IREAUTO 2000" width={157} height={21} />
+          <img src={UP("Logo-Ireauto-Citroen-Tenerife-600X80P.webp")} alt="IREAUTO 2000" width={157} height={21} loading="lazy" />
         </Link>
         <Link href="/" className="ire-mobile-logo" aria-label="IREAUTO 2000 — inicio">
-          <img src={UP("Logo-Ireauto-Citroen-Tenerife-500P24.png")} alt="" width={44} height={44} />
+          <img src={UP("Logo-Ireauto-Citroen-Tenerife-500P24.webp")} alt="" width={44} height={44} />
           <span>IREAUTO 2000</span>
         </Link>
         <nav className="ire-nav" data-open={open} aria-label="Principal" onClick={(e) => (e.target as HTMLElement).closest("a") && setOpen(false)}>
