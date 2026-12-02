@@ -211,7 +211,32 @@ function RowView({ r, prio }: { r: Row; prio?: boolean }) {
 
 const validId = (id: string) => /^[a-z0-9][\w-]*$/i.test(id) && !/^(menu-item|_wpnonce|post-\d|legal$|organizativa$)/.test(id);
 
+const firstUrl = (css?: string) => css?.match(/url\("([^"]+)"\)/)?.[1];
+
+/** Preload the first background image a phone / a desktop will see in this section (often the LCP element). */
+function preloadSectionBackground(s: Section) {
+  const layers: { bg?: Section["bgImage"]; hideD?: boolean; hideM?: boolean }[] = [{ bg: s.bgImage, hideD: s.hideD, hideM: s.hideM }];
+  for (const m of s.modules ?? []) layers.push({ bg: m.bgImage, hideD: s.hideD || m.hideD, hideM: s.hideM || m.hideM });
+  for (const r of s.rows) {
+    layers.push({ bg: r.bgImage, hideD: s.hideD || r.hideD, hideM: s.hideM || r.hideM });
+    for (const c of r.cols) {
+      layers.push({ bg: c.bgImage, hideD: s.hideD || r.hideD || c.hideD, hideM: s.hideM || r.hideM || c.hideM });
+      for (const m of c.modules) layers.push({ bg: m.bgImage, hideD: s.hideD || r.hideD || c.hideD || m.hideD, hideM: s.hideM || r.hideM || c.hideM || m.hideM });
+    }
+  }
+  const mobile = layers.find((l) => l.bg && !l.hideM && firstUrl(l.bg.cssM ?? l.bg.css));
+  const desktop = layers.find((l) => l.bg && !l.hideD && firstUrl(l.bg.css));
+  const m = mobile && firstUrl(mobile.bg!.cssM ?? mobile.bg!.css);
+  const d = desktop && firstUrl(desktop.bg!.css);
+  if (m && m === d) preload(m, { as: "image", fetchPriority: "high" });
+  else {
+    if (m) preload(m, { as: "image", fetchPriority: "high", media: "(max-width: 767px)" });
+    if (d) preload(d, { as: "image", fetchPriority: "high", media: "(min-width: 768px)" });
+  }
+}
+
 export function SectionView({ s, seen, prio = false }: { s: Section; seen: Set<string>; prio?: boolean }) {
+  if (prio) preloadSectionBackground(s);
   const ids = (s.anchors || []).filter((id) => validId(id) && !seen.has(id) && (seen.add(id), true));
   const [first, ...rest] = ids;
   return (
@@ -231,7 +256,7 @@ export function DiviPage({ page, inject }: { page: PageContent; inject?: Record<
       {inject?.[-1]}
       {page.sections.map((s, i) => (
         <div key={i} className="contents">
-          <SectionView s={s} seen={seen} prio={i < 2} />
+          <SectionView s={s} seen={seen} prio={i < 3} />
           {inject?.[i]}
         </div>
       ))}

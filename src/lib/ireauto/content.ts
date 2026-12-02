@@ -56,7 +56,8 @@ function addMobileVariants(node: unknown): void {
 export function getPage(slug: string): PageContent | null {
   const file = path.join(DIR, `${slug}.json`);
   if (!/^[a-z0-9-]+$/.test(slug) || !fs.existsSync(file)) return null;
-  let raw = preferWebp(fs.readFileSync(file, "utf8"));
+  // embedded maps/videos load only when scrolled near (they were fetched on page open)
+  let raw = preferWebp(fs.readFileSync(file, "utf8")).replace(/<iframe (?![^>]*loading=)/g, "<iframe loading=\\\"lazy\\\" ");
   if (BASE) {
     // prefix root-relative URLs in JSON values ("/x") and inside HTML/CSS strings (\"/x, &quot;/x)
     raw = raw.replace(/(":\s*")\/(?!\/)/g, `$1${BASE}/`).replace(/(\\")\/(?!\/)/g, `$1${BASE}/`).replace(/(&quot;)\/(?!\/)/g, `$1${BASE}/`);
