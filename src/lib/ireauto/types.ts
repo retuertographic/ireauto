@@ -14,12 +14,16 @@ export interface Typo {
 
 export interface Bg {
   css: string;
+  /** Same layers with the 800 px phone images. */
+  cssM?: string;
   size?: string;
   pos?: string;
 }
 
 export interface Img {
   src: string;
+  /** 800 px phone version. */
+  srcM?: string;
   alt?: string;
   w?: number | null;
   h?: number | null;

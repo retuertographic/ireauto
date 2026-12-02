@@ -25,6 +25,9 @@ body {
 
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
+/* phone-sized background images (set by bgStyle) */
+@media (max-width: 767px) { [style*="--bgm"] { background-image: var(--bgm) !important; } }
+
 /* ---------- visibility (Divi "disable on") ---------- */
 @media (min-width: 981px) { .dv-hide-d { display: none !important; } }
 @media (max-width: 980px) { .dv-hide-m { display: none !important; } }

@@ -98,6 +98,8 @@ export function bgStyle(bg?: string, img?: Bg | null): CSSProperties {
     const alpha = bg?.match(/rgba\([^)]*,\s*([\d.]+)\)/)?.[1];
     const overlay = alpha && +alpha > 0 && +alpha < 1 ? `linear-gradient(${bg}, ${bg}), ` : "";
     s.backgroundImage = overlay + l.css;
+    // phone version of the same layers (see ireauto.css: [style*="--bgm"])
+    if (img.cssM) (s as Record<string, string>)["--bgm"] = overlay + layers({ ...img, css: img.cssM }).css;
     s.backgroundSize = overlay ? `cover, ${l.size}` : l.size;
     s.backgroundPosition = overlay ? `center, ${l.pos}` : l.pos;
     s.backgroundRepeat = "no-repeat";

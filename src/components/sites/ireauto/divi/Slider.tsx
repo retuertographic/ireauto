@@ -7,6 +7,12 @@ import { font, fluid, typoVars } from "@/lib/ireauto/style";
 
 export function DiviSlider({ slides, height, className, overlay, text }: { slides: Slide[]; height?: string; className?: string; overlay?: string; text?: Typo }) {
   const [i, setI] = useState(0);
+  // Load a slide's background only when it is shown (or next): the live site's slider did the same.
+  const [seen, setSeen] = useState<Set<number>>(() => new Set([0]));
+  useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- derived from the active index
+    setSeen((s) => (s.has(i) && s.has((i + 1) % Math.max(slides.length, 1)) ? s : new Set([...s, i, (i + 1) % Math.max(slides.length, 1)])));
+  }, [i, slides.length]);
   const paused = useRef(false);
   const n = slides.length;
   const go = useCallback((d: number) => setI((v) => (v + d + n) % n), [n]);
@@ -43,7 +49,8 @@ export function DiviSlider({ slides, height, className, overlay, text }: { slide
           aria-hidden={k !== i}
           style={{
             backgroundColor: s.bg,
-            backgroundImage: s.bgImage?.css,
+            backgroundImage: seen.has(k) ? s.bgImage?.css : undefined,
+            ...(seen.has(k) && s.bgImage?.cssM ? { ["--bgm" as string]: s.bgImage.cssM } : {}),
             backgroundSize: s.bgImage?.size || "cover",
             backgroundPosition: s.bgImage?.pos || "center",
             ...(typoVars("h", s.titleTypo) as object),

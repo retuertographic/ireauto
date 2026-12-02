@@ -62,7 +62,7 @@ function ModuleView({ m }: { m: Module }) {
       return <Rich html={m.html} className={cls} style={box} />;
     case "image": {
       if (!m.image?.src) return null;
-      const im = <img src={m.image.src} alt={m.image.alt || ""} width={m.image.w || undefined} height={m.image.h || undefined} loading="lazy" decoding="async" style={frameStyle(m.image.frame)} />;
+      const im = <img src={m.image.src} srcSet={m.image.srcM ? `${m.image.srcM} 800w, ${m.image.src} 1920w` : undefined} sizes={m.image.srcM ? "(max-width: 767px) 100vw, 60vw" : undefined} alt={m.image.alt || ""} width={m.image.w || undefined} height={m.image.h || undefined} loading="lazy" decoding="async" style={frameStyle(m.image.frame)} />;
       const iw = m.wD && m.wD < 1400 ? fluid(m.wD, m.wM && m.wM > 0 ? Math.min(m.wM, 360) : m.wD) : undefined;
       return <div className={cls} style={{ ...box, ...cssVars({ "--iw": iw }) }}>{m.href ? <a href={m.href}>{im}</a> : im}</div>;
     }
@@ -80,7 +80,7 @@ function ModuleView({ m }: { m: Module }) {
         </div>
       );
     case "blurb": {
-      const imgEl = m.image?.src ? <img src={m.image.src} alt={m.image.alt || m.title || ""} loading="lazy" decoding="async" width={m.image.w || undefined} height={m.image.h || undefined} style={frameStyle(m.image.frame)} /> : null;
+      const imgEl = m.image?.src ? <img src={m.image.src} srcSet={m.image.srcM ? `${m.image.srcM} 800w, ${m.image.src} 1920w` : undefined} sizes={m.image.srcM ? "(max-width: 767px) 100vw, 33vw" : undefined} alt={m.image.alt || m.title || ""} loading="lazy" decoding="async" width={m.image.w || undefined} height={m.image.h || undefined} style={frameStyle(m.image.frame)} /> : null;
       return (
         <div className={cx(cls, m.imgPos === "left" && "dv-blurb-left")} style={box}>
           {imgEl && <div className="dv-blurb-img">{m.href ? <a href={m.href}>{imgEl}</a> : imgEl}</div>}
@@ -151,7 +151,7 @@ function ModuleView({ m }: { m: Module }) {
             <article key={p.href} className="dv-blog-post">
               {p.image?.src && (
                 <a href={p.href} className="dv-blog-img">
-                  <img src={p.image.src} alt={p.image.alt || p.title} width={p.image.w || undefined} height={p.image.h || undefined} loading="lazy" />
+                  <img src={p.image.src} srcSet={p.image.srcM ? `${p.image.srcM} 800w, ${p.image.src} 1920w` : undefined} sizes={p.image.srcM ? "(max-width: 767px) 100vw, 50vw" : undefined} alt={p.image.alt || p.title} width={p.image.w || undefined} height={p.image.h || undefined} loading="lazy" />
                 </a>
               )}
               <h2 className="dv-blog-title"><a href={p.href}>{p.title}</a></h2>

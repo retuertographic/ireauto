@@ -13,15 +13,57 @@ export function listSlugs(): string[] {
     .map((f) => f.replace(/\.json$/, ""));
 }
 
+const UPLOADS = path.join(process.cwd(), "public", "sites", "ireauto", "uploads");
+const exists = (f: string) => fs.existsSync(path.join(UPLOADS, f));
+
+/**
+ * Use the WebP copies made by scripts/ireauto/optimize_images.py when they exist:
+ * "<name>.jpg" → "<name>.webp", and add the 800 px "<name>-m.webp" for phones
+ * (`srcM` on images, `cssM` on CSS backgrounds).
+ */
+function preferWebp(raw: string): string {
+  return raw.replace(/\/sites\/ireauto\/uploads\/([^"\\)?#]+?)\.(?:jpe?g|png)(?=["\\)?#])/gi, (m, name: string) =>
+    exists(`${name}.webp`) ? `/sites/ireauto/uploads/${name}.webp` : m,
+  );
+}
+
+const mobileOf = (u: string) => {
+  const m = u.match(/\/sites\/ireauto\/uploads\/(.+)\.webp$/);
+  return m && exists(`${m[1]}-m.webp`) ? u.replace(/\.webp$/, "-m.webp") : null;
+};
+
+function addMobileVariants(node: unknown): void {
+  if (Array.isArray(node)) return node.forEach(addMobileVariants);
+  if (!node || typeof node !== "object") return;
+  const o = node as Record<string, unknown>;
+  if (typeof o.src === "string" && o.src.endsWith(".webp")) {
+    const m = mobileOf(o.src);
+    if (m) o.srcM = m;
+  }
+  if (typeof o.css === "string" && o.css.includes(".webp")) {
+    let changed = false;
+    const cssM = o.css.replace(/url\("([^"]+\.webp)"\)/g, (all, u: string) => {
+      const m = mobileOf(u);
+      if (!m) return all;
+      changed = true;
+      return `url("${m}")`;
+    });
+    if (changed) o.cssM = cssM;
+  }
+  Object.values(o).forEach(addMobileVariants);
+}
+
 export function getPage(slug: string): PageContent | null {
   const file = path.join(DIR, `${slug}.json`);
   if (!/^[a-z0-9-]+$/.test(slug) || !fs.existsSync(file)) return null;
-  let raw = fs.readFileSync(file, "utf8");
+  let raw = preferWebp(fs.readFileSync(file, "utf8"));
   if (BASE) {
     // prefix root-relative URLs in JSON values ("/x") and inside HTML/CSS strings (\"/x, &quot;/x)
     raw = raw.replace(/(":\s*")\/(?!\/)/g, `$1${BASE}/`).replace(/(\\")\/(?!\/)/g, `$1${BASE}/`).replace(/(&quot;)\/(?!\/)/g, `$1${BASE}/`);
   }
-  return JSON.parse(raw) as PageContent;
+  const page = JSON.parse(raw) as PageContent;
+  addMobileVariants(page);
+  return page;
 }
 
 /** Category archive titles (the live archive template renders no heading). */
