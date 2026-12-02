@@ -2,7 +2,7 @@
 
 **Proyecto:** nueva web de IREAUTO 2000 con recepción online del vehículo
 **Web original:** https://ireauto.es (WordPress + Divi)
-**Nueva web:** https://retuertographic.github.io/ireauto/ (versión de presentación)
+**Nueva web:** https://ireauto.retuertographicdesign.com/ (versión de presentación)
 **Fecha de la medición:** 30/11/2026
 
 Este informe toma cada error del primer informe (`INFORME-MEJORAS.md`) y comprueba su estado **hoy** en las dos webs. Todas las cifras se han vuelto a medir para este documento; no son las del primer informe.

@@ -34,7 +34,6 @@ jobs:
         env:
           STATIC_EXPORT: "1"
           NEXT_PUBLIC_STATIC_EXPORT: "1"
-          NEXT_PUBLIC_BASE_PATH: /ireauto
       - uses: actions/configure-pages@v5
         with:
           enablement: true
