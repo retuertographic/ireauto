@@ -218,3 +218,28 @@
 @media print {
   .ire-header, .ire-footer, .ire-float, .ire-mbar, .ire-cookies, .rx-hero, .rx-how, .rx-faq, .rx-aside, .rx-actions { display: none !important; }
 }
+
+/* ---------- recepción online a pantalla completa ---------- */
+.rxm { position: fixed; inset: 0; z-index: 200; display: flex; flex-direction: column; background: #eef0f3; animation: rxm-in .18s ease-out; }
+.rxm[hidden] { display: none; }
+@keyframes rxm-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+.rxm-bar { flex: none; display: flex; align-items: center; gap: 12px; padding: 10px clamp(12px, 3vw, 28px); background: var(--ire-night, #171728); color: #fff; box-shadow: 0 2px 10px rgba(0,0,0,.25); }
+.rxm-logo { width: 36px; height: 36px; flex: none; }
+.rxm-titles { flex: 1; min-width: 0; }
+.rxm-title { margin: 0; font: 700 16px/1.2 var(--font-ubuntu, Ubuntu), sans-serif; text-transform: uppercase; letter-spacing: .02em; }
+.rxm-sub { margin: 2px 0 0; font-size: 12px; color: #c9ccd3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.rxm-phone { color: #fff; font-weight: 700; font-size: 14px; text-decoration: none; border: 1px solid rgba(255,255,255,.35); padding: 7px 12px; white-space: nowrap; }
+.rxm-phone:hover { background: rgba(255,255,255,.1); }
+.rxm-close { flex: none; display: grid; place-items: center; width: 42px; height: 42px; border: 0; border-radius: 50%; background: var(--ire-red, #c10f1b); color: #fff; cursor: pointer; }
+.rxm-close:hover { filter: brightness(1.1); }
+.rxm-close:focus-visible, .rxm-phone:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.rxm-body { flex: 1; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: clamp(0px, 2vw, 24px); background: #eef0f3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='16' fill='none' stroke='%23c10f1b' stroke-width='4' stroke-dasharray='70 40'%3E%3CanimateTransform attributeName='transform' type='rotate' from='0 20 20' to='360 20 20' dur='.9s' repeatCount='indefinite'/%3E%3C/circle%3E%3C/svg%3E") center 30vh no-repeat; }
+.rxm-body iframe { display: block; width: 100%; max-width: 980px; height: 100%; min-height: 100%; margin: 0 auto; border: 0; background: transparent; box-shadow: 0 18px 50px rgba(23,23,40,.08); }
+@media (max-width: 640px) {
+  .rxm-bar { padding: 8px 10px; gap: 10px; }
+  .rxm-logo { width: 30px; height: 30px; }
+  .rxm-title { font-size: 14px; }
+  .rxm-sub { display: none; }
+  .rxm-phone { display: none; }
+  .rxm-body iframe { box-shadow: none; }
+}

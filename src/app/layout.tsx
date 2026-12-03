@@ -6,6 +6,7 @@ import "./ireauto-chrome.css";
 import { Header } from "@/components/sites/ireauto/Header";
 import { Footer } from "@/components/sites/ireauto/Footer";
 import { FloatingActions } from "@/components/sites/ireauto/FloatingActions";
+import { ReceptionModal } from "@/components/sites/ireauto/reception/ReceptionModal";
 import { CookieBar } from "@/components/sites/ireauto/CookieBar";
 import { SITE, UP } from "@/lib/ireauto/site";
 
@@ -65,6 +66,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <main id="contenido">{children}</main>
         <Footer />
         <FloatingActions />
+        <ReceptionModal />
         <CookieBar />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </body>
